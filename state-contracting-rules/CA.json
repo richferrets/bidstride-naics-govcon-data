@@ -1,0 +1,173 @@
+{
+  "state": "California",
+  "abbreviation": "CA",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "All businesses operating in California must register with the California Secretary of State and obtain a business license from the city or county where they operate. Sole proprietors must file a Fictitious Business Name (DBA) statement with the county clerk.",
+    "url": "https://www.sos.ca.gov/business-programs",
+    "types": [
+      "LLC",
+      "Corporation",
+      "Sole Proprietorship with DBA",
+      "Partnership"
+    ]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "California requires a contractor license issued by the Contractors State License Board (CSLB) for any project valued at $500 or more in combined labor and materials. There are over 40 license classifications covering general engineering (A), general building (B), and specialty trades (C).",
+    "licensingBoard": "Contractors State License Board (CSLB)",
+    "url": "https://www.cslb.ca.gov/",
+    "threshold": "$500 or more in labor and materials"
+  },
+  "certifications": [
+    {
+      "name": "Small Business (SB)",
+      "abbreviation": "SB",
+      "description": "California's primary small business certification, administered by the Department of General Services. Must be independently owned, California-based, with average annual gross receipts not exceeding $15 million (or microbusiness under $5 million).",
+      "certifyingAgency": "Department of General Services (DGS), Office of Small Business and Disabled Veteran Business Enterprise Services (OSDS)",
+      "url": "https://www.dgs.ca.gov/PD/About/Page-Content/PD-Branch-Intro-702702702702702",
+      "benefits": [
+        "25% state contracting goal",
+        "5% bid preference on state contracts",
+        "Access to SB set-aside contracts"
+      ]
+    },
+    {
+      "name": "Disabled Veteran Business Enterprise",
+      "abbreviation": "DVBE",
+      "description": "For businesses at least 51% owned by one or more disabled veterans. Must have service-connected disability and be a California resident.",
+      "certifyingAgency": "Department of General Services (DGS)",
+      "url": "https://www.dgs.ca.gov/PD/About/Page-Content/PD-Branch-Intro-702702702702702",
+      "benefits": [
+        "3% state contracting participation goal",
+        "Bid incentive of 1-5% on competitively bid contracts",
+        "Direct award eligibility for contracts up to $250,000"
+      ]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated program for firms bidding on USDOT-assisted contracts. Must be at least 51% owned by socially and economically disadvantaged individuals. Personal net worth cap of $1.32 million.",
+      "certifyingAgency": "California Unified Certification Program (CUCP), administered by Caltrans",
+      "url": "https://dot.ca.gov/programs/civil-rights/dbe",
+      "benefits": [
+        "Access to DBE set-aside subcontracting goals on federally-funded transportation projects",
+        "Statewide DBE goal typically 10-12% of federal transportation dollars"
+      ]
+    },
+    {
+      "name": "Minority Business Enterprise",
+      "abbreviation": "MBE",
+      "description": "While California does not have a formal state MBE certification (Proposition 209 prohibits racial preferences in state contracting), many local agencies and federal pass-through programs recognize MBE certifications from other entities.",
+      "certifyingAgency": "Various (NMSDC, local agencies)",
+      "url": "https://nmsdc.org/",
+      "benefits": [
+        "Eligibility for federal pass-through subcontracting goals",
+        "Local agency programs that track MBE participation"
+      ]
+    },
+    {
+      "name": "Women Business Enterprise",
+      "abbreviation": "WBE",
+      "description": "Similar to MBE, California's Proposition 209 limits state-level WBE preferences, but federal pass-through contracts and local programs recognize WBE status.",
+      "certifyingAgency": "Various (WBENC, local agencies)",
+      "url": "https://www.wbenc.org/",
+      "benefits": [
+        "Eligibility for federal pass-through subcontracting goals",
+        "Local agency WBE participation tracking"
+      ]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000",
+    "informalBidding": "$10,001 - $100,000 (non-IT goods/services); up to $250,000 for IT",
+    "formalBidding": "Above $100,000 (goods/services); above $250,000 (IT)",
+    "publicWorks": "Above $25,000 requires formal competitive bidding per Public Contract Code",
+    "description": "California's procurement thresholds vary by category. The Department of General Services sets thresholds for state agencies. Public works projects are governed by the Public Contract Code. Local agencies may have different thresholds under the Uniform Public Construction Cost Accounting Act (UPCCAA), which as of January 2025 (AB 2192) sets force account at $75,000 and informal bidding up to $220,000."
+  },
+  "setAsides": [
+    {
+      "program": "Small Business Preference",
+      "targetPercentage": "25%",
+      "description": "California mandates a 25% small business participation goal for state contracts. Certified SBs receive a 5% bid preference. Gov. Code 14835-14843."
+    },
+    {
+      "program": "Disabled Veteran Business Enterprise (DVBE) Participation",
+      "targetPercentage": "3%",
+      "description": "State agencies must achieve a 3% DVBE participation goal. Mil. & Vet. Code 999-999.13."
+    },
+    {
+      "program": "Small Business / DVBE Option",
+      "targetPercentage": "N/A",
+      "description": "Contracts under $250,000 may be awarded directly to certified SBs or DVBEs without competitive bidding under the SB/DVBE option."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Department of General Services (DGS)",
+      "url": "https://www.dgs.ca.gov/",
+      "description": "Central procurement authority for California state government. Manages statewide contracts and the eProcurement system."
+    },
+    {
+      "name": "California Department of Transportation (Caltrans)",
+      "url": "https://dot.ca.gov/",
+      "description": "Largest state construction procurement agency. Manages highway, bridge, and transportation infrastructure contracts."
+    },
+    {
+      "name": "Department of Technology (CDT)",
+      "url": "https://cdt.ca.gov/",
+      "description": "Oversees IT procurement for state agencies."
+    },
+    {
+      "name": "Department of Health Care Services (DHCS)",
+      "url": "https://www.dhcs.ca.gov/",
+      "description": "Major services procurement agency managing Medi-Cal and health program contracts."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Cal eProcure",
+    "url": "https://caleprocure.ca.gov/",
+    "description": "California's centralized electronic procurement portal. All state solicitations, bid opportunities, and contract awards are posted here. Free registration for vendors."
+  },
+  "protestProcedures": {
+    "filingDeadline": "5 working days after bid opening or notice of intent to award (whichever is applicable)",
+    "filingBody": "Department of General Services, Office of Administrative Hearings for formal protests",
+    "process": "Protests must be filed in writing with the contracting agency. The protest must state the grounds for protest, including legal and factual basis. The agency must respond within 5 working days. Appeals of agency decisions go to DGS or the courts. Public works protests follow Public Contract Code procedures.",
+    "url": "https://www.dgs.ca.gov/PD/Resources/Page-Content/Procurement-Division-Resources-List-Folder/Bid-Protest-Information"
+  },
+  "paymentTerms": {
+    "standardDays": 45,
+    "promptPaymentAct": true,
+    "interestRate": "Above $50 underpayment: 10% per annum or 0.25% per day for the first 30 days, then statutory rate",
+    "description": "California's Prompt Payment Act (Gov. Code 927-927.15) requires the state to pay undisputed invoices within 45 days. If late, the state must pay a late payment penalty. For public works, retention is limited to 5% and must be released within 60 days of project completion."
+  },
+  "bondingRequirements": {
+    "bidBond": "Typically 10% of bid amount for public works projects",
+    "performanceBond": "100% of contract value for public works projects over $25,000",
+    "paymentBond": "100% of contract value for public works projects over $25,000",
+    "threshold": "Public works contracts over $25,000 require both performance and payment bonds (Civil Code 9550-9566)",
+    "description": "California Civil Code sections 9550-9566 govern payment bond requirements. Public Contract Code requires performance bonds on public works. Some agencies may require bonds on service contracts as well."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1 million per occurrence / $2 million aggregate is the most common state contract requirement",
+    "workersComp": "Required for all employers — statutory limits per California Labor Code. Penalties for non-compliance include misdemeanor charges and $10,000+ fines.",
+    "additionalRequirements": "Auto liability ($1 million), professional liability/E&O (varies by contract), umbrella/excess policies for large contracts. The State of California must typically be named as additional insured."
+  },
+  "uniqueRules": [
+    "Prevailing Wage: California requires prevailing wages on all public works projects over $1,000 (Labor Code 1720-1861). Rates are set by the Department of Industrial Relations.",
+    "Proposition 209: Prohibits state agencies from granting preferential treatment based on race, sex, color, ethnicity, or national origin in public contracting. This limits MBE/WBE preference programs at the state level.",
+    "Skilled and Trained Workforce: Certain public works projects require contractors to employ a skilled and trained workforce, meaning a percentage of workers must be graduates of apprenticeship programs (Public Contract Code 2600-2602).",
+    "Buy Clean California Act: State agencies must consider the global warming potential (GWP) of certain construction materials including steel, glass, and mineral wool insulation. (Public Contract Code 3500-3505) [VERIFY current material list].",
+    "Apprenticeship Requirements: Contractors on public works projects over $30,000 must employ apprentices in applicable trades (Labor Code 1777.5).",
+    "SB 854: All contractors and subcontractors must register with the DIR and pay an annual fee before bidding on public works projects.",
+    "Local Hire Requirements: Some local agencies (e.g., City of Los Angeles) impose local hire requirements of 30-50% of project labor hours."
+  ],
+  "keyStatistics": [
+    "California spends over $20 billion annually on state and local government procurement, making it the largest state procurement market in the U.S.",
+    "The California Department of General Services manages over $10 billion in annual procurement across state agencies.",
+    "Over 24,000 businesses are certified as California Small Businesses or DVBEs.",
+    "Caltrans awards approximately $8-10 billion in construction contracts annually.",
+    "California's prevailing wage rates are among the highest in the nation, often 20-40% above federal Davis-Bacon rates."
+  ]
+}

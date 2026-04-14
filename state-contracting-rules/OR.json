@@ -1,0 +1,152 @@
+{
+  "state": "Oregon",
+  "abbreviation": "OR",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Oregon requires business registration with the Secretary of State (Corporation Division). Businesses must also register with the Oregon Department of Revenue. Oregon does not have a general statewide business license, but many cities (Portland, Eugene, etc.) require local business licenses.",
+    "url": "https://sos.oregon.gov/business/Pages/register.aspx",
+    "types": ["Secretary of State registration", "Department of Revenue registration", "Local business licenses (varies by city)"]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Oregon requires contractor licensing through the Construction Contractors Board (CCB). All contractors performing work over $500 must be licensed. License categories include general contractor, specialty contractor, and limited contractor. Contractors must carry a surety bond and liability insurance.",
+    "licensingBoard": "Oregon Construction Contractors Board (CCB)",
+    "url": "https://www.oregon.gov/ccb/"
+  },
+  "certifications": [
+    {
+      "name": "Certification Office for Business Inclusion and Diversity (COBID)",
+      "abbreviation": "COBID",
+      "description": "Oregon's unified certification program covering MBE, WBE, ESB, DBE, and SDV through a single application.",
+      "certifyingAgency": "Oregon Business Development Department (Business Oregon) COBID",
+      "url": "https://www.oregon.gov/biz/programs/cobid/",
+      "benefits": ["Unified certification covering multiple categories", "Procurement preferences", "Set-aside eligibility"]
+    },
+    {
+      "name": "Minority Business Enterprise",
+      "abbreviation": "MBE",
+      "description": "Certified through COBID for minority-owned businesses.",
+      "certifyingAgency": "COBID (Business Oregon)",
+      "url": "https://www.oregon.gov/biz/programs/cobid/",
+      "benefits": ["Procurement preferences", "Subcontracting goals on state projects"]
+    },
+    {
+      "name": "Women Business Enterprise",
+      "abbreviation": "WBE",
+      "description": "Certified through COBID for women-owned businesses.",
+      "certifyingAgency": "COBID (Business Oregon)",
+      "url": "https://www.oregon.gov/biz/programs/cobid/",
+      "benefits": ["Procurement preferences", "Subcontracting goals"]
+    },
+    {
+      "name": "Emerging Small Business",
+      "abbreviation": "ESB",
+      "description": "Oregon's small business certification through COBID. Must meet size and revenue standards.",
+      "certifyingAgency": "COBID (Business Oregon)",
+      "url": "https://www.oregon.gov/biz/programs/cobid/",
+      "benefits": ["Set-aside eligibility", "Procurement preferences on state contracts"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "USDOT-mandated certification for federally-funded transportation projects, administered through COBID.",
+      "certifyingAgency": "COBID (Business Oregon)",
+      "url": "https://www.oregon.gov/biz/programs/cobid/",
+      "benefits": ["Eligibility for DBE goals on ODOT projects"]
+    },
+    {
+      "name": "Service-Disabled Veteran",
+      "abbreviation": "SDV",
+      "description": "Certified through COBID for service-disabled veteran-owned businesses.",
+      "certifyingAgency": "COBID (Business Oregon)",
+      "url": "https://www.oregon.gov/biz/programs/cobid/",
+      "benefits": ["Procurement preferences", "Set-aside eligibility"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $25,000 (no competition required, effective January 2025)",
+    "informalBidding": "$25,000 - $250,000 (intermediate procurement — quotes from 3+ sources)",
+    "formalBidding": "Above $250,000 (formal competitive sealed bidding per ORS 279B/279C)",
+    "description": "Under the Oregon Public Contracting Code (ORS 279A-279C), thresholds were updated effective January 2025. Purchases over $250,000 require formal competitive bidding. Public improvement (construction) contracts have specific thresholds under ORS 279C. Small procurements between $25,000 and $250,000 use intermediate procedures."
+  },
+  "setAsides": [
+    {
+      "program": "COBID-Certified Business Aspirational Goal",
+      "targetPercentage": "Varies by agency — aspirational goals set per contract",
+      "description": "Oregon does not have a single statewide mandatory set-aside percentage, but agencies set aspirational participation goals for COBID-certified businesses on individual contracts."
+    },
+    {
+      "program": "Emerging Small Business (ESB) Set-Asides",
+      "targetPercentage": "Varies",
+      "description": "Agencies may set aside contracts for ESB-certified firms, particularly on smaller procurements."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Oregon Department of Administrative Services (DAS), Procurement Services",
+      "url": "https://www.oregon.gov/das/Procurement/",
+      "description": "Central procurement authority for state agencies. Manages statewide contracts and procurement policy."
+    },
+    {
+      "name": "Oregon Department of Transportation (ODOT)",
+      "url": "https://www.oregon.gov/odot/",
+      "description": "Transportation infrastructure procurement and DBE program."
+    },
+    {
+      "name": "Business Oregon (Oregon Business Development Department)",
+      "url": "https://www.oregon.gov/biz/",
+      "description": "Administers COBID certification and business development programs."
+    },
+    {
+      "name": "Oregon Enterprise Information Services (EIS)",
+      "url": "https://www.oregon.gov/das/OSCIO/",
+      "description": "IT procurement for state agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "OregonBuys",
+    "url": "https://oregonbuys.gov/",
+    "description": "Oregon's official electronic procurement system (replaced ORPIN). Vendors register in OregonBuys to receive solicitation notifications and submit bids on state contracts."
+  },
+  "protestProcedures": {
+    "filingDeadline": "7 days after notice of intent to award (ORS 279B.410 / ORS 279C.460)",
+    "filingBody": "The contracting agency; then appeal to circuit court",
+    "process": "Under ORS 279B.410 (goods/services) and ORS 279C.460 (public improvements), protests are filed with the contracting agency within 7 days of the notice of intent to award. The agency issues a written decision. Judicial review is available in circuit court within 15 days of the decision.",
+    "url": "https://www.oregon.gov/das/Procurement/"
+  },
+  "paymentTerms": {
+    "standardDays": 45,
+    "promptPaymentAct": true,
+    "interestRate": "0.67% per month (8% per annum) under ORS 293.462",
+    "description": "Under ORS 293.462, state agencies must pay contractors within 45 days of receipt of goods/services or a proper invoice, whichever is later. Interest accrues at 0.67% per month on late payments. Prime contractors must pay subcontractors within 10 days of receiving payment (ORS 279C.580)."
+  },
+  "bondingRequirements": {
+    "bidBond": "10% of bid amount or a cashier's check (ORS 279C.365)",
+    "performanceBond": "50% of contract price (or 100% for contracts over $500,000 — varies by agency) [VERIFY]",
+    "paymentBond": "100% of contract price for public improvements (ORS 279C.380)",
+    "threshold": "Public improvement contracts over $100,000 require performance and payment bonds (ORS 279C.380) [VERIFY threshold]",
+    "description": "Under ORS 279C.380, public improvement contracts require payment bonds. Performance bonds are also required. Bid security of 10% is required on formally bid projects (ORS 279C.365)."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical requirement)",
+    "workersComp": "Required for all employers with 1+ employees (ORS 656). Oregon uses a competitive state fund plus private insurers.",
+    "additionalRequirements": "Auto liability $1,000,000 CSL. CCB license requires $500,000 GL or $750,000 depending on license type. Professional liability for design services."
+  },
+  "uniqueRules": [
+    "Prevailing Wage (BOLI rates): Required on all public works contracts over $50,000 (ORS 279C.800 et seq.). Oregon Bureau of Labor and Industries (BOLI) sets prevailing wage rates.",
+    "COBID unified certification: Oregon's single-application certification covering MBE, WBE, ESB, DBE, and SDV is more streamlined than most states.",
+    "Oregon CCB license required for ALL construction contractors — one of the more comprehensive state licensing requirements.",
+    "First Tier Subcontractor Disclosure: On public improvement contracts over $100,000, bidders must disclose first-tier subcontractors within 2 hours of bid opening (ORS 279C.370).",
+    "Retainage limited to 5% on public improvement contracts (ORS 279C.550).",
+    "Oregon has no sales tax — but businesses still need Department of Revenue registration for income/payroll taxes.",
+    "Apprenticeship requirements on public works — contractors may need to meet workforce training requirements [VERIFY specifics]."
+  ],
+  "keyStatistics": [
+    "Oregon spends approximately $5 billion annually on state procurement [VERIFY current figure].",
+    "Prevailing wages are required on Oregon public works over $50,000 (ORS 279C.800).",
+    "Oregon's Prompt Payment Act requires payment within 30 days with interest penalties (ORS 293.462).",
+    "Bid security of 10% is required on formally bid Oregon public improvement contracts (ORS 279C.365).",
+    "First-tier subcontractors must be disclosed within 2 hours of bid opening on contracts over $100,000 (ORS 279C.370)."
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "state": "Nevada",
+  "abbreviation": "NV",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "All businesses operating in Nevada must obtain a State Business License from the Nevada Secretary of State (annual renewal, $200 fee). Businesses must also register with the Nevada Department of Taxation. Local business licenses required by cities and counties (e.g., Clark County, City of Las Vegas).",
+    "url": "https://www.nvsos.gov/sos/businesses",
+    "types": [
+      "LLC",
+      "Corporation",
+      "Sole Proprietorship (DBA filing with county clerk)",
+      "Partnership"
+    ]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Nevada requires a state contractor license for any construction work over $1,000. The Nevada State Contractors Board (NSCB) issues licenses in multiple classifications. Financial requirements, experience, and examination are required. Nevada is known for strict licensing enforcement.",
+    "licensingBoard": "Nevada State Contractors Board (NSCB)",
+    "url": "https://www.nscb.state.nv.us/",
+    "threshold": "$1,000 or more in labor and materials"
+  },
+  "certifications": [
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated program for USDOT-assisted contracts administered by NDOT.",
+      "certifyingAgency": "Nevada Department of Transportation (NDOT)",
+      "url": "https://www.dot.nv.gov/doing-business/civil-rights/disadvantaged-business-enterprise-dbe-program",
+      "benefits": [
+        "Access to DBE subcontracting goals on federal-aid transportation projects",
+        "NDOT DBE goal typically 5-8% [VERIFY current goal]"
+      ]
+    },
+    {
+      "name": "Local and Small Emerging Business",
+      "abbreviation": "SBE/EBE",
+      "description": "Several Nevada local agencies (particularly Clark County and the City of Las Vegas) have small and emerging business programs. State-level small business programs are limited but NRS 333 provides some preferences.",
+      "certifyingAgency": "Various local agencies; Nevada Purchasing Division for state-level",
+      "url": "https://purchasing.nv.gov/",
+      "benefits": [
+        "Local contracting preferences",
+        "Subcontracting opportunities",
+        "Some set-aside contracts at local level"
+      ]
+    },
+    {
+      "name": "Veteran-Owned Business",
+      "abbreviation": "VOB",
+      "description": "Nevada provides bid preferences for businesses owned by veterans and service-disabled veterans. NRS 333.3365.",
+      "certifyingAgency": "Nevada Purchasing Division",
+      "url": "https://purchasing.nv.gov/",
+      "benefits": [
+        "5% bid preference for veteran-owned businesses",
+        "Preference points in competitive solicitations"
+      ]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000 (small purchase, purchase card)",
+    "informalBidding": "$10,001 - $50,000 (informal solicitation of quotes)",
+    "formalBidding": "Above $50,000 (formal competitive sealed bidding or competitive proposals required)",
+    "publicWorks": "Above $100,000 requires formal competitive sealed bidding per NRS 338",
+    "description": "Nevada Revised Statutes Chapter 333 governs state purchasing. NRS 338 governs public works contracts. The State Purchasing Division under the Department of Administration manages centralized procurement."
+  },
+  "setAsides": [
+    {
+      "program": "Nevada Local Business Preference",
+      "targetPercentage": "5% bid preference",
+      "description": "Nevada provides a 5% bid preference for local businesses (businesses with a principal place of business in Nevada). NRS 333.336."
+    },
+    {
+      "program": "Veteran-Owned Business Preference",
+      "targetPercentage": "5% bid preference",
+      "description": "Businesses at least 51% owned by a veteran or service-disabled veteran receive a 5% bid preference on state contracts. NRS 333.3365."
+    },
+    {
+      "program": "Buy Nevada",
+      "targetPercentage": "N/A",
+      "description": "Nevada gives preference to products and services produced or available from Nevada-based businesses when quality and price are comparable."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "State Purchasing Division (Department of Administration)",
+      "url": "https://purchasing.nv.gov/",
+      "description": "Central procurement authority for Nevada state government. Manages statewide contracts and the Nevada eProcurement system."
+    },
+    {
+      "name": "Nevada Department of Transportation (NDOT)",
+      "url": "https://www.dot.nv.gov/",
+      "description": "Major construction procurement agency for transportation infrastructure."
+    },
+    {
+      "name": "State Public Works Division",
+      "url": "https://spwd.nv.gov/",
+      "description": "Manages state building construction and renovation projects."
+    },
+    {
+      "name": "Division of Enterprise IT Services (EITS)",
+      "url": "https://it.nv.gov/",
+      "description": "Manages IT procurement for state agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Nevada eProcurement Portal / NevadaEPro",
+    "url": "https://nevadaepro.com/",
+    "description": "Nevada's centralized electronic procurement portal. All state solicitations are posted here. Vendors must register to receive bid notifications and submit responses."
+  },
+  "protestProcedures": {
+    "filingDeadline": "Within 10 days after the date of the decision being protested for state contracts (NRS 333.370)",
+    "filingBody": "Chief of the Purchasing Division (first level); Hearing Officer for formal hearing",
+    "process": "Protests are filed in writing with the Chief of the Purchasing Division. The Chief reviews and may schedule a hearing. A decision is issued within 15 days. For public works, NRS 338 provides separate protest procedures. Appeals go to district court. NRS 333.370.",
+    "url": "https://purchasing.nv.gov/"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "Prime rate at the largest Nevada bank on the date payment was due, plus 2% per annum [VERIFY]",
+    "description": "NRS 227.185 requires the state to pay undisputed invoices within 30 days. Late payments accrue interest. For public works, NRS 338 requires progress payments within 30 days. Retainage limited to 10% (5% on federal-aid highway projects)."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount for public works over $100,000",
+    "performanceBond": "100% of contract value for public works over $100,000",
+    "paymentBond": "50% of contract value for public works over $100,000 [VERIFY — some sources say 100%]",
+    "threshold": "NRS 339.025 requires bonds on public works contracts over $100,000",
+    "description": "NRS 339 governs bonding requirements for public works. Payment bonds protect subcontractors and suppliers. Claims must be filed within 90 days after last performing work or furnishing materials."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1 million per occurrence / $2 million aggregate is standard for state contracts",
+    "workersComp": "Required for all employers with one or more employees. NRS 616A-D. Nevada uses an exclusive state fund system — employers must obtain coverage through an authorized insurer.",
+    "additionalRequirements": "Auto liability ($1 million). Professional liability varies by contract. State of Nevada named as additional insured."
+  },
+  "uniqueRules": [
+    "Prevailing Wage: Nevada requires prevailing wages on public works projects over $100,000. NRS 338.020-338.090. Rates set by the Nevada Labor Commissioner.",
+    "Strict Contractor Licensing: Nevada's contractor licensing requirements are among the strictest in the nation. The NSCB requires financial statements, trade exams, law and business exams, and may require personal financial guarantees.",
+    "Public Works Bidder Qualifications: NRS 338.1379 requires contractors on public works over $100,000 to submit a detailed prequalification questionnaire and financial statement.",
+    "Subcontractor Listing: NRS 338.141 requires bidders on public works to list all subcontractors who will perform work exceeding 5% of the total bid.",
+    "Apprenticeship Requirements: NRS 338.01117 requires contractors on public works to employ apprentices in a ratio determined by the State Apprenticeship Council [VERIFY current ratio].",
+    "No Corporate Income Tax: Nevada has no corporate income tax, though it does have a Commerce Tax on businesses with gross revenue exceeding $4 million.",
+    "Prompt Payment to Subcontractors: NRS 338.515 requires prime contractors to pay subcontractors within 10 days of receipt of progress payment from the public body."
+  ],
+  "keyStatistics": [
+    "Nevada state government spends approximately $5-7 billion annually in total expenditures.",
+    "NDOT awards approximately $500 million - $1 billion in construction contracts annually.",
+    "Clark County (Las Vegas metro) accounts for over 70% of the state's construction activity.",
+    "Nevada's contractor licensing exam has one of the lowest pass rates in the nation, reflecting strict standards.",
+    "The $4 billion Allegiant Stadium and related Las Vegas Strip developments have driven significant public works activity in recent years."
+  ]
+}

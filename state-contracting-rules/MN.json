@@ -1,0 +1,128 @@
+{
+  "state": "Minnesota",
+  "abbreviation": "MN",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Minnesota requires businesses to register with the Secretary of State. A Tax ID must be obtained from the Minnesota Department of Revenue. There is no single statewide general business license — local licenses vary by city and county.",
+    "url": "https://www.sos.state.mn.us/business-liens/",
+    "types": ["Secretary of State registration", "Minnesota Tax ID", "Local business licenses (varies)"]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Minnesota requires residential building contractors and remodelers to be licensed by the Department of Labor and Industry (DLI). Commercial/industrial contractors are not required to have a state license, but electricians, plumbers, and other specialty trades need state licenses. Local jurisdictions may impose additional requirements.",
+    "licensingBoard": "Minnesota Department of Labor and Industry (DLI)",
+    "url": "https://www.dli.mn.gov/business/residential-contractors"
+  },
+  "certifications": [
+    {
+      "name": "Targeted Group/Economically Disadvantaged Business",
+      "abbreviation": "TG/ED",
+      "description": "Minnesota's primary small/disadvantaged business program. Targeted Group businesses include those owned by minorities, women, and persons with disabilities. Economically Disadvantaged businesses are those that have annual revenues below thresholds.",
+      "certifyingAgency": "Minnesota Department of Administration, Office of Equity in Procurement",
+      "url": "https://mn.gov/admin/oep/",
+      "benefits": ["6% bid preference on state contracts", "Procurement preferences", "Set-aside eligibility"]
+    },
+    {
+      "name": "Veteran-Owned Small Business",
+      "abbreviation": "VOSB",
+      "description": "Minnesota provides preferences for veteran-owned small businesses in state procurement.",
+      "certifyingAgency": "Minnesota Department of Administration / Department of Veterans Affairs",
+      "url": "https://mn.gov/admin/oep/",
+      "benefits": ["6% bid preference on state contracts", "Procurement preferences"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "USDOT-mandated certification for federally-funded transportation projects, administered by MnDOT.",
+      "certifyingAgency": "Minnesota Department of Transportation (MnDOT)",
+      "url": "https://www.dot.state.mn.us/civilrights/dbe.html",
+      "benefits": ["Eligibility for DBE goals on MnDOT and Metro Transit projects"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $25,000 (best value procurement, no formal competition required) [VERIFY current threshold]",
+    "informalBidding": "$25,000 - $50,000 (simplified procedures with documented quotes)",
+    "formalBidding": "Above $50,000 (competitive sealed bidding or proposals per Minn. Stat. 16C)",
+    "description": "Under Minn. Stat. 16C.06 et seq., the Department of Administration manages state procurement. Competitive bidding is required above $50,000. The state uses a 'best value' approach on many procurements rather than strict lowest-bid."
+  },
+  "setAsides": [
+    {
+      "program": "Targeted Group/Economically Disadvantaged (TG/ED)",
+      "targetPercentage": "11% overall goal [VERIFY current percentage]",
+      "description": "Minnesota's spending goal for TG/ED certified businesses. Agencies are directed to maximize procurement from certified vendors."
+    },
+    {
+      "program": "Veteran-Owned Preference",
+      "targetPercentage": "6% bid preference applied",
+      "description": "Veteran-owned small businesses receive a 6% bid preference on state contracts."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Minnesota Department of Administration, Office of State Procurement (OSP)",
+      "url": "https://mn.gov/admin/government/procurement/",
+      "description": "Central procurement authority for state agencies. Manages master contracts and procurement policy."
+    },
+    {
+      "name": "Minnesota Department of Transportation (MnDOT)",
+      "url": "https://www.dot.state.mn.us/",
+      "description": "Transportation infrastructure procurement and DBE program."
+    },
+    {
+      "name": "Minnesota IT Services (MNIT)",
+      "url": "https://mn.gov/mnit/",
+      "description": "Centralized IT procurement for state agencies."
+    },
+    {
+      "name": "Office of Equity in Procurement (OEP)",
+      "url": "https://mn.gov/admin/oep/",
+      "description": "Administers TG/ED certification and promotes diverse business participation."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Supplier Portal / eProcurement (SWIFT)",
+    "url": "https://supplier.mn.gov/",
+    "description": "Minnesota's electronic vendor registration system. Vendors register to receive solicitation notifications and view contract opportunities."
+  },
+  "protestProcedures": {
+    "filingDeadline": "10 calendar days after contract award [VERIFY]",
+    "filingBody": "Commissioner of the Department of Administration; then appeal to district court",
+    "process": "Under Minn. Stat. 16C.06, subd. 4, protests are filed with the Commissioner of Administration. The Commissioner issues a decision. Further appeal is available through district court. MnDOT has separate protest procedures for transportation contracts.",
+    "url": "https://mn.gov/admin/government/procurement/"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "1.5% per month on late payments (Minn. Stat. 16A.124)",
+    "description": "Under Minn. Stat. 16A.124, the state must pay within 30 days of receipt of a proper invoice. Late payments accrue interest at 1.5% per month — one of the highest penalty rates in the country. Prime contractors must pay subcontractors within 10 days."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount (standard for public projects)",
+    "performanceBond": "100% of contract price for public improvements",
+    "paymentBond": "100% of contract price for public improvements",
+    "threshold": "Public improvement contracts over $175,000 require performance and payment bonds (Minn. Stat. 574.26) [VERIFY current threshold]",
+    "description": "Under Minn. Stat. 574.26 et seq., performance and payment bonds are required on public improvement contracts above the statutory threshold. Subcontractors and suppliers are protected by the payment bond."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical requirement)",
+    "workersComp": "Required for all employers (Minn. Stat. 176). Minnesota requires coverage from the first employee.",
+    "additionalRequirements": "Auto liability $1,000,000 CSL typical. Professional liability for design/consulting. Pollution liability on environmental projects."
+  },
+  "uniqueRules": [
+    "Prevailing Wage: Required on all state-funded construction over $25,000 (Minn. Stat. 177.41 et seq.).",
+    "Best Value Procurement: Minnesota emphasizes best value over lowest bid in many procurements, considering quality, service, and total cost of ownership.",
+    "Responsible Contractor Statute (Minn. Stat. 16C.285): Contractors on state-funded projects over $50,000 must verify compliance with tax, insurance, license, and training requirements for themselves and all subcontractors.",
+    "Targeted Group/Economically Disadvantaged businesses receive a 6% bid preference — one of the more generous state preferences.",
+    "Minnesota has reciprocal preference laws — applies preferences against bidders from states that discriminate against Minnesota bidders (Minn. Stat. 16C.06, subd. 7).",
+    "Retainage is limited on state construction contracts.",
+    "Apprenticeship: Contractors must participate in or conduct apprenticeship programs on larger public projects [VERIFY specific requirements]."
+  ],
+  "keyStatistics": [
+    "Minnesota spends approximately $6 billion annually on state procurement [VERIFY current figure].",
+    "Minnesota's late payment penalty of 1.5% per month is among the highest in the nation (Minn. Stat. 16A.124).",
+    "Targeted Group/Economically Disadvantaged businesses receive a 6% bid preference on state contracts.",
+    "Prevailing wages are required on Minnesota state-funded construction over $25,000 (Minn. Stat. 177.41).",
+    "The Responsible Contractor statute requires compliance verification on projects over $50,000 (Minn. Stat. 16C.285)."
+  ]
+}

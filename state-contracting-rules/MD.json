@@ -1,0 +1,140 @@
+{
+  "state": "Maryland",
+  "abbreviation": "MD",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Maryland requires businesses to register with the State Department of Assessments and Taxation (SDAT). A Trader's License may be required depending on the business type and county. Local business licenses are also required by most counties and municipalities.",
+    "url": "https://dat.maryland.gov/businesses",
+    "types": ["SDAT Registration", "Trader's License (county-dependent)", "Local business license"]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Maryland requires a Home Improvement Contractor (MHIC) license for residential work through the Home Improvement Commission. For construction contractors, licensing varies by jurisdiction — Montgomery County, Prince George's County, and Baltimore City have their own licensing requirements. There is no single statewide general contractor license for commercial work.",
+    "licensingBoard": "Maryland Home Improvement Commission (MHIC) for residential; local jurisdictions for commercial",
+    "url": "https://www.dllr.state.md.us/license/mhic/"
+  },
+  "certifications": [
+    {
+      "name": "Minority Business Enterprise",
+      "abbreviation": "MBE",
+      "description": "Maryland's MBE program is one of the most robust in the nation. Certified MBEs receive preferences on state contracts with mandatory subcontracting goals.",
+      "certifyingAgency": "Governor's Office of Small, Minority & Women Business Affairs (GOSBA) / Maryland Department of Transportation (MDOT)",
+      "url": "https://marylandtransportation.com/index.php/mbe-dbe-certification/",
+      "benefits": ["Eligibility for MBE subcontracting goals on state contracts", "Listed in MDOT directory", "Networking opportunities", "Technical assistance"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated certification for USDOT-assisted contracts, administered by MDOT.",
+      "certifyingAgency": "Maryland Department of Transportation (MDOT)",
+      "url": "https://marylandtransportation.com/index.php/mbe-dbe-certification/",
+      "benefits": ["Eligibility for DBE goals on federally-funded transportation projects"]
+    },
+    {
+      "name": "Small Business Reserve Program",
+      "abbreviation": "SBR",
+      "description": "Maryland's Small Business Reserve program sets aside certain state contracts exclusively for small businesses registered in the state.",
+      "certifyingAgency": "Governor's Office of Small, Minority & Women Business Affairs (GOSBA)",
+      "url": "https://gomdsmallbiz.maryland.gov/Pages/SBR-Program.aspx",
+      "benefits": ["Set-aside contracts", "Reduced competition from large firms", "Procurement preferences"]
+    },
+    {
+      "name": "Veteran-Owned Small Business Enterprise",
+      "abbreviation": "VSBE",
+      "description": "Maryland certifies veteran-owned small businesses for procurement preferences and goals on state contracts.",
+      "certifyingAgency": "Maryland Department of General Services / GOSBA",
+      "url": "https://gomdsmallbiz.maryland.gov/",
+      "benefits": ["Procurement preferences", "VSBE subcontracting goals on state contracts"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $5,000 (procurement card purchases)",
+    "informalBidding": "$5,000 - $50,000 (small procurement)",
+    "formalBidding": "Above $50,000 (competitive sealed bidding or proposals required)",
+    "description": "Under the Maryland Procurement Law (State Finance and Procurement Article, Md. Code), purchases under $5,000 may use a procurement card. Small procurements between $5,000 and $50,000 require solicitation of quotes. Above $50,000, formal competitive sealed bidding or competitive sealed proposals are required."
+  },
+  "setAsides": [
+    {
+      "program": "Minority Business Enterprise (MBE)",
+      "targetPercentage": "29%",
+      "description": "Maryland has an overall aspirational goal of 29% MBE participation on state contracts. Specific goals are set per contract and vary by industry."
+    },
+    {
+      "program": "Small Business Reserve (SBR)",
+      "targetPercentage": "15%",
+      "description": "Agencies designate certain procurements for small businesses only under the SBR program."
+    },
+    {
+      "program": "Veteran-Owned Small Business Enterprise (VSBE)",
+      "targetPercentage": "Varies by contract",
+      "description": "VSBE subcontracting goals are set on applicable state contracts."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Maryland Department of General Services (DGS)",
+      "url": "https://dgs.maryland.gov/",
+      "description": "Oversees statewide procurement operations and policy for non-transportation agencies."
+    },
+    {
+      "name": "Maryland Department of Transportation (MDOT)",
+      "url": "https://www.mdot.maryland.gov/",
+      "description": "Manages transportation infrastructure procurement and MBE/DBE certification."
+    },
+    {
+      "name": "Governor's Office of Small, Minority & Women Business Affairs (GOSBA)",
+      "url": "https://gomdsmallbiz.maryland.gov/",
+      "description": "Promotes small, minority, and women business participation in state procurement."
+    },
+    {
+      "name": "Department of Information Technology (DoIT)",
+      "url": "https://doit.maryland.gov/",
+      "description": "Centralized IT procurement for state agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "eMaryland Marketplace Advantage (eMMA)",
+    "url": "https://emma.maryland.gov/",
+    "description": "Maryland's official electronic procurement portal. All state solicitations are posted here, and vendors must register to bid on contracts."
+  },
+  "protestProcedures": {
+    "filingDeadline": "7 days after basis for protest is known or should have been known",
+    "filingBody": "Board of Public Works (for appeals); initially to the procurement officer, then agency head",
+    "process": "Under Md. Code, State Finance & Procurement 15-215 et seq., a bidder first protests to the procurement officer, who issues a decision. Appeal goes to the agency head. Final appeals on contracts over $50,000 may go to the Maryland State Board of Contract Appeals (MSBCA).",
+    "url": "https://msbca.maryland.gov/"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "9% per annum on late payments [VERIFY current rate]",
+    "description": "Maryland's Prompt Payment Act (State Finance & Procurement Article 15-104) requires state agencies to pay within 30 days of a proper invoice. Late payments accrue interest. Prime contractors must pay subcontractors within 10 days of receiving payment."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount (standard for construction)",
+    "performanceBond": "100% of contract price",
+    "paymentBond": "100% of contract price",
+    "threshold": "Construction contracts over $100,000 require performance and payment bonds (State Finance & Procurement Article 13-207)",
+    "description": "Maryland requires performance and payment bonds on construction contracts exceeding $100,000. Bid bonds of 5% are standard on formally bid projects."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical requirement)",
+    "workersComp": "Required for all employers with 1+ employees (Md. Code Labor & Employment 9-202). Statutory limits.",
+    "additionalRequirements": "Auto liability $1,000,000 CSL typical. Professional liability required for A/E contracts. Some contracts require pollution liability."
+  },
+  "uniqueRules": [
+    "Maryland Buy American Steel Act: State-funded construction projects must use American-made steel and iron products (State Finance & Procurement Article 17-301) [VERIFY current status].",
+    "Living Wage requirement: Contractors on state service contracts valued at $100,000+ must pay employees a living wage (currently $15.00/hour statewide minimum) [VERIFY current rate].",
+    "MBE compliance is heavily enforced — contractors must submit MBE utilization reports and can face sanctions for failing to meet goals without good faith efforts.",
+    "Prevailing wage (Little Davis-Bacon): Required on state-funded construction projects over $500,000 (State Finance & Procurement Article 17-201).",
+    "Maryland's Board of Public Works (Governor, Comptroller, Treasurer) must approve contracts over $200,000.",
+    "eMMA registration is mandatory for all vendors seeking state contracts."
+  ],
+  "keyStatistics": [
+    "Maryland spends approximately $15 billion annually on procurement across state agencies [VERIFY current figure].",
+    "Maryland's MBE participation goal is 29% of total contract dollars.",
+    "The Small Business Reserve program targets 15% of procurement for small businesses.",
+    "Maryland requires performance and payment bonds on construction contracts exceeding $100,000 (State Finance & Procurement 13-207).",
+    "Maryland's Prompt Payment Act requires payment within 30 days with interest penalties for late payment."
+  ]
+}

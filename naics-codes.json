@@ -1,0 +1,1682 @@
+[
+  {
+    "code": "541512",
+    "title": "Computer Systems Design Services",
+    "description": "Businesses in this code design, develop, and integrate computer systems tailored to client requirements. They plan and design hardware, software, and network infrastructure for both commercial and federal environments. This is one of the highest-volume NAICS codes in government contracting, appearing in thousands of federal IT modernization and systems integration awards each year.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "Department of Homeland Security", "General Services Administration", "Department of Veterans Affairs"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)", "HUBZone"],
+    "slug": "541512-computer-systems-design-services"
+  },
+  {
+    "code": "541611",
+    "title": "Administrative Management and General Management Consulting Services",
+    "description": "Firms in this code provide consulting services focused on administrative processes, organizational structure, and general management improvement. In government contracting, they support agencies with business process reengineering, strategic planning, and operational efficiency initiatives. Federal civilian agencies are the primary buyers, particularly for administrative modernization programs.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Health and Human Services", "Department of State"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB", "HUBZone"],
+    "slug": "541611-administrative-management-consulting-services"
+  },
+  {
+    "code": "541330",
+    "title": "Engineering Services",
+    "description": "This code covers firms providing engineering analysis, design, and technical consulting across disciplines including mechanical, civil, electrical, and systems engineering. In federal contracting, these firms support military systems, infrastructure, environmental projects, and research programs. The Department of Defense is the dominant buyer, accounting for a large share of award dollars.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "Army Corps of Engineers", "Department of Energy", "NASA"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)"],
+    "slug": "541330-engineering-services"
+  },
+  {
+    "code": "541519",
+    "title": "Other Computer Related Services",
+    "description": "This code covers computer-related services not classified elsewhere, including computer disaster recovery services, computer rental and leasing combined with operator services, and other miscellaneous computer services. Federal agencies use this code for IT support, managed services, and hybrid technical assistance contracts that blend hardware and service delivery.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "Department of Homeland Security", "Department of Justice", "Social Security Administration"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "8(a)", "SDVOSB", "HUBZone"],
+    "slug": "541519-other-computer-related-services"
+  },
+  {
+    "code": "541690",
+    "title": "Other Scientific and Technical Consulting Services",
+    "description": "Businesses in this category provide specialized scientific and technical consulting in areas such as environmental science, agricultural science, physics, and other applied disciplines. Government buyers use this code for specialized research support, environmental assessments, and technical advisory services tied to agency-specific programs. DOD and DOE are frequent buyers.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Energy", "Department of Defense", "Environmental Protection Agency", "Department of the Interior"],
+    "typicalContractRange": "$100K - $5M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB"],
+    "slug": "541690-other-scientific-technical-consulting-services"
+  },
+  {
+    "code": "561110",
+    "title": "Office Administrative Services",
+    "description": "This code covers establishments providing a range of ongoing day-to-day administrative services such as financial planning, billing and recordkeeping, personnel, and physical distribution and logistics for other establishments. Federal agencies contract these services for administrative support, back-office operations, and program support functions.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Veterans Affairs", "Department of Defense", "General Services Administration", "Department of Health and Human Services"],
+    "typicalContractRange": "$250K - $15M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB", "HUBZone"],
+    "slug": "561110-office-administrative-services"
+  },
+  {
+    "code": "561210",
+    "title": "Facilities Support Services",
+    "description": "Firms in this code manage and operate facilities on behalf of clients, providing a combination of janitorial, security, landscaping, and maintenance services under one contract. Federal agencies rely heavily on facilities support contractors for military installations, federal buildings, and leased office space. GSA and DoD are the largest buyers.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Department of Veterans Affairs", "Department of the Navy"],
+    "typicalContractRange": "$500K - $25M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "561210-facilities-support-services"
+  },
+  {
+    "code": "561320",
+    "title": "Temporary Staffing Services",
+    "description": "Companies in this code supply workers to clients for temporary or contract employment, typically to fill in during peak workloads or for special projects. The federal government uses staffing services extensively for administrative, technical, and professional personnel to augment agency workforces without permanent hiring.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Defense", "Department of Veterans Affairs", "Department of Health and Human Services", "Social Security Administration"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "561320-temporary-staffing-services"
+  },
+  {
+    "code": "336411",
+    "title": "Aircraft Manufacturing",
+    "description": "Establishments in this code manufacture complete aircraft including fixed-wing, rotary-wing, and unmanned aerial vehicles. This is a heavily DoD-concentrated NAICS code covering everything from large defense aircraft programs to small UAV development contracts. Classified and unclassified opportunities appear regularly in this sector.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of Defense", "Department of the Air Force", "Department of the Navy", "NASA"],
+    "typicalContractRange": "$5M - $500M+",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "336411-aircraft-manufacturing"
+  },
+  {
+    "code": "332721",
+    "title": "Precision Turned Product Manufacturing",
+    "description": "Businesses in this code manufacture precision turned parts such as screws, bolts, studs, and other fasteners and precision components using automated screw machines or CNC equipment. Defense procurement of precision components for weapons systems, vehicles, and aircraft drives high federal demand in this code.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Defense Logistics Agency", "Department of Defense", "Department of the Army", "Department of the Navy"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "332721-precision-turned-product-manufacturing"
+  },
+  {
+    "code": "237310",
+    "title": "Highway, Street, and Bridge Construction",
+    "description": "Firms in this code construct highways, streets, roads, airport runways, and bridges. Federal contracts in this space come from FHWA, military base infrastructure, and large capital improvement projects on federal lands. Contract values tend to be high, and competition is often set aside for small or disadvantaged firms on smaller project lots.",
+    "sector": "23 - Construction",
+    "topAgencies": ["Army Corps of Engineers", "Department of Transportation", "Department of Defense", "General Services Administration"],
+    "typicalContractRange": "$1M - $50M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "237310-highway-street-bridge-construction"
+  },
+  {
+    "code": "236220",
+    "title": "Commercial and Institutional Building Construction",
+    "description": "This code covers general contractors who build commercial buildings, industrial facilities, warehouses, and institutional structures like hospitals and schools. Federal construction contracts for office buildings, medical centers, laboratories, and other facilities fall under this code. The VA, GSA, and DoD issue the most awards.",
+    "sector": "23 - Construction",
+    "topAgencies": ["General Services Administration", "Department of Veterans Affairs", "Department of Defense", "Army Corps of Engineers"],
+    "typicalContractRange": "$500K - $100M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)", "HUBZone"],
+    "slug": "236220-commercial-institutional-building-construction"
+  },
+  {
+    "code": "238210",
+    "title": "Electrical Contractors and Other Wiring Installation Contractors",
+    "description": "Electrical contractors install wiring systems, lighting, fire alarm systems, and related electrical infrastructure in buildings and facilities. Federal government demand is driven by construction projects, facility upgrades, and energy efficiency improvements across federal installations and leased buildings.",
+    "sector": "23 - Construction",
+    "topAgencies": ["General Services Administration", "Department of Veterans Affairs", "Department of Defense", "Department of Energy"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone", "8(a)"],
+    "slug": "238210-electrical-contractors-wiring-installation"
+  },
+  {
+    "code": "518210",
+    "title": "Computing Infrastructure Providers, Data Processing, Web Hosting, and Related Services",
+    "description": "This code covers cloud computing services, data centers, web hosting, and managed IT infrastructure. It is a rapidly growing category in federal contracting as agencies migrate to cloud platforms and outsource data processing operations. Major cloud contract vehicles like JWCC and CIO-SP4 are anchored in this space.",
+    "sector": "51 - Information",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Homeland Security", "Intelligence Community"],
+    "typicalContractRange": "$1M - $500M+",
+    "commonSetAsides": ["Small Business", "8(a)", "SDVOSB"],
+    "slug": "518210-computing-infrastructure-data-processing-web-hosting"
+  },
+  {
+    "code": "511210",
+    "title": "Software Publishers",
+    "description": "Software publishers design, develop, and market software products for sale or licensing. In federal contracting, this includes custom software solutions, commercial off-the-shelf (COTS) product licenses, and software-as-a-service subscriptions. GSA Schedule IT 70 and agency-specific contracts are common vehicles.",
+    "sector": "51 - Information",
+    "topAgencies": ["Department of Defense", "Department of Homeland Security", "Department of Health and Human Services", "General Services Administration"],
+    "typicalContractRange": "$50K - $50M",
+    "commonSetAsides": ["Small Business", "8(a)", "SDVOSB", "HUBZone"],
+    "slug": "511210-software-publishers"
+  },
+  {
+    "code": "611430",
+    "title": "Professional and Management Development Training",
+    "description": "Establishments in this code offer training and educational programs for professional development and management skills. Federal agencies spend heavily on workforce training, leadership development, and skills certification programs. The OPM, DoD, and VA are among the largest federal buyers in this space.",
+    "sector": "61 - Educational Services",
+    "topAgencies": ["Department of Defense", "Office of Personnel Management", "Department of Veterans Affairs", "Department of State"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "611430-professional-management-development-training"
+  },
+  {
+    "code": "611710",
+    "title": "Educational Support Services",
+    "description": "This code covers organizations providing educational services not elsewhere classified, including curriculum development, testing services, and educational consulting. Federal contracts under this code often support military education programs, workforce development initiatives, and federally funded educational research.",
+    "sector": "61 - Educational Services",
+    "topAgencies": ["Department of Education", "Department of Defense", "Department of Labor", "Department of Health and Human Services"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB", "HUBZone"],
+    "slug": "611710-educational-support-services"
+  },
+  {
+    "code": "621111",
+    "title": "Offices of Physicians (except Mental Health Specialists)",
+    "description": "Physician offices and medical groups providing clinical care fall under this code. Federal contracting in this category supports VA medical centers, military treatment facilities, and IHS clinics that contract for physician services to supplement government-employed medical staff.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Veterans Affairs", "Department of Defense", "Indian Health Service", "Department of Health and Human Services"],
+    "typicalContractRange": "$250K - $25M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)", "WOSB"],
+    "slug": "621111-offices-of-physicians"
+  },
+  {
+    "code": "621610",
+    "title": "Home Health Care Services",
+    "description": "Businesses in this code provide skilled nursing, home health aide services, and other health care services delivered in patients' homes. The VA Community Care program generates substantial federal contracting in this space, connecting veterans with home health agencies as an alternative to institutional care.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Veterans Affairs", "Department of Health and Human Services", "Department of Defense", "Indian Health Service"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "WOSB", "8(a)"],
+    "slug": "621610-home-health-care-services"
+  },
+  {
+    "code": "811219",
+    "title": "Other Electronic and Precision Equipment Repair and Maintenance",
+    "description": "Firms in this code repair and maintain electronic and precision instruments, including medical equipment, laboratory instruments, and specialized government equipment. DoD and the VA rely on these contractors for maintaining mission-critical equipment at bases and medical facilities.",
+    "sector": "81 - Other Services (except Public Administration)",
+    "topAgencies": ["Department of Defense", "Department of Veterans Affairs", "Department of Homeland Security", "Department of the Navy"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "811219-electronic-precision-equipment-repair-maintenance"
+  },
+  {
+    "code": "488111",
+    "title": "Air Traffic Control",
+    "description": "Establishments providing air traffic control services for civil and military aviation. Federal contracts under this code are primarily with the FAA and DoD for air traffic management, radar systems operations, and related aviation safety services.",
+    "sector": "48 - Transportation and Warehousing",
+    "topAgencies": ["Federal Aviation Administration", "Department of Defense", "Department of the Air Force", "Department of Transportation"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "488111-air-traffic-control"
+  },
+  {
+    "code": "541990",
+    "title": "All Other Professional, Scientific, and Technical Services",
+    "description": "This catch-all code captures professional and technical services not classified under more specific codes, including patent licensing, translation services, sign language interpretation, and other specialized consulting. Federal agencies use this code for niche technical support and cross-disciplinary advisory services.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of State", "Department of Defense", "Department of Justice", "General Services Administration"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541990-all-other-professional-scientific-technical-services"
+  },
+  {
+    "code": "541715",
+    "title": "Research and Development in the Physical, Engineering, and Life Sciences (except Nanotechnology and Biotechnology)",
+    "description": "This code covers R&D establishments in physics, engineering, materials science, and life sciences. It is one of the highest-dollar NAICS codes in federal contracting, encompassing DARPA research programs, DOE national laboratory support, and defense advanced research initiatives.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "Department of Energy", "NASA", "National Institutes of Health"],
+    "typicalContractRange": "$500K - $100M+",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)"],
+    "slug": "541715-research-development-physical-engineering-life-sciences"
+  },
+  {
+    "code": "561499",
+    "title": "All Other Business Support Services",
+    "description": "This code covers miscellaneous business support services including document shredding, court reporting, and other administrative assistance not classified elsewhere. Federal agencies contract these services for document management, administrative overflow, and specialized business process support.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Justice", "General Services Administration", "Department of Defense", "Social Security Administration"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "561499-all-other-business-support-services"
+  },
+  {
+    "code": "332999",
+    "title": "All Other Miscellaneous Fabricated Metal Product Manufacturing",
+    "description": "Manufacturers in this code produce a wide range of fabricated metal products not classified elsewhere, including armor plating, military hardware, and specialty metal components. Defense procurement through DLA is a primary driver, covering everything from vehicle parts to weapons system components.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Defense Logistics Agency", "Department of the Army", "Department of the Navy", "Department of the Air Force"],
+    "typicalContractRange": "$50K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "332999-all-other-miscellaneous-fabricated-metal-product-manufacturing"
+  },
+  {
+    "code": "541614",
+    "title": "Process, Physical Distribution, and Logistics Consulting Services",
+    "description": "Firms provide consulting on supply chain, distribution networks, warehousing, and logistics processes. Federal logistics consulting is a growing sector driven by DoD supply chain modernization, DLA optimization programs, and civilian agency distribution network improvements.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Defense Logistics Agency", "Department of Defense", "Department of Transportation", "Army Materiel Command"],
+    "typicalContractRange": "$250K - $15M",
+    "commonSetAsides": ["Small Business", "8(a)", "SDVOSB", "HUBZone"],
+    "slug": "541614-process-physical-distribution-logistics-consulting"
+  },
+  {
+    "code": "541620",
+    "title": "Environmental Consulting Services",
+    "description": "Environmental consulting firms assess contamination, develop remediation plans, prepare environmental impact statements, and advise on regulatory compliance. Federal contracts are abundant given the DoD's extensive remediation responsibilities, EPA Superfund programs, and NEPA compliance requirements for federal projects.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "Environmental Protection Agency", "Department of the Interior", "Army Corps of Engineers"],
+    "typicalContractRange": "$100K - $20M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB", "HUBZone"],
+    "slug": "541620-environmental-consulting-services"
+  },
+  {
+    "code": "921110",
+    "title": "Executive Offices",
+    "description": "This code covers government executive offices including the Executive Office of the President, governors' offices, and mayoral offices. Contractors supporting these entities provide administrative, communications, technology, and professional services to executive-level government operations.",
+    "sector": "92 - Public Administration",
+    "topAgencies": ["Executive Office of the President", "Office of Management and Budget", "White House Office", "National Security Council"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "8(a)", "SDVOSB"],
+    "slug": "921110-executive-offices"
+  },
+  {
+    "code": "541310",
+    "title": "Architectural Services",
+    "description": "Architectural firms design buildings and oversee construction for residential, commercial, institutional, and government clients. Federal architecture contracts span military facilities, federal courthouses, VA medical centers, and other government buildings. The GSA Design Excellence program sets quality standards.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["General Services Administration", "Department of Veterans Affairs", "Army Corps of Engineers", "Department of Defense"],
+    "typicalContractRange": "$100K - $20M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB", "HUBZone"],
+    "slug": "541310-architectural-services"
+  },
+  {
+    "code": "541380",
+    "title": "Testing Laboratories and Services",
+    "description": "Testing laboratories perform physical, chemical, and other analytical testing on materials, products, and systems. Federal demand is driven by quality assurance for defense procurement, environmental testing requirements, food safety programs, and medical device testing for FDA-regulated products.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "Food and Drug Administration", "Department of Energy", "Environmental Protection Agency"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)", "HUBZone"],
+    "slug": "541380-testing-laboratories-services"
+  },
+  {
+    "code": "561730",
+    "title": "Landscaping Services",
+    "description": "Landscaping firms install, design, and maintain grounds including lawns, trees, shrubs, and other plantings. Federal contracts for landscaping cover military bases, federal office campuses, national parks infrastructure support, and VA facilities. These contracts are frequently set aside for small businesses.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Veterans Affairs", "National Park Service"],
+    "typicalContractRange": "$50K - $2M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone", "8(a)"],
+    "slug": "561730-landscaping-services"
+  },
+  {
+    "code": "722310",
+    "title": "Food Service Contractors",
+    "description": "Food service contractors operate cafeterias, dining halls, and other food facilities on behalf of client organizations. The federal government contracts for dining services at military bases, federal prisons, veteran centers, and other institutional settings. DoD and BOP are major buyers.",
+    "sector": "72 - Accommodation and Food Services",
+    "topAgencies": ["Department of Defense", "Bureau of Prisons", "Department of Veterans Affairs", "Department of Homeland Security"],
+    "typicalContractRange": "$500K - $20M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone"],
+    "slug": "722310-food-service-contractors"
+  },
+  {
+    "code": "541511",
+    "title": "Custom Computer Programming Services",
+    "description": "This code covers establishments that write, modify, test, and support software to meet the specific needs of individual clients. Federal agencies use custom programming services extensively for legacy system modernization, custom application development, and mission-specific software tools.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "Department of Health and Human Services", "Social Security Administration", "Department of Homeland Security"],
+    "typicalContractRange": "$250K - $25M",
+    "commonSetAsides": ["Small Business", "8(a)", "SDVOSB", "HUBZone"],
+    "slug": "541511-custom-computer-programming-services"
+  },
+  {
+    "code": "334511",
+    "title": "Search, Detection, Navigation, Guidance, Aeronautical Systems, and Instruments Manufacturing",
+    "description": "Manufacturers in this code produce radar systems, GPS equipment, guidance systems, and other defense and aerospace navigation instrumentation. This is a core defense industrial base NAICS code with heavy DoD procurement for weapon systems, aircraft, and maritime navigation equipment.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of Defense", "Department of the Air Force", "Department of the Navy", "NASA"],
+    "typicalContractRange": "$1M - $200M",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "334511-search-detection-navigation-guidance-systems-manufacturing"
+  },
+  {
+    "code": "561612",
+    "title": "Security Guards and Patrol Services",
+    "description": "Security guard companies provide physical security personnel to protect facilities, personnel, and assets. Federal agencies spend billions annually on contract security forces for federal buildings, military installations, research facilities, and transportation hubs.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Homeland Security", "General Services Administration", "Department of Defense", "Department of Justice"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)", "HUBZone"],
+    "slug": "561612-security-guards-patrol-services"
+  },
+  {
+    "code": "562910",
+    "title": "Remediation Services",
+    "description": "Remediation firms clean up contaminated soil, groundwater, and structures using specialized techniques including hazardous waste removal, bioremediation, and containment. DoD operates the largest environmental remediation program in the US, generating continuous contract opportunities at formerly used defense sites and active installations.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Defense", "Environmental Protection Agency", "Department of Energy", "Army Corps of Engineers"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "562910-remediation-services"
+  },
+  {
+    "code": "541213",
+    "title": "Tax Preparation Services",
+    "description": "Tax preparation firms prepare federal, state, and local income tax returns and provide related advisory services. The IRS and military financial readiness programs contract for tax assistance services to serve government employees and military personnel through the Volunteer Income Tax Assistance (VITA) and related programs.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Internal Revenue Service", "Department of Defense", "Department of Veterans Affairs"],
+    "typicalContractRange": "$50K - $2M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)"],
+    "slug": "541213-tax-preparation-services"
+  },
+  {
+    "code": "541211",
+    "title": "Offices of Certified Public Accountants",
+    "description": "CPA firms provide auditing, accounting, tax, and advisory services. Federal contracts include financial statement audits of agency programs, A-123 internal control reviews, single audits of federal grant recipients, and financial management consulting for CFO Act agencies.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Health and Human Services", "Department of Transportation"],
+    "typicalContractRange": "$250K - $25M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "SDVOSB"],
+    "slug": "541211-offices-of-certified-public-accountants"
+  },
+  {
+    "code": "238220",
+    "title": "Plumbing, Heating, and Air-Conditioning Contractors",
+    "description": "HVAC and plumbing contractors install and maintain heating, cooling, and plumbing systems in buildings. Federal contracts cover mechanical system installations and maintenance at government buildings, military facilities, VA medical centers, and federal office complexes.",
+    "sector": "23 - Construction",
+    "topAgencies": ["General Services Administration", "Department of Veterans Affairs", "Department of Defense", "Army Corps of Engineers"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone", "8(a)"],
+    "slug": "238220-plumbing-heating-air-conditioning-contractors"
+  },
+  {
+    "code": "238910",
+    "title": "Site Preparation Contractors",
+    "description": "Site preparation contractors excavate land, grade sites, and prepare them for construction through clearing, grading, and drainage work. Federal construction projects across all agencies require site preparation, making this a consistent source of contract opportunities particularly for local small businesses.",
+    "sector": "23 - Construction",
+    "topAgencies": ["Army Corps of Engineers", "General Services Administration", "Department of Defense", "Bureau of Land Management"],
+    "typicalContractRange": "$100K - $15M",
+    "commonSetAsides": ["Small Business", "HUBZone", "8(a)", "SDVOSB"],
+    "slug": "238910-site-preparation-contractors"
+  },
+  {
+    "code": "541712",
+    "title": "Research and Development in the Physical, Engineering, and Life Sciences (Nanotechnology)",
+    "description": "This specialized R&D code covers nanotechnology research including nano-materials, nano-scale devices, and related emerging science. DARPA, DOE national laboratories, NSF, and NIH fund nanotechnology research programs. Contract vehicles include SBIR/STTR awards and larger research contracts.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["DARPA", "Department of Energy", "National Science Foundation", "National Institutes of Health"],
+    "typicalContractRange": "$150K - $20M",
+    "commonSetAsides": ["Small Business", "SBIR/STTR"],
+    "slug": "541712-research-development-nanotechnology"
+  },
+  {
+    "code": "623110",
+    "title": "Nursing Care Facilities (Skilled Nursing Facilities)",
+    "description": "Skilled nursing facilities provide inpatient nursing care and related services to patients who require continuous nursing care. The VA Community Living Centers and VA-contracted community nursing homes generate federal contracting in this space to provide long-term care for veterans.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Veterans Affairs", "Department of Health and Human Services", "Indian Health Service"],
+    "typicalContractRange": "$500K - $25M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "WOSB"],
+    "slug": "623110-nursing-care-facilities-skilled-nursing"
+  },
+  {
+    "code": "484110",
+    "title": "General Freight Trucking, Local",
+    "description": "Local general freight trucking companies transport freight by truck within a local area. Federal agencies including DLA, military depots, and civilian agencies contract local freight trucking for material movement, deliveries to federal facilities, and last-mile logistics support.",
+    "sector": "48 - Transportation and Warehousing",
+    "topAgencies": ["Defense Logistics Agency", "Department of Defense", "General Services Administration", "Department of Veterans Affairs"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB", "8(a)"],
+    "slug": "484110-general-freight-trucking-local"
+  },
+  {
+    "code": "484121",
+    "title": "General Freight Trucking, Long-Distance, Truckload",
+    "description": "Long-distance truckload freight carriers haul full trailer loads over interstate routes. Federal contracting for long-distance trucking supports military equipment moves, government relocation services, DLA distribution, and general federal agency freight needs.",
+    "sector": "48 - Transportation and Warehousing",
+    "topAgencies": ["Defense Logistics Agency", "Military Surface Deployment and Distribution Command", "General Services Administration", "Department of Veterans Affairs"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "484121-general-freight-trucking-long-distance-truckload"
+  },
+  {
+    "code": "561720",
+    "title": "Janitorial Services",
+    "description": "Janitorial service companies clean and maintain the interiors of commercial and institutional buildings. Federal building cleaning contracts are one of the most frequent small business set-aside categories, covering thousands of federal offices, courthouses, military facilities, and VA centers.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["General Services Administration", "Department of Veterans Affairs", "Department of Defense", "Department of Justice"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "WOSB"],
+    "slug": "561720-janitorial-services"
+  },
+  {
+    "code": "336992",
+    "title": "Military Armored Vehicle, Tank, and Tank Component Manufacturing",
+    "description": "Manufacturers in this code produce military tanks, armored personnel carriers, and related combat vehicle components. This is an exclusively defense-oriented NAICS code with procurement concentrated at the Army's Program Executive Office Ground Combat Systems and Marine Corps Systems Command.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of the Army", "Marine Corps Systems Command", "Defense Logistics Agency", "Department of Defense"],
+    "typicalContractRange": "$1M - $500M+",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "336992-military-armored-vehicle-tank-manufacturing"
+  },
+  {
+    "code": "541430",
+    "title": "Graphic Design Services",
+    "description": "Graphic design firms create visual content for print, digital, and multimedia applications. Federal agencies contract graphic design for communications materials, public awareness campaigns, instructional design, and visual identity systems. Contracts tend to be smaller but numerous.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Government Publishing Office", "Department of Defense", "Department of Health and Human Services", "General Services Administration"],
+    "typicalContractRange": "$25K - $2M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541430-graphic-design-services"
+  },
+  {
+    "code": "624190",
+    "title": "Other Individual and Family Services",
+    "description": "Organizations under this code provide social services to individuals and families including crisis intervention, refugee resettlement, and other community support services. Federal contracts fund refugee and immigration services, family support programs, and social service case management.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Health and Human Services", "Department of Homeland Security", "Department of State", "Department of Labor"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB"],
+    "slug": "624190-other-individual-family-services"
+  },
+  {
+    "code": "561990",
+    "title": "All Other Support Services",
+    "description": "This residual code captures support services not classified elsewhere, including car pool arrangement, parking meter coin collection, and other miscellaneous support activities. Federal agencies use this code for unique administrative support requirements that do not fit standard categories.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Department of Transportation"],
+    "typicalContractRange": "$50K - $3M",
+    "commonSetAsides": ["Small Business", "HUBZone", "WOSB"],
+    "slug": "561990-all-other-support-services"
+  },
+  {
+    "code": "334220",
+    "title": "Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing",
+    "description": "Manufacturers produce radio transmitters, antennas, satellite communication equipment, and wireless infrastructure components. Military communications systems, satellite programs, and federal broadband initiatives drive significant procurement in this code.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of Defense", "Federal Communications Commission", "Department of Homeland Security", "NASA"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)"],
+    "slug": "334220-radio-tv-broadcasting-wireless-communications-equipment-manufacturing"
+  },
+  {
+    "code": "541820",
+    "title": "Public Relations Agencies",
+    "description": "Public relations firms help organizations communicate with target audiences through media relations, community engagement, and strategic communications planning. Federal PR contracts support agency communications programs, public health campaigns, military recruiting, and crisis communications.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "Department of Health and Human Services", "Department of Homeland Security", "Department of State"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541820-public-relations-agencies"
+  },
+  {
+    "code": "541910",
+    "title": "Marketing Research and Public Opinion Polling",
+    "description": "Market research and polling firms conduct surveys, focus groups, and data analysis to understand public opinion and consumer behavior. Federal agencies use these services for program evaluations, public health surveys, regulatory impact assessments, and citizen satisfaction measurements.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Health and Human Services", "Census Bureau", "Department of Defense", "Consumer Financial Protection Bureau"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541910-marketing-research-public-opinion-polling"
+  },
+  {
+    "code": "622110",
+    "title": "General Medical and Surgical Hospitals",
+    "description": "Hospitals providing general medical and surgical inpatient and outpatient care. Federal contracting in this space covers VA and DoD health system partnerships, where government medical facilities contract with civilian hospitals for specialized care, overflow capacity, and community care programs.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Veterans Affairs", "Department of Defense", "Indian Health Service"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "622110-general-medical-surgical-hospitals"
+  },
+  {
+    "code": "237110",
+    "title": "Water and Sewer Line and Related Structures Construction",
+    "description": "Contractors in this code build water mains, sewer lines, and related water/wastewater infrastructure. Federal construction contracts for water infrastructure on military bases, Indian reservations, and other federal lands provide consistent opportunities, particularly for smaller regional contractors.",
+    "sector": "23 - Construction",
+    "topAgencies": ["Army Corps of Engineers", "Environmental Protection Agency", "Bureau of Indian Affairs", "Department of Defense"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "237110-water-sewer-line-related-structures-construction"
+  },
+  {
+    "code": "519290",
+    "title": "Web Search Portals, Libraries, Archives, and Other Information Services",
+    "description": "This code covers digital information services, library operations, archival services, and web-based information portals. Federal agencies contract for digital library management, archival systems development, information management, and web portal operations to serve public and agency needs.",
+    "sector": "51 - Information",
+    "topAgencies": ["Library of Congress", "National Archives", "Department of Defense", "General Services Administration"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB"],
+    "slug": "519290-web-search-portals-libraries-archives-information-services"
+  },
+  {
+    "code": "541350",
+    "title": "Building Inspection Services",
+    "description": "Building inspection firms assess structures for code compliance, safety, quality, and condition. Federal contracts cover construction quality assurance inspections, infrastructure condition assessments, and pre-lease building evaluations for GSA-managed federal real estate.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["General Services Administration", "Department of Veterans Affairs", "Army Corps of Engineers", "Department of Defense"],
+    "typicalContractRange": "$25K - $2M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)", "HUBZone"],
+    "slug": "541350-building-inspection-services"
+  },
+  {
+    "code": "811310",
+    "title": "Commercial and Industrial Machinery and Equipment (except Automotive and Electronic) Repair and Maintenance",
+    "description": "This code covers repair and maintenance of commercial and industrial machinery including boilers, turbines, and manufacturing equipment. Federal facilities rely on these contractors to maintain critical infrastructure, power generation equipment, and specialized industrial machinery on military installations.",
+    "sector": "81 - Other Services (except Public Administration)",
+    "topAgencies": ["Department of Defense", "Department of Energy", "General Services Administration", "Tennessee Valley Authority"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone", "8(a)"],
+    "slug": "811310-commercial-industrial-machinery-equipment-repair-maintenance"
+  },
+  {
+    "code": "561410",
+    "title": "Document Preparation Services",
+    "description": "Document preparation establishments type, edit, format, and produce documents and records for clients. Federal contracts cover technical writing, document management, records digitization, and publishing support for agencies with high-volume documentation requirements.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Government Publishing Office", "Department of Defense", "General Services Administration", "Department of Veterans Affairs"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "561410-document-preparation-services"
+  },
+  {
+    "code": "336510",
+    "title": "Railroad Rolling Stock Manufacturing",
+    "description": "Manufacturers produce locomotives, railcars, and transit vehicles. Federal procurement includes Amtrak equipment, transit authority capital programs supported by FTA grants, and military rail equipment for installation railroads and strategic transportation.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Federal Railroad Administration", "Federal Transit Administration", "Department of Transportation", "Department of Defense"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business"],
+    "slug": "336510-railroad-rolling-stock-manufacturing"
+  },
+  {
+    "code": "621420",
+    "title": "Outpatient Mental Health and Substance Abuse Centers",
+    "description": "Outpatient mental health and substance use disorder treatment centers provide counseling, therapy, and treatment services. VA mental health programs, SAMHSA-funded grants, and DoD behavioral health contracts generate substantial federal procurement in this code.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Veterans Affairs", "Substance Abuse and Mental Health Services Administration", "Department of Defense", "Indian Health Service"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)", "WOSB"],
+    "slug": "621420-outpatient-mental-health-substance-abuse-centers"
+  },
+  {
+    "code": "541410",
+    "title": "Interior Design Services",
+    "description": "Interior design firms plan and supervise the design of building interiors. Federal contracts cover workspace design, patient care environment planning for VA facilities, and interior fit-outs for government-leased office space managed by GSA.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["General Services Administration", "Department of Veterans Affairs", "Department of State", "Department of Defense"],
+    "typicalContractRange": "$25K - $3M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541410-interior-design-services"
+  },
+  {
+    "code": "238160",
+    "title": "Roofing Contractors",
+    "description": "Roofing contractors install, repair, and maintain roof systems on buildings. Federal facilities require ongoing roof maintenance and replacement across military installations, government buildings, VA facilities, and other federally owned real property. Small business set-asides are common.",
+    "sector": "23 - Construction",
+    "topAgencies": ["General Services Administration", "Department of Veterans Affairs", "Department of Defense", "National Park Service"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone", "8(a)"],
+    "slug": "238160-roofing-contractors"
+  },
+  {
+    "code": "333415",
+    "title": "Air-Conditioning and Warm Air Heating Equipment and Commercial Refrigeration Equipment Manufacturing",
+    "description": "Manufacturers produce commercial HVAC systems, industrial chillers, and refrigeration equipment. Federal procurement covers large-scale HVAC systems for government buildings, military facilities, server room cooling, and specialized refrigeration for laboratories and medical facilities.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Department of Veterans Affairs", "Defense Logistics Agency"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "333415-air-conditioning-heating-commercial-refrigeration-equipment-manufacturing"
+  },
+  {
+    "code": "561710",
+    "title": "Exterminating and Pest Control Services",
+    "description": "Pest control firms provide extermination, fumigation, and prevention services to protect buildings and facilities. Federal facilities including military bases, federal office buildings, VA hospitals, and warehouses require regular pest management services under recurring service contracts.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Veterans Affairs", "Department of Agriculture"],
+    "typicalContractRange": "$25K - $1M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB", "8(a)"],
+    "slug": "561710-exterminating-pest-control-services"
+  },
+  {
+    "code": "811121",
+    "title": "Automotive Body, Paint, and Interior Repair and Maintenance",
+    "description": "This code covers repair and reconditioning of vehicle bodies, painting, and interior restoration. Federal fleet vehicle maintenance programs at GSA, DoD, and civilian agencies generate demand for body and paint repair services to maintain government vehicle fleets.",
+    "sector": "81 - Other Services (except Public Administration)",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Department of Veterans Affairs", "United States Postal Service"],
+    "typicalContractRange": "$25K - $1M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "811121-automotive-body-paint-interior-repair-maintenance"
+  },
+  {
+    "code": "423830",
+    "title": "Industrial and Personal Service Paper Merchant Wholesalers",
+    "description": "Wholesale distributors supply industrial paper, packaging materials, and janitorial supply paper products to institutional buyers. Federal agencies and military facilities contract for ongoing supply of consumable paper and janitorial products, often through GSA supply schedules.",
+    "sector": "42 - Wholesale Trade",
+    "topAgencies": ["General Services Administration", "Defense Logistics Agency", "Department of Veterans Affairs", "Department of Defense"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "423830-industrial-personal-service-paper-merchant-wholesalers"
+  },
+  {
+    "code": "541219",
+    "title": "Other Accounting Services",
+    "description": "This code covers accounting services not performed by CPAs, including bookkeeping, payroll services, and billing services. Federal agencies contract for payroll processing, financial data entry, and accounting support for programs requiring routine financial transaction management.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Health and Human Services", "Department of Transportation"],
+    "typicalContractRange": "$100K - $5M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541219-other-accounting-services"
+  },
+  {
+    "code": "336612",
+    "title": "Boat Building",
+    "description": "Boat builders manufacture commercial vessels, patrol boats, and military watercraft. Coast Guard patrol vessels, Navy small craft, Army watercraft, and NOAA research vessels represent the primary federal contracting market. Contracts range from small patrol boats to multi-vessel programs.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["United States Coast Guard", "Department of the Navy", "Department of the Army", "NOAA"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "336612-boat-building"
+  },
+  {
+    "code": "624310",
+    "title": "Vocational Rehabilitation Services",
+    "description": "Vocational rehabilitation providers deliver job training, counseling, and placement services to individuals with disabilities. The VA Vocational Rehabilitation and Employment program and Department of Labor workforce programs generate substantial federal contracting for vocational services.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Veterans Affairs", "Department of Labor", "Social Security Administration", "Department of Education"],
+    "typicalContractRange": "$250K - $15M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "WOSB", "8(a)"],
+    "slug": "624310-vocational-rehabilitation-services"
+  },
+  {
+    "code": "485210",
+    "title": "Interurban and Rural Bus Transportation",
+    "description": "Interurban bus operators provide passenger transportation between cities and to rural areas. Federal contracts include transportation services for military personnel, patient transport for VA facilities, and rural transportation programs funded by FTA.",
+    "sector": "48 - Transportation and Warehousing",
+    "topAgencies": ["Department of Veterans Affairs", "Department of Defense", "Federal Transit Administration", "Department of Transportation"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "485210-interurban-rural-bus-transportation"
+  },
+  {
+    "code": "541810",
+    "title": "Advertising Agencies",
+    "description": "Advertising agencies create and place advertising campaigns across media channels. Federal agencies contract for public awareness campaigns, military recruiting advertising, public health promotions, and agency communications programs. DoD advertising contracts for military recruiting are particularly large.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "Department of Health and Human Services", "Department of Transportation", "Consumer Financial Protection Bureau"],
+    "typicalContractRange": "$250K - $50M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541810-advertising-agencies"
+  },
+  {
+    "code": "237990",
+    "title": "Other Heavy and Civil Engineering Construction",
+    "description": "Contractors under this code build harbors, dams, levees, waterways, and other heavy civil infrastructure not elsewhere classified. Army Corps of Engineers flood control and navigation improvement projects, along with DoD infrastructure on overseas installations, are primary contract sources.",
+    "sector": "23 - Construction",
+    "topAgencies": ["Army Corps of Engineers", "Bureau of Reclamation", "Federal Emergency Management Agency", "Department of Transportation"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "237990-other-heavy-civil-engineering-construction"
+  },
+  {
+    "code": "334290",
+    "title": "Other Communications Equipment Manufacturing",
+    "description": "Manufacturers produce specialized communications equipment not classified elsewhere, including satellite terminals, military radios, interoperability systems, and secure communications devices. SOCOM, NSA, and military communications programs drive demand in this code.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of Defense", "National Security Agency", "Department of Homeland Security", "Federal Communications Commission"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)"],
+    "slug": "334290-other-communications-equipment-manufacturing"
+  },
+  {
+    "code": "812990",
+    "title": "All Other Personal Services",
+    "description": "This residual code captures personal services not classified elsewhere, including concierge services, genealogical research, and other miscellaneous personal assistance. Federal contracts in this code tend to be small and agency-specific, often supporting morale and welfare programs at military installations.",
+    "sector": "81 - Other Services (except Public Administration)",
+    "topAgencies": ["Department of Defense", "Department of Veterans Affairs", "General Services Administration"],
+    "typicalContractRange": "$25K - $1M",
+    "commonSetAsides": ["Small Business", "HUBZone", "WOSB"],
+    "slug": "812990-all-other-personal-services"
+  },
+  {
+    "code": "541612",
+    "title": "Human Resources Consulting Services",
+    "description": "HR consulting firms advise organizations on compensation, benefits, workforce planning, and talent management. Federal agencies contract HR consultants for workforce analysis, compensation studies, classification reviews, and human capital strategy development as required under OPM guidance.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Office of Personnel Management", "Department of Defense", "General Services Administration", "Department of Health and Human Services"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541612-human-resources-consulting-services"
+  },
+  {
+    "code": "922120",
+    "title": "Police Protection",
+    "description": "This code covers law enforcement agencies providing police protection. Contractors supporting federal law enforcement include background investigation firms, training providers, and technology vendors supporting patrol and investigative functions for FBI, DEA, ATF, and other federal law enforcement.",
+    "sector": "92 - Public Administration",
+    "topAgencies": ["Department of Justice", "Department of Homeland Security", "Federal Bureau of Investigation", "Drug Enforcement Administration"],
+    "typicalContractRange": "$250K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)"],
+    "slug": "922120-police-protection"
+  },
+  {
+    "code": "325412",
+    "title": "Pharmaceutical Preparation Manufacturing",
+    "description": "Pharmaceutical manufacturers produce finished dosage forms including tablets, capsules, and injectables. The VA and DoD pharmaceutical supply chain represents billions in annual federal procurement. The VA National Acquisition Center and Defense Health Agency Medical/Surgical Prime Vendor programs are key vehicles.",
+    "sector": "32 - Manufacturing",
+    "topAgencies": ["Department of Veterans Affairs", "Defense Health Agency", "Department of Health and Human Services", "Defense Logistics Agency"],
+    "typicalContractRange": "$1M - $500M",
+    "commonSetAsides": ["Small Business"],
+    "slug": "325412-pharmaceutical-preparation-manufacturing"
+  },
+  {
+    "code": "541720",
+    "title": "Research and Development in the Social Sciences and Humanities",
+    "description": "Social science R&D organizations conduct studies in economics, political science, sociology, and related fields. Federal contracts fund program evaluations, policy research, demographic studies, and behavioral science research for agencies ranging from NIH to NSF to DoD's Minerva Initiative.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Health and Human Services", "Department of Defense", "Department of Labor", "National Science Foundation"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541720-research-development-social-sciences-humanities"
+  },
+  {
+    "code": "336320",
+    "title": "Motor Vehicle Electrical and Electronic Equipment Manufacturing",
+    "description": "Manufacturers produce electronic systems for vehicles including engine control units, wiring harnesses, and vehicular computing systems. Defense ground vehicle modernization programs including JLTV, Abrams upgrades, and next-generation vehicle electronics drive procurement in this code.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of the Army", "Marine Corps Systems Command", "Defense Logistics Agency", "Department of Defense"],
+    "typicalContractRange": "$250K - $25M",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "336320-motor-vehicle-electrical-electronic-equipment-manufacturing"
+  },
+  {
+    "code": "562111",
+    "title": "Solid Waste Collection",
+    "description": "Solid waste collection firms provide refuse collection, hauling, and recycling services. Military installations, federal building complexes, and national parks require reliable solid waste management services. Contracts typically span multiple years with options for base plus option periods.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "National Park Service", "Department of Veterans Affairs"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB", "8(a)"],
+    "slug": "562111-solid-waste-collection"
+  },
+  {
+    "code": "541921",
+    "title": "Photography Studios, Portrait",
+    "description": "Portrait photography studios provide professional photography services for portraits and related imagery. Federal contracts include official portrait photography for senior officials, passport photo services at embassies, and event photography for agency programs.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of State", "Department of Defense", "General Services Administration"],
+    "typicalContractRange": "$10K - $500K",
+    "commonSetAsides": ["Small Business", "WOSB", "HUBZone"],
+    "slug": "541921-photography-studios-portrait"
+  },
+  {
+    "code": "339999",
+    "title": "All Other Miscellaneous Manufacturing",
+    "description": "This residual manufacturing code captures products not classified elsewhere, including signs, gaskets, foam products, and other specialty manufactured goods. Defense and civilian agencies procure specialized miscellaneous manufactured goods for facility operations, safety programs, and mission-specific requirements.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Defense Logistics Agency", "General Services Administration", "Department of Defense", "Department of Veterans Affairs"],
+    "typicalContractRange": "$25K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "339999-all-other-miscellaneous-manufacturing"
+  },
+  {
+    "code": "493110",
+    "title": "General Warehousing and Storage",
+    "description": "General warehousing firms store merchandise and goods in warehouse facilities. Federal contracting for warehousing supports DLA distribution networks, pre-positioned military equipment storage, and civilian agency inventory management programs.",
+    "sector": "49 - Transportation and Warehousing",
+    "topAgencies": ["Defense Logistics Agency", "General Services Administration", "Department of Veterans Affairs", "FEMA"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB", "8(a)"],
+    "slug": "493110-general-warehousing-storage"
+  },
+  {
+    "code": "488490",
+    "title": "Other Support Activities for Road Transportation",
+    "description": "This code covers motor vehicle inspection stations, weighbridge operations, and highway patrol support activities. Federal highway safety programs, military convoy support, and border inspection services generate contracting in this space.",
+    "sector": "48 - Transportation and Warehousing",
+    "topAgencies": ["Department of Transportation", "Department of Homeland Security", "Department of Defense", "Federal Highway Administration"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "488490-other-support-activities-road-transportation"
+  },
+  {
+    "code": "611310",
+    "title": "Colleges, Universities, and Professional Schools",
+    "description": "Higher education institutions provide degree programs and academic services. Federal research universities receive substantial DoD, NIH, and DOE funding through grants and contracts for basic research, applied research, and workforce development programs tied to national security priorities.",
+    "sector": "61 - Educational Services",
+    "topAgencies": ["Department of Defense", "National Institutes of Health", "Department of Energy", "National Science Foundation"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "HBCU/MI"],
+    "slug": "611310-colleges-universities-professional-schools"
+  },
+  {
+    "code": "238990",
+    "title": "All Other Specialty Trade Contractors",
+    "description": "This catch-all construction code covers specialty trade contractors not classified elsewhere including wrecking, water well drilling, and structural steel erection. Federal construction projects frequently require these specialized trade skills across military facilities, federal buildings, and infrastructure projects.",
+    "sector": "23 - Construction",
+    "topAgencies": ["Army Corps of Engineers", "General Services Administration", "Department of Veterans Affairs", "Department of Defense"],
+    "typicalContractRange": "$50K - $10M",
+    "commonSetAsides": ["Small Business", "HUBZone", "8(a)", "SDVOSB"],
+    "slug": "238990-all-other-specialty-trade-contractors"
+  },
+  {
+    "code": "519130",
+    "title": "Internet Publishing and Broadcasting and Web Search Portals",
+    "description": "Establishments in this code publish content exclusively on the internet or provide internet search portal services. Federal digital communications, agency websites, and e-government services generate contracting in this space, often through GSA digital services vehicles.",
+    "sector": "51 - Information",
+    "topAgencies": ["General Services Administration", "Department of Health and Human Services", "Department of Defense", "National Archives"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB", "HUBZone"],
+    "slug": "519130-internet-publishing-broadcasting-web-search-portals"
+  },
+  {
+    "code": "332710",
+    "title": "Machine Shops",
+    "description": "Machine shops produce precision machined parts using lathes, milling machines, and CNC equipment to customer specifications. Defense procurement of machined components for weapons systems, aircraft, ships, and vehicles generates consistent demand from small machine shops across the country.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Defense Logistics Agency", "Department of the Navy", "Department of the Army", "Department of the Air Force"],
+    "typicalContractRange": "$25K - $5M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone", "8(a)"],
+    "slug": "332710-machine-shops"
+  },
+  {
+    "code": "561510",
+    "title": "Travel Agencies",
+    "description": "Travel agencies arrange transportation and accommodations for travelers. The Defense Travel System and civilian travel management contracts represent the primary federal procurement channel, with the government spending billions annually on employee travel arrangements.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of State", "Department of Homeland Security"],
+    "typicalContractRange": "$250K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)"],
+    "slug": "561510-travel-agencies"
+  },
+  {
+    "code": "423450",
+    "title": "Medical, Dental, and Hospital Equipment and Supplies Merchant Wholesalers",
+    "description": "Wholesale distributors supply medical devices, dental equipment, and hospital supplies to healthcare facilities. The VA and DoD medical supply chains generate enormous procurement volume in this code through prime vendor programs and GSA medical supply schedules.",
+    "sector": "42 - Wholesale Trade",
+    "topAgencies": ["Department of Veterans Affairs", "Defense Health Agency", "Defense Logistics Agency", "Indian Health Service"],
+    "typicalContractRange": "$250K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "423450-medical-dental-hospital-equipment-supplies-merchant-wholesalers"
+  },
+  {
+    "code": "541613",
+    "title": "Marketing Consulting Services",
+    "description": "Marketing consultants develop go-to-market strategies, brand positioning, and marketing program frameworks. Federal agencies use marketing consultants for citizen engagement programs, agency brand development, and strategic communications planning for public-facing initiatives.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Health and Human Services", "Department of Defense", "Department of Transportation", "Consumer Financial Protection Bureau"],
+    "typicalContractRange": "$100K - $5M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541613-marketing-consulting-services"
+  },
+  {
+    "code": "237120",
+    "title": "Oil and Gas Pipeline and Related Structures Construction",
+    "description": "Pipeline contractors build oil, gas, and other fluid transmission pipelines and related pump stations. Federal energy infrastructure on federal lands and military fuel distribution systems generate procurement in this code. DOE and DoD are primary buyers.",
+    "sector": "23 - Construction",
+    "topAgencies": ["Department of Energy", "Department of Defense", "Army Corps of Engineers", "Bureau of Land Management"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone"],
+    "slug": "237120-oil-gas-pipeline-related-structures-construction"
+  },
+  {
+    "code": "335312",
+    "title": "Motor and Generator Manufacturing",
+    "description": "Manufacturers produce electric motors, generators, and motor-generator sets for industrial and defense applications. Military vehicle electrification, shipboard power systems, and base power generation programs drive federal demand. Navy and Army are primary buyers.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of the Navy", "Department of the Army", "Defense Logistics Agency", "Department of Energy"],
+    "typicalContractRange": "$250K - $25M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "335312-motor-generator-manufacturing"
+  },
+  {
+    "code": "921190",
+    "title": "Other General Government Support",
+    "description": "This code covers government administrative support activities not elsewhere classified. Contractors providing management support, program analysis, and administrative modernization services to government agencies use this code for multi-functional support contracts.",
+    "sector": "92 - Public Administration",
+    "topAgencies": ["Office of Management and Budget", "General Services Administration", "Department of Defense", "Department of Health and Human Services"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "8(a)", "SDVOSB", "HUBZone"],
+    "slug": "921190-other-general-government-support"
+  },
+  {
+    "code": "541922",
+    "title": "Commercial Photography",
+    "description": "Commercial photographers produce imagery for advertising, editorial, and technical documentation purposes. Federal agencies contract for product photography, technical documentation imagery, aerial photography for mapping projects, and official event coverage.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Defense", "USGS", "NOAA", "General Services Administration"],
+    "typicalContractRange": "$25K - $2M",
+    "commonSetAsides": ["Small Business", "WOSB", "HUBZone"],
+    "slug": "541922-commercial-photography"
+  },
+  {
+    "code": "624221",
+    "title": "Temporary Shelters",
+    "description": "Organizations providing temporary shelter services including emergency housing and short-term residential care. FEMA disaster housing programs, DoD family support services, and HUD transitional housing grants generate federal procurement in this space.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Federal Emergency Management Agency", "Department of Housing and Urban Development", "Department of Veterans Affairs", "Department of Homeland Security"],
+    "typicalContractRange": "$250K - $25M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone"],
+    "slug": "624221-temporary-shelters"
+  },
+  {
+    "code": "488510",
+    "title": "Freight Transportation Arrangement",
+    "description": "Freight brokers and third-party logistics providers arrange transportation services between shippers and carriers. Federal agencies contract freight brokers to manage complex logistics movements, particularly for overseas shipments, humanitarian aid, and military household goods moves.",
+    "sector": "48 - Transportation and Warehousing",
+    "topAgencies": ["Military Surface Deployment and Distribution Command", "Defense Logistics Agency", "USAID", "General Services Administration"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "488510-freight-transportation-arrangement"
+  },
+  {
+    "code": "561311",
+    "title": "Employment Placement Agencies",
+    "description": "Employment placement agencies help employers find permanent workers by matching candidates to open positions. Federal agencies use placement agencies for direct hire program support, executive search for senior technical positions, and talent acquisition consulting.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Office of Personnel Management", "Department of Defense", "General Services Administration", "Department of Health and Human Services"],
+    "typicalContractRange": "$100K - $5M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "561311-employment-placement-agencies"
+  },
+  {
+    "code": "334118",
+    "title": "Computer Terminal and Other Computer Peripheral Equipment Manufacturing",
+    "description": "Manufacturers produce monitors, keyboards, printers, and other computer peripheral devices. Federal IT hardware procurement for workstation refresh programs, ruggedized computing for field use, and specialized peripherals for accessibility requirements generate consistent demand.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Department of Veterans Affairs", "Department of Homeland Security"],
+    "typicalContractRange": "$50K - $10M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "334118-computer-terminal-peripheral-equipment-manufacturing"
+  },
+  {
+    "code": "611519",
+    "title": "Other Technical and Trade Schools",
+    "description": "Technical and trade schools provide vocational training in skilled trades, technology, and other occupational fields. Federal contracts fund apprenticeship programs, military transition training, veteran employment skills training, and Job Corps programming.",
+    "sector": "61 - Educational Services",
+    "topAgencies": ["Department of Labor", "Department of Veterans Affairs", "Department of Defense", "Department of Education"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB", "HUBZone"],
+    "slug": "611519-other-technical-trade-schools"
+  },
+  {
+    "code": "483211",
+    "title": "Inland Water Freight Transportation",
+    "description": "Inland water carriers transport freight on rivers, lakes, and other inland waterways. The Army Corps of Engineers navigation mission, military waterway transportation, and USACE civil works projects drive federal demand for inland water freight contractors.",
+    "sector": "48 - Transportation and Warehousing",
+    "topAgencies": ["Army Corps of Engineers", "Department of the Army", "NOAA", "Department of Transportation"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "483211-inland-water-freight-transportation"
+  },
+  {
+    "code": "331110",
+    "title": "Iron and Steel Mills and Ferroalloy Manufacturing",
+    "description": "Steel mills and ferroalloy producers manufacture raw steel and iron products for industrial use. Defense industrial base requirements for steel in ships, vehicles, weapons, and infrastructure create federal procurement opportunities primarily channeled through DLA and large prime contractors.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Defense Logistics Agency", "Department of the Navy", "Army Corps of Engineers", "Department of Defense"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business"],
+    "slug": "331110-iron-steel-mills-ferroalloy-manufacturing"
+  },
+  {
+    "code": "813110",
+    "title": "Religious Organizations",
+    "description": "Religious organizations provide religious services and may also deliver social and charitable programs. Federal contracts with faith-based organizations focus on social services delivery, refugee resettlement, emergency food programs, and community development activities funded through federal grants.",
+    "sector": "81 - Other Services (except Public Administration)",
+    "topAgencies": ["Department of Health and Human Services", "Department of State", "USAID", "Department of Homeland Security"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business"],
+    "slug": "813110-religious-organizations"
+  },
+  {
+    "code": "541350",
+    "title": "Building Inspection Services",
+    "description": "Building inspection firms assess structures for code compliance, structural integrity, and hazardous materials. Federal contracts for inspection services span construction quality assurance, pre-purchase assessments of federal real property, and post-disaster structural evaluations.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["General Services Administration", "Army Corps of Engineers", "Department of Veterans Affairs", "FEMA"],
+    "typicalContractRange": "$25K - $3M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)", "HUBZone"],
+    "slug": "541350-building-inspection-services-2"
+  },
+  {
+    "code": "621399",
+    "title": "Offices of All Other Miscellaneous Health Practitioners",
+    "description": "This code covers health practitioners not classified elsewhere including dietitians, audiologists, and occupational therapists. VA and DoD healthcare facilities contract for supplemental clinical services across allied health disciplines to augment government-employed clinical staff.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Veterans Affairs", "Department of Defense", "Indian Health Service", "Department of Health and Human Services"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "WOSB", "8(a)"],
+    "slug": "621399-offices-all-other-miscellaneous-health-practitioners"
+  },
+  {
+    "code": "541360",
+    "title": "Geophysical Surveying and Mapping Services",
+    "description": "Geophysical survey firms collect subsurface data using seismic, gravity, and magnetic survey techniques. USGS topographic mapping, DoD facility site characterization, and offshore energy resource surveys generate federal contracting in this specialized technical field.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["United States Geological Survey", "Department of Energy", "Army Corps of Engineers", "Bureau of Ocean Energy Management"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "541360-geophysical-surveying-mapping-services"
+  },
+  {
+    "code": "924110",
+    "title": "Administration of Air and Water Resource and Solid Waste Management Programs",
+    "description": "This public administration code covers environmental regulatory programs. Contractors supporting EPA, state environmental agencies, and DoD environmental compliance programs provide technical support, permit assistance, environmental monitoring, and regulatory compliance consulting.",
+    "sector": "92 - Public Administration",
+    "topAgencies": ["Environmental Protection Agency", "Department of Defense", "Department of the Interior", "Army Corps of Engineers"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "WOSB"],
+    "slug": "924110-administration-air-water-resource-solid-waste-management"
+  },
+  {
+    "code": "423610",
+    "title": "Electrical Apparatus and Equipment, Wiring Supplies, and Related Equipment Merchant Wholesalers",
+    "description": "Electrical supply distributors provide electrical components, switchgear, and wiring materials to construction and industrial buyers. Federal facility construction and maintenance programs drive demand for electrical supply wholesalers supporting government projects.",
+    "sector": "42 - Wholesale Trade",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Department of Veterans Affairs", "Army Corps of Engineers"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "423610-electrical-apparatus-equipment-wiring-supplies-merchant-wholesalers"
+  },
+  {
+    "code": "812320",
+    "title": "Drycleaning and Laundry Services (except Coin-Operated)",
+    "description": "Commercial laundry and dry cleaning services clean textiles and garments for institutional clients. Military uniform and linen cleaning at bases, hospital linen services at VA medical centers, and protective equipment cleaning for law enforcement are primary federal contracting areas.",
+    "sector": "81 - Other Services (except Public Administration)",
+    "topAgencies": ["Department of Defense", "Department of Veterans Affairs", "Department of Homeland Security", "Bureau of Prisons"],
+    "typicalContractRange": "$100K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB", "8(a)"],
+    "slug": "812320-drycleaning-laundry-services"
+  },
+  {
+    "code": "336415",
+    "title": "Guided Missile and Space Vehicle Propulsion Unit and Propulsion Unit Parts Manufacturing",
+    "description": "Manufacturers produce rocket motors, propulsion systems, and related components for guided missiles and space vehicles. This highly specialized defense industrial base code supports missile defense programs, launch vehicles, and tactical missile propulsion for DoD and NASA.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of Defense", "NASA", "Missile Defense Agency", "Department of the Air Force"],
+    "typicalContractRange": "$1M - $500M",
+    "commonSetAsides": ["Small Business"],
+    "slug": "336415-guided-missile-space-vehicle-propulsion-manufacturing"
+  },
+  {
+    "code": "541219",
+    "title": "Other Accounting Services",
+    "description": "Non-CPA accounting service providers perform bookkeeping, payroll processing, budget preparation, and accounts payable/receivable management. Federal agencies contract these services for program-level financial support, grant financial management, and financial data processing under interagency agreements.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Health and Human Services", "Department of Labor", "General Services Administration", "Small Business Administration"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541219-other-accounting-services-2"
+  },
+  {
+    "code": "334413",
+    "title": "Semiconductor and Related Device Manufacturing",
+    "description": "Semiconductor manufacturers produce integrated circuits, transistors, diodes, and related microelectronic components. Defense electronics programs including radar systems, missile guidance, and electronic warfare require trusted domestic semiconductor sources. Section 5949 of the NDAA restricts use of certain foreign chips.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of Defense", "Department of the Air Force", "Defense Microelectronics Activity", "National Security Agency"],
+    "typicalContractRange": "$1M - $200M",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "334413-semiconductor-related-device-manufacturing"
+  },
+  {
+    "code": "561621",
+    "title": "Security Systems Services (except Locksmiths)",
+    "description": "Security systems companies install and monitor electronic security systems including intrusion detection, access control, and video surveillance. Federal facility security upgrades, PACS installations, and monitoring services for government buildings drive consistent procurement in this code.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Department of Homeland Security", "Department of Veterans Affairs"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone", "8(a)"],
+    "slug": "561621-security-systems-services"
+  },
+  {
+    "code": "237210",
+    "title": "Land Subdivision",
+    "description": "Land subdivision firms prepare raw land for sale and development by subdividing lots, installing utilities, and creating infrastructure. Federal land disposal programs, military base realignment projects, and reclamation of former government lands create contracting opportunities in this space.",
+    "sector": "23 - Construction",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Bureau of Land Management", "Department of Housing and Urban Development"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone"],
+    "slug": "237210-land-subdivision"
+  },
+  {
+    "code": "621330",
+    "title": "Offices of Mental Health Practitioners (except Physicians)",
+    "description": "Mental health practitioners including psychologists, social workers, and licensed counselors provide outpatient behavioral health services. VA mental health expansion programs, DoD behavioral health contracts, and Tricare network agreements generate federal procurement for licensed mental health services.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Veterans Affairs", "Department of Defense", "Indian Health Service", "Substance Abuse and Mental Health Services Administration"],
+    "typicalContractRange": "$100K - $15M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "WOSB", "8(a)"],
+    "slug": "621330-offices-mental-health-practitioners"
+  },
+  {
+    "code": "332994",
+    "title": "Small Arms, Ordnance, and Ordnance Accessories Manufacturing",
+    "description": "Manufacturers produce pistols, rifles, ammunition, and ordnance accessories for military and law enforcement use. DoD, DHS, and law enforcement agencies are the primary buyers. This code encompasses a significant portion of defense small arms procurement, subject to ITAR and security requirements.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of the Army", "Department of Homeland Security", "Federal Bureau of Investigation", "Defense Logistics Agency"],
+    "typicalContractRange": "$100K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "332994-small-arms-ordnance-accessories-manufacturing"
+  },
+  {
+    "code": "532490",
+    "title": "Other Commercial and Industrial Machinery and Equipment Rental and Leasing",
+    "description": "Equipment rental companies lease industrial machinery, construction equipment, and specialized gear to businesses and government agencies. Federal emergency response programs, military training, and facility improvement projects all require rented heavy equipment for short-term needs.",
+    "sector": "53 - Real Estate and Rental and Leasing",
+    "topAgencies": ["Army Corps of Engineers", "FEMA", "Department of Defense", "General Services Administration"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "532490-other-commercial-industrial-machinery-equipment-rental-leasing"
+  },
+  {
+    "code": "611420",
+    "title": "Computer Training",
+    "description": "Computer training providers teach software applications, cybersecurity fundamentals, and IT skills to working professionals. Federal agencies require IT training for workforce capability development, FISMA compliance training, and DoD 8570/8140 certification requirements for cybersecurity roles.",
+    "sector": "61 - Educational Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Homeland Security", "Department of Veterans Affairs"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "8(a)", "SDVOSB", "HUBZone"],
+    "slug": "611420-computer-training"
+  },
+  {
+    "code": "332311",
+    "title": "Prefabricated Metal Building and Component Manufacturing",
+    "description": "Manufacturers produce prefabricated metal buildings, structural steel components, and modular building systems. Military forward operating base infrastructure, temporary facility programs, and government building expansion needs drive federal demand for pre-engineered metal building systems.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Army Corps of Engineers", "Department of Veterans Affairs"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "332311-prefabricated-metal-building-component-manufacturing"
+  },
+  {
+    "code": "922160",
+    "title": "Fire Protection",
+    "description": "Fire protection establishments operate fire suppression and emergency response programs. Contractors supporting federal fire protection provide fire alarm systems, suppression system installation and maintenance, and fire safety consulting for federal facilities.",
+    "sector": "92 - Public Administration",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Department of Veterans Affairs", "National Park Service"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "922160-fire-protection"
+  },
+  {
+    "code": "524291",
+    "title": "Claims Adjusting",
+    "description": "Claims adjusters assess insurance claims on behalf of insurance companies. Federal contracting for claims adjustment services occurs within federal insurance programs including flood insurance managed through FEMA and federal workers' compensation and liability claims programs.",
+    "sector": "52 - Finance and Insurance",
+    "topAgencies": ["Federal Emergency Management Agency", "Department of Labor", "Department of Justice"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)"],
+    "slug": "524291-claims-adjusting"
+  },
+  {
+    "code": "561210",
+    "title": "Facilities Support Services",
+    "description": "Facilities management contractors provide integrated operations and maintenance support for government facilities, managing multiple building services under a single contract. This bundled approach is popular for large installations and federal campuses where comprehensive support contracts are preferred.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Veterans Affairs", "NASA"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "561210-facilities-support-services-2"
+  },
+  {
+    "code": "334210",
+    "title": "Telephone Apparatus Manufacturing",
+    "description": "Manufacturers produce telephone handsets, PBX systems, and telecommunications switching equipment. Federal telecommunications procurement covers secure voice systems for classified environments, agency phone system upgrades, and unified communications platforms.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Homeland Security", "National Security Agency"],
+    "typicalContractRange": "$100K - $20M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)"],
+    "slug": "334210-telephone-apparatus-manufacturing"
+  },
+  {
+    "code": "562211",
+    "title": "Hazardous Waste Treatment and Disposal",
+    "description": "Hazardous waste treatment firms safely manage, treat, and dispose of regulated hazardous materials. DoD generates the largest volume of federal hazardous waste disposal needs from ammunition demilitarization, fuel storage tank cleanups, and industrial operations at military installations.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Defense", "Environmental Protection Agency", "Department of Energy", "Army Corps of Engineers"],
+    "typicalContractRange": "$250K - $20M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "562211-hazardous-waste-treatment-disposal"
+  },
+  {
+    "code": "423690",
+    "title": "Other Electronic Parts and Equipment, Not Elsewhere Classified, Merchant Wholesalers",
+    "description": "Wholesale distributors supply electronic components including capacitors, resistors, connectors, and electronic assemblies. DLA Electronics supply chain support, military spare parts distribution, and federal electronics procurement through GSA schedule drive demand.",
+    "sector": "42 - Wholesale Trade",
+    "topAgencies": ["Defense Logistics Agency", "Department of Defense", "General Services Administration", "NASA"],
+    "typicalContractRange": "$50K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "423690-other-electronic-parts-equipment-merchant-wholesalers"
+  },
+  {
+    "code": "561421",
+    "title": "Telephone Answering Services",
+    "description": "Telephone answering service companies handle inbound calls on behalf of clients, providing message taking, call routing, and basic customer support. Federal agencies contract these services for after-hours call handling, overflow support, and public inquiry lines for program offices.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Veterans Affairs", "Social Security Administration", "Internal Revenue Service", "Department of Health and Human Services"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "561421-telephone-answering-services"
+  },
+  {
+    "code": "515120",
+    "title": "Television Broadcasting",
+    "description": "Television broadcasting stations produce and transmit programming. Federal contracting for TV broadcasting support covers public affairs programming, training film production, and technical support for military broadcasting networks including American Forces Network.",
+    "sector": "51 - Information",
+    "topAgencies": ["Department of Defense", "Broadcasting Board of Governors", "Public Broadcasting Service", "Department of State"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB"],
+    "slug": "515120-television-broadcasting"
+  },
+  {
+    "code": "238350",
+    "title": "Finish Carpentry Contractors",
+    "description": "Finish carpentry contractors install millwork, cabinets, doors, and other wood finish elements in buildings. Federal facility renovation and new construction projects require finish carpentry for office space, courtrooms, and residential facilities on military installations.",
+    "sector": "23 - Construction",
+    "topAgencies": ["General Services Administration", "Department of Veterans Affairs", "Department of Defense", "Army Corps of Engineers"],
+    "typicalContractRange": "$25K - $3M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB", "8(a)"],
+    "slug": "238350-finish-carpentry-contractors"
+  },
+  {
+    "code": "488991",
+    "title": "Packing and Crating",
+    "description": "Packing and crating firms package goods for storage or shipment using specialized materials and techniques. Military household goods moves, government equipment shipping, and sensitive equipment preservation packaging generate consistent federal contracting in this specialized service.",
+    "sector": "48 - Transportation and Warehousing",
+    "topAgencies": ["Military Surface Deployment and Distribution Command", "Defense Logistics Agency", "Department of State", "Department of the Army"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "488991-packing-crating"
+  },
+  {
+    "code": "926120",
+    "title": "Regulation and Administration of Transportation Programs",
+    "description": "Government agencies regulating transportation modes including air, rail, and highway safety. Contractors supporting transportation regulatory programs provide technical analysis, safety inspection support, data systems development, and policy research for FAA, FHWA, and FRA programs.",
+    "sector": "92 - Public Administration",
+    "topAgencies": ["Department of Transportation", "Federal Aviation Administration", "Federal Highway Administration", "National Transportation Safety Board"],
+    "typicalContractRange": "$250K - $25M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB"],
+    "slug": "926120-regulation-administration-transportation-programs"
+  },
+  {
+    "code": "561790",
+    "title": "Other Services to Buildings and Dwellings",
+    "description": "This code covers building maintenance services including window cleaning, snow removal, and exterior building care not classified elsewhere. Federal facilities management programs contract these specialty building services to maintain the appearance and safety of government-owned and leased facilities.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["General Services Administration", "Department of Veterans Affairs", "Department of Defense", "National Park Service"],
+    "typicalContractRange": "$25K - $2M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB", "8(a)"],
+    "slug": "561790-other-services-buildings-dwellings"
+  },
+  {
+    "code": "611110",
+    "title": "Elementary and Secondary Schools",
+    "description": "K-12 educational institutions provide primary and secondary education. Federal contracting in this category supports DoD Dependent Schools on military installations, Bureau of Indian Education schools, and educational program support services for federally operated schools.",
+    "sector": "61 - Educational Services",
+    "topAgencies": ["Department of Defense Education Activity", "Bureau of Indian Education", "Department of Education"],
+    "typicalContractRange": "$100K - $20M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB"],
+    "slug": "611110-elementary-secondary-schools"
+  },
+  {
+    "code": "332312",
+    "title": "Fabricated Structural Metal Manufacturing",
+    "description": "Fabricated structural metal manufacturers produce beams, columns, angles, and other structural steel shapes for construction. Federal construction and infrastructure projects require fabricated steel for military facility construction, bridge components, and tower structures.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Army Corps of Engineers", "General Services Administration", "Department of Defense", "Department of Transportation"],
+    "typicalContractRange": "$100K - $20M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "332312-fabricated-structural-metal-manufacturing"
+  },
+  {
+    "code": "621511",
+    "title": "Medical Laboratories",
+    "description": "Medical laboratories perform clinical diagnostic testing on biological specimens. VA laboratory services, DoD clinical laboratories at military treatment facilities, and reference laboratory contracts for federal health programs generate substantial procurement in this code.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Veterans Affairs", "Defense Health Agency", "Centers for Disease Control and Prevention", "Indian Health Service"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "WOSB"],
+    "slug": "621511-medical-laboratories"
+  },
+  {
+    "code": "722511",
+    "title": "Full-Service Restaurants",
+    "description": "Full-service restaurants provide table-service dining. Federal contracts for restaurant services occur primarily at commissaries, officer clubs, and hospitality facilities on military installations, as well as cafeteria operations at federal agency headquarters.",
+    "sector": "72 - Accommodation and Food Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Veterans Affairs"],
+    "typicalContractRange": "$100K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "8(a)"],
+    "slug": "722511-full-service-restaurants"
+  },
+  {
+    "code": "541370",
+    "title": "Surveying and Mapping (except Geophysical) Services",
+    "description": "Survey firms provide land boundary surveys, topographic surveys, construction staking, and GIS mapping services. Federal land management agencies, Army Corps, DoD facility projects, and infrastructure programs require comprehensive surveying and geospatial data collection services.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Army Corps of Engineers", "USGS", "Bureau of Land Management", "Department of Defense"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "541370-surveying-mapping-services"
+  },
+  {
+    "code": "811112",
+    "title": "Automotive Exhaust System Repair",
+    "description": "Automotive exhaust repair shops service mufflers, catalytic converters, and exhaust systems on vehicles. Federal vehicle fleet maintenance programs, military motor pools, and civilian agency fleet operations contract for automotive exhaust services as part of comprehensive fleet maintenance.",
+    "sector": "81 - Other Services (except Public Administration)",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Postal Service", "Department of Veterans Affairs"],
+    "typicalContractRange": "$10K - $500K",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "811112-automotive-exhaust-system-repair"
+  },
+  {
+    "code": "561330",
+    "title": "Professional Employer Organizations",
+    "description": "Professional employer organizations (PEOs) provide co-employment and HR outsourcing services to businesses. Federal agencies contract PEO-style HR outsourcing for certain civilian functions, particularly for organizations transitioning HR management to shared service centers.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Defense", "Office of Personnel Management", "General Services Administration"],
+    "typicalContractRange": "$500K - $25M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)"],
+    "slug": "561330-professional-employer-organizations"
+  },
+  {
+    "code": "336350",
+    "title": "Motor Vehicle Transmission and Power Train Parts Manufacturing",
+    "description": "Manufacturers produce transmissions, differentials, and drive train components for military and commercial vehicles. DoD vehicle fleet sustainment through DLA and direct service contracting generates demand for transmission rebuild, spare parts, and new component manufacturing.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Defense Logistics Agency", "Department of the Army", "Marine Corps Logistics Command", "Department of Defense"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "336350-motor-vehicle-transmission-power-train-parts-manufacturing"
+  },
+  {
+    "code": "238140",
+    "title": "Masonry Contractors",
+    "description": "Masonry contractors build and repair structures using brick, concrete block, stone, and tile. Federal construction and restoration projects on historic government buildings, military facilities, and federal courthouses generate demand for specialized masonry trade contractors.",
+    "sector": "23 - Construction",
+    "topAgencies": ["General Services Administration", "Army Corps of Engineers", "National Park Service", "Department of Veterans Affairs"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB", "8(a)"],
+    "slug": "238140-masonry-contractors"
+  },
+  {
+    "code": "485310",
+    "title": "Taxi and Ridesharing Services",
+    "description": "Ground transportation providers offer point-to-point passenger transportation. Federal agencies contract ground transportation for official travel, patient transport to VA facilities, and shuttle services between government buildings and transportation hubs.",
+    "sector": "48 - Transportation and Warehousing",
+    "topAgencies": ["Department of Veterans Affairs", "General Services Administration", "Department of State", "Department of Defense"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "485310-taxi-ridesharing-services"
+  },
+  {
+    "code": "314120",
+    "title": "Curtain and Linen Mills",
+    "description": "Textile manufacturers produce curtains, draperies, linens, and similar textile furnishings. VA medical centers, military barracks, and federal facilities require large volumes of linen and window treatment products maintained under supply contracts.",
+    "sector": "31 - Manufacturing",
+    "topAgencies": ["Department of Veterans Affairs", "Defense Logistics Agency", "Department of Defense", "Bureau of Prisons"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "HUBZone", "8(a)"],
+    "slug": "314120-curtain-linen-mills"
+  },
+  {
+    "code": "531390",
+    "title": "Other Activities Related to Real Estate",
+    "description": "This code covers real estate services not elsewhere classified including property management, lease negotiation, and real estate consulting. Federal agencies use these services for GSA lease acquisition support, base realignment real property services, and property appraisal.",
+    "sector": "53 - Real Estate and Rental and Leasing",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Department of the Interior", "Department of Veterans Affairs"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "531390-other-activities-related-real-estate"
+  },
+  {
+    "code": "621210",
+    "title": "Offices of Dentists",
+    "description": "Dental offices provide general and specialized dental care. Federal contracting supports dental services at VA dental clinics, military dental treatment facilities, and Indian Health Service dental programs where contracted dental providers supplement government-employed dentists.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["Department of Veterans Affairs", "Department of Defense", "Indian Health Service"],
+    "typicalContractRange": "$100K - $15M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "WOSB", "8(a)"],
+    "slug": "621210-offices-of-dentists"
+  },
+  {
+    "code": "811211",
+    "title": "Consumer Electronics Repair and Maintenance",
+    "description": "Consumer electronics repair firms service televisions, audio equipment, and other consumer devices. Government-owned electronic equipment at military facilities, federal offices, and training centers requires maintenance and repair through established service contracts.",
+    "sector": "81 - Other Services (except Public Administration)",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Department of Veterans Affairs"],
+    "typicalContractRange": "$10K - $1M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "811211-consumer-electronics-repair-maintenance"
+  },
+  {
+    "code": "336419",
+    "title": "Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing",
+    "description": "Manufacturers produce specialized components for guided missiles, satellites, and space vehicles including guidance components, structural assemblies, and auxiliary systems. NASA, Missile Defense Agency, and Air Force Space Command are primary federal buyers.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["NASA", "Missile Defense Agency", "Department of the Air Force", "Department of Defense"],
+    "typicalContractRange": "$500K - $100M",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "336419-other-guided-missile-space-vehicle-parts-manufacturing"
+  },
+  {
+    "code": "611630",
+    "title": "Language Schools",
+    "description": "Language schools provide instruction in foreign languages and English as a second language. DLI (Defense Language Institute), State Department language programs, and intelligence community language training needs generate significant federal demand for language instruction services.",
+    "sector": "61 - Educational Services",
+    "topAgencies": ["Department of Defense", "Department of State", "Intelligence Community", "Department of Homeland Security"],
+    "typicalContractRange": "$100K - $20M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "611630-language-schools"
+  },
+  {
+    "code": "541490",
+    "title": "Other Specialized Design Services",
+    "description": "Specialized design firms provide fashion design, jewelry design, and other creative design services not elsewhere classified. Federal agencies contract for user experience design, information design, wayfinding systems, and visual design for public-facing programs and facilities.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["General Services Administration", "Department of Health and Human Services", "Department of Defense", "National Endowment for the Arts"],
+    "typicalContractRange": "$25K - $3M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541490-other-specialized-design-services"
+  },
+  {
+    "code": "541110",
+    "title": "Offices of Lawyers",
+    "description": "Law firms and attorneys provide legal services including litigation, contract review, regulatory advice, and legal research. Federal agencies contract outside legal counsel for specialized practice areas, litigation support, and situations where conflicts of interest preclude use of agency counsel.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Justice", "Department of Defense", "General Services Administration", "Securities and Exchange Commission"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)"],
+    "slug": "541110-offices-of-lawyers"
+  },
+  {
+    "code": "323111",
+    "title": "Commercial Printing (except Screen and Books)",
+    "description": "Commercial printers produce forms, stationery, brochures, and other printed materials for businesses and government agencies. The Government Publishing Office coordinates federal printing needs, but agencies also contract directly for printing of program materials, training content, and public communications.",
+    "sector": "32 - Manufacturing",
+    "topAgencies": ["Government Publishing Office", "Department of Defense", "Department of Health and Human Services", "General Services Administration"],
+    "typicalContractRange": "$10K - $2M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "323111-commercial-printing"
+  },
+  {
+    "code": "541191",
+    "title": "Title Abstract and Settlement Offices",
+    "description": "Title companies research property ownership, prepare abstracts of title, and facilitate real estate settlements. Federal real property transactions, land acquisitions for federal projects, and base closure real property transfers generate demand for title and settlement services.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["General Services Administration", "Department of Defense", "Bureau of Land Management", "Army Corps of Engineers"],
+    "typicalContractRange": "$25K - $2M",
+    "commonSetAsides": ["Small Business", "WOSB", "HUBZone"],
+    "slug": "541191-title-abstract-settlement-offices"
+  },
+  {
+    "code": "562920",
+    "title": "Materials Recovery Facilities",
+    "description": "Materials recovery facilities sort and process recyclable materials collected from recycling programs. DoD recycling programs, federal building sustainability initiatives, and installation waste management contracts drive procurement of MRF and recycling services at military and civilian government facilities.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Defense", "General Services Administration", "Environmental Protection Agency", "National Park Service"],
+    "typicalContractRange": "$50K - $3M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "562920-materials-recovery-facilities"
+  },
+  {
+    "code": "336430",
+    "title": "Motor Vehicle Gasoline Engine and Engine Parts Manufacturing",
+    "description": "Engine manufacturers produce gasoline powerplants and engine components for commercial and military ground vehicles. DoD vehicle fleet engine replacement programs, DLA supply chain for tactical vehicle engines, and military generator engine programs drive federal demand.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Defense Logistics Agency", "Department of the Army", "Marine Corps Logistics Command", "Department of Defense"],
+    "typicalContractRange": "$100K - $20M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "336430-motor-vehicle-gasoline-engine-parts-manufacturing"
+  },
+  {
+    "code": "541340",
+    "title": "Drafting Services",
+    "description": "Drafting firms prepare technical drawings, blueprints, and CAD models for engineering and construction projects. Federal facility design and construction projects, as-built documentation requirements, and engineering drawing updates for maintenance create consistent demand.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Army Corps of Engineers", "General Services Administration", "Department of Defense", "Department of Energy"],
+    "typicalContractRange": "$25K - $2M",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB", "8(a)"],
+    "slug": "541340-drafting-services"
+  },
+  {
+    "code": "561440",
+    "title": "Collection Agencies",
+    "description": "Collection agencies recover overdue accounts on behalf of creditors. Federal agencies contract collection services for delinquent federal debt including student loan default recovery, tax debt collection support, and recovery of overpaid federal benefits.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Department of Education", "Internal Revenue Service", "Department of the Treasury", "Social Security Administration"],
+    "typicalContractRange": "$250K - $25M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)"],
+    "slug": "561440-collection-agencies"
+  },
+  {
+    "code": "514210",
+    "title": "Data Processing, Hosting, and Related Services",
+    "description": "Data processing and hosting firms provide outsourced computing services including data entry, processing, and managed hosting. Federal agencies contract for large-scale data processing in benefits programs, tax processing, and health records management systems.",
+    "sector": "51 - Information",
+    "topAgencies": ["Social Security Administration", "Internal Revenue Service", "Department of Veterans Affairs", "Department of Health and Human Services"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business", "8(a)", "SDVOSB"],
+    "slug": "514210-data-processing-hosting-related-services"
+  },
+  {
+    "code": "561550",
+    "title": "Telephone Call Centers",
+    "description": "Call centers handle high volumes of inbound and outbound telephone contacts for clients. Federal agencies operate large call center programs for benefits inquiries, tax assistance, healthcare enrollment, and public information lines requiring significant contracted call center capacity.",
+    "sector": "56 - Administrative and Support and Waste Management and Remediation Services",
+    "topAgencies": ["Social Security Administration", "Internal Revenue Service", "Centers for Medicare and Medicaid Services", "Department of Veterans Affairs"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business", "8(a)", "WOSB", "HUBZone"],
+    "slug": "561550-telephone-call-centers"
+  },
+  {
+    "code": "488119",
+    "title": "Other Airport Operations",
+    "description": "Airport operations firms provide ground handling, baggage services, and airport facility management excluding air traffic control. Military airfield ground support, FAA facility support contracts, and airport privatization management programs are primary federal contracting areas.",
+    "sector": "48 - Transportation and Warehousing",
+    "topAgencies": ["Department of the Air Force", "Department of the Navy", "Federal Aviation Administration", "Department of Transportation"],
+    "typicalContractRange": "$500K - $20M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "488119-other-airport-operations"
+  },
+  {
+    "code": "333120",
+    "title": "Construction Machinery Manufacturing",
+    "description": "Manufacturers produce bulldozers, cranes, excavators, and other heavy construction equipment. Army Corps of Engineers, military construction programs, and civil works projects require specialized construction machinery. Foreign military sales programs also generate procurement.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Army Corps of Engineers", "Department of the Army", "Defense Logistics Agency", "Department of Defense"],
+    "typicalContractRange": "$500K - $50M",
+    "commonSetAsides": ["Small Business", "SDVOSB"],
+    "slug": "333120-construction-machinery-manufacturing"
+  },
+  {
+    "code": "611699",
+    "title": "All Other Miscellaneous Schools and Instruction",
+    "description": "This residual educational code covers instruction in driving, flying, art, music, and other skills not classified elsewhere. Federal contracts for driving and flight simulation training, weapons qualification instruction, and survival skills training at military installations fall under this code.",
+    "sector": "61 - Educational Services",
+    "topAgencies": ["Department of Defense", "Department of Veterans Affairs", "Department of Homeland Security"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)"],
+    "slug": "611699-all-other-miscellaneous-schools-instruction"
+  },
+  {
+    "code": "453998",
+    "title": "All Other Miscellaneous Store Retailers (except Tobacco Stores)",
+    "description": "Miscellaneous retail stores sell products not classified elsewhere. Military exchanges, base retail operations, and government-run convenience stores operate under various contracting arrangements, while the federal government also contracts for retail goods delivery for commissary and exchange programs.",
+    "sector": "44 - Retail Trade",
+    "topAgencies": ["Army and Air Force Exchange Service", "Navy Exchange Service Command", "Marine Corps Exchange", "Defense Commissary Agency"],
+    "typicalContractRange": "$250K - $25M",
+    "commonSetAsides": ["Small Business", "HUBZone", "8(a)"],
+    "slug": "453998-all-other-miscellaneous-store-retailers"
+  },
+  {
+    "code": "237130",
+    "title": "Power and Communication Line and Related Structures Construction",
+    "description": "Power and communications line contractors build electrical transmission systems, fiber optic networks, and telecommunications infrastructure. Utility infrastructure modernization on military installations, federal broadband expansion programs, and power grid resilience projects generate federal contracting.",
+    "sector": "23 - Construction",
+    "topAgencies": ["Department of Defense", "Department of Energy", "Army Corps of Engineers", "Department of Agriculture"],
+    "typicalContractRange": "$250K - $25M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone", "SDVOSB"],
+    "slug": "237130-power-communication-line-related-structures-construction"
+  },
+  {
+    "code": "624230",
+    "title": "Emergency and Other Relief Services",
+    "description": "Emergency relief organizations provide food, shelter, and other disaster assistance. FEMA disaster response contracts, USAID humanitarian programs, and DoD humanitarian assistance operations generate substantial federal procurement for emergency relief service providers.",
+    "sector": "62 - Health Care and Social Assistance",
+    "topAgencies": ["FEMA", "USAID", "Department of Defense", "Department of Health and Human Services"],
+    "typicalContractRange": "$500K - $100M",
+    "commonSetAsides": ["Small Business", "8(a)", "HUBZone"],
+    "slug": "624230-emergency-other-relief-services"
+  },
+  {
+    "code": "332919",
+    "title": "Other Metal Valve and Pipe Fitting Manufacturing",
+    "description": "Manufacturers produce valves, couplings, and pipe fittings from metals including brass, bronze, and stainless steel. Naval shipbuilding programs, military facility piping systems, and DLA supply chain support for pipeline components generate procurement in this manufacturing code.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of the Navy", "Defense Logistics Agency", "Army Corps of Engineers", "Department of Energy"],
+    "typicalContractRange": "$50K - $5M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "HUBZone"],
+    "slug": "332919-other-metal-valve-pipe-fitting-manufacturing"
+  },
+  {
+    "code": "522390",
+    "title": "Other Activities Related to Credit Intermediation",
+    "description": "This code covers loan servicers, check clearinghouses, and other credit support activities. Federal loan servicing programs including student loans, SBA loans, and USDA rural development loans generate contracts for loan administration, servicing, and collections support.",
+    "sector": "52 - Finance and Insurance",
+    "topAgencies": ["Department of Education", "Small Business Administration", "Department of Agriculture", "Department of Housing and Urban Development"],
+    "typicalContractRange": "$1M - $100M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)"],
+    "slug": "522390-other-activities-related-credit-intermediation"
+  },
+  {
+    "code": "541720",
+    "title": "Research and Development in the Social Sciences and Humanities",
+    "description": "Social and behavioral research organizations conduct policy-relevant studies including program evaluations, economic analyses, and social science research. OMB Circular A-11 program evaluations, impact studies for domestic programs, and behavioral economics research for federal agencies drive procurement.",
+    "sector": "54 - Professional, Scientific, and Technical Services",
+    "topAgencies": ["Department of Health and Human Services", "Department of Labor", "Department of Education", "National Science Foundation"],
+    "typicalContractRange": "$250K - $15M",
+    "commonSetAsides": ["Small Business", "WOSB", "8(a)", "HUBZone"],
+    "slug": "541720-research-development-social-sciences-2"
+  },
+  {
+    "code": "811411",
+    "title": "Home and Garden Equipment Repair and Maintenance",
+    "description": "Home and garden equipment repair shops service lawn mowers, generators, and outdoor power equipment. Federal installation grounds maintenance programs contract for equipment repair to maintain the extensive fleet of grounds maintenance machinery at military bases and federal campuses.",
+    "sector": "81 - Other Services (except Public Administration)",
+    "topAgencies": ["Department of Defense", "General Services Administration", "National Park Service", "Department of Veterans Affairs"],
+    "typicalContractRange": "$10K - $500K",
+    "commonSetAsides": ["Small Business", "HUBZone", "SDVOSB"],
+    "slug": "811411-home-garden-equipment-repair-maintenance"
+  },
+  {
+    "code": "334519",
+    "title": "Other Measuring and Controlling Device Manufacturing",
+    "description": "Manufacturers produce specialized measuring instruments, sensors, test equipment, and monitoring devices. Defense test and measurement programs, environmental monitoring for DoD facilities, and precision measurement equipment for research laboratories generate federal demand.",
+    "sector": "33 - Manufacturing",
+    "topAgencies": ["Department of Defense", "National Institute of Standards and Technology", "Department of Energy", "NASA"],
+    "typicalContractRange": "$100K - $10M",
+    "commonSetAsides": ["Small Business", "SDVOSB", "8(a)"],
+    "slug": "334519-other-measuring-controlling-device-manufacturing"
+  }
+]

@@ -1,0 +1,182 @@
+{
+  "state": "Illinois",
+  "abbreviation": "IL",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Businesses must register with the Illinois Secretary of State. A Business Registration Number is obtained through the Illinois Department of Revenue. Many municipalities require separate business licenses. Vendors seeking state contracts must register through the Illinois Procurement Gateway (IPG).",
+    "url": "https://www.ilsos.gov/departments/business_services/",
+    "types": [
+      "LLC",
+      "Corporation",
+      "Sole Proprietorship (assumed name filing with county clerk)",
+      "Partnership"
+    ]
+  },
+  "contractorLicense": {
+    "required": false,
+    "description": "Illinois does not have a statewide general contractor license. However, roofing contractors must be licensed (Roofing Industry Licensing Act). Plumbers, electricians, and other specialty trades require state licenses through IDFPR. Chicago and many other municipalities require local contractor licenses.",
+    "licensingBoard": "Illinois Department of Financial and Professional Regulation (IDFPR) for specialty trades",
+    "url": "https://idfpr.illinois.gov/",
+    "threshold": "Varies by trade and locality"
+  },
+  "certifications": [
+    {
+      "name": "Business Enterprise Program (BEP) — Minority-Owned",
+      "abbreviation": "MBE",
+      "description": "For businesses at least 51% owned, controlled, and managed by minority group members. Certified through CMS Business Enterprise Program.",
+      "certifyingAgency": "Illinois Department of Central Management Services (CMS), Business Enterprise Program",
+      "url": "https://cms.illinois.gov/businessenterprise.html",
+      "benefits": [
+        "Access to 20% BEP participation goal on state contracts",
+        "Sheltered market (set-aside) contracts under $100,000",
+        "Bid preference considerations"
+      ]
+    },
+    {
+      "name": "Business Enterprise Program (BEP) — Women-Owned",
+      "abbreviation": "WBE",
+      "description": "For businesses at least 51% owned, controlled, and managed by women.",
+      "certifyingAgency": "Illinois Department of Central Management Services (CMS)",
+      "url": "https://cms.illinois.gov/businessenterprise.html",
+      "benefits": [
+        "Access to 10% BEP female-owned participation goal",
+        "Sheltered market contracts",
+        "Bid preference considerations"
+      ]
+    },
+    {
+      "name": "Veteran-Owned Small Business",
+      "abbreviation": "VBE",
+      "description": "For businesses at least 51% owned by veterans. Illinois has both veteran-owned and service-disabled veteran-owned categories.",
+      "certifyingAgency": "Illinois Department of Central Management Services (CMS)",
+      "url": "https://cms.illinois.gov/businessenterprise.html",
+      "benefits": [
+        "Access to 3% veteran-owned business participation goal",
+        "Bid preferences"
+      ]
+    },
+    {
+      "name": "Persons with Disabilities Business Enterprise",
+      "abbreviation": "PBE",
+      "description": "For businesses at least 51% owned by persons with disabilities.",
+      "certifyingAgency": "Illinois Department of Central Management Services (CMS)",
+      "url": "https://cms.illinois.gov/businessenterprise.html",
+      "benefits": [
+        "Access to 2% participation goal [VERIFY current goal]",
+        "Sheltered market opportunities"
+      ]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated program for USDOT-assisted contracts administered by IDOT.",
+      "certifyingAgency": "Illinois Department of Transportation (IDOT)",
+      "url": "https://idot.illinois.gov/doing-business/procurements/disadvantaged-business-enterprise-program.html",
+      "benefits": [
+        "Access to DBE subcontracting goals on federal-aid transportation projects"
+      ]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000 (small purchase, no formal competition required [VERIFY current threshold])",
+    "informalBidding": "$10,001 - $100,000 (competitive process required, solicitation of multiple quotes)",
+    "formalBidding": "Above $100,000 (formal competitive sealed bidding or competitive sealed proposals required)",
+    "publicWorks": "Local public works over $25,000 require competitive bidding per Local Government Professional Services Selection Act",
+    "description": "Illinois Procurement Code (30 ILCS 500) governs state procurement. Small purchases under $100,000 may use simplified procedures. Contracts above $100,000 require formal competitive processes through the Illinois Procurement Gateway."
+  },
+  "setAsides": [
+    {
+      "program": "Business Enterprise Program (BEP) — Minority",
+      "targetPercentage": "20%",
+      "description": "State agencies must strive for 20% participation by minority-owned businesses. Business Enterprise for Minorities, Women, and Persons with Disabilities Act (30 ILCS 575)."
+    },
+    {
+      "program": "Business Enterprise Program — Female-Owned",
+      "targetPercentage": "10%",
+      "description": "State agencies must strive for 10% participation by female-owned businesses."
+    },
+    {
+      "program": "Veteran-Owned Business",
+      "targetPercentage": "3%",
+      "description": "State agencies must strive for 3% participation by veteran-owned small businesses."
+    },
+    {
+      "program": "Persons with Disabilities",
+      "targetPercentage": "2%",
+      "description": "State agencies must strive for 2% participation by businesses owned by persons with disabilities [VERIFY current goal]."
+    },
+    {
+      "program": "Sheltered Market",
+      "targetPercentage": "N/A",
+      "description": "Contracts under $100,000 may be set aside exclusively for BEP-certified firms (sheltered market procurements)."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Department of Central Management Services (CMS)",
+      "url": "https://cms.illinois.gov/",
+      "description": "Central procurement authority for Illinois. Manages statewide contracts, the BEP program, and the Illinois Procurement Gateway."
+    },
+    {
+      "name": "Illinois Department of Transportation (IDOT)",
+      "url": "https://idot.illinois.gov/",
+      "description": "Major construction procurement agency for transportation infrastructure."
+    },
+    {
+      "name": "Capital Development Board (CDB)",
+      "url": "https://cdb.illinois.gov/",
+      "description": "Manages design and construction of state buildings, universities, and facilities. Major construction procurement agency."
+    },
+    {
+      "name": "Illinois Tollway",
+      "url": "https://www.illinoistollway.com/",
+      "description": "Independent agency managing toll highway construction and maintenance. Significant procurement volume."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Illinois Procurement Gateway (IPG) / BidBuy",
+    "url": "https://www.bidbuy.illinois.gov/",
+    "description": "Illinois's centralized procurement portal. All state solicitations are posted on BidBuy. Vendors must register in the Illinois Procurement Gateway to receive bid notifications and submit responses."
+  },
+  "protestProcedures": {
+    "filingDeadline": "Within 14 calendar days after the protester knows or should have known of the facts giving rise to the protest",
+    "filingBody": "Chief Procurement Officer (CPO) for the applicable procurement category",
+    "process": "Bid protests must be filed in writing with the appropriate CPO (there are separate CPOs for general services, higher education, and construction). The CPO reviews and issues a decision. The procurement may be stayed pending resolution. Appeals go to the Procurement Policy Board and then to circuit court. 30 ILCS 500/20-80.",
+    "url": "https://cms.illinois.gov/procurement.html"
+  },
+  "paymentTerms": {
+    "standardDays": 90,
+    "promptPaymentAct": true,
+    "interestRate": "1% per month for general vendors; 2% per month only for certain Public Aid Code bills",
+    "description": "Illinois State Prompt Payment Act (30 ILCS 540) requires state agencies to pay within 90 days (since FY2012). Vendor invoices approved but not paid within 90 days accrue interest at 1% per month for general vendors. The 2% per month rate applies only to certain bills under the Public Aid Code. For construction, progress payments within 30 days of approved invoice. Note: Illinois has historically struggled with payment timeliness due to budget issues."
+  },
+  "bondingRequirements": {
+    "bidBond": "5-10% of bid amount for public construction",
+    "performanceBond": "100% of contract value for public construction (required by Public Construction Bond Act)",
+    "paymentBond": "100% of contract value for public construction",
+    "threshold": "Public Construction Bond Act (30 ILCS 550) requires bonds on all public construction contracts over $50,000",
+    "description": "The Illinois Public Construction Bond Act requires performance and payment bonds on public works. The Contractor Prompt Payment Act (815 ILCS 603) requires prime contractors to pay subcontractors within 15 days of receipt of payment from the public body."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1 million per occurrence / $2 million aggregate is standard for state contracts",
+    "workersComp": "Required for all employers. Illinois Workers' Compensation Act (820 ILCS 305). Penalties for non-compliance include criminal charges and civil liability.",
+    "additionalRequirements": "Auto liability ($1 million). Professional liability varies by contract. Umbrella coverage may be required for large projects. State of Illinois must be named as additional insured."
+  },
+  "uniqueRules": [
+    "Prevailing Wage: Illinois Prevailing Wage Act (820 ILCS 130) requires prevailing wages on all public works projects. Rates are set by the Illinois Department of Labor and are among the highest in the Midwest.",
+    "Responsible Bidder Ordinances: Many Illinois municipalities require bidders to meet additional 'responsible bidder' criteria including apprenticeship program participation, substance abuse testing, and OSHA training.",
+    "Business Enterprise Program (BEP): Illinois's BEP program is one of the most comprehensive state diversity programs, with specific goals for minority, female, veteran, and disability-owned businesses.",
+    "Illinois Works Jobs Act: Requires contractors on state-funded construction projects to employ apprentices, with a goal of increasing diversity in the construction trades.",
+    "Steel Products Procurement Act: Requires use of domestic steel in state construction projects (30 ILCS 565).",
+    "Illinois Contractor Prompt Payment Act: Requires prime contractors to pay subcontractors within 15 days of receiving payment from the public body (815 ILCS 603).",
+    "Disclosure Requirements: Bidders on state contracts must disclose campaign contributions, lobbyist relationships, and financial interests under the Illinois Procurement Code."
+  ],
+  "keyStatistics": [
+    "Illinois spends approximately $20 billion annually on state procurement across all agencies.",
+    "IDOT awards approximately $3-4 billion in construction contracts annually.",
+    "The Capital Development Board manages over $1 billion in annual construction spending.",
+    "Over 6,000 businesses are certified through the BEP program.",
+    "Illinois's prevailing wage rates for construction in the Chicago metro area are among the highest in the Midwest."
+  ]
+}

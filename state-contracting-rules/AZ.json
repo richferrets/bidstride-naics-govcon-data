@@ -1,0 +1,128 @@
+{
+  "state": "Arizona",
+  "abbreviation": "AZ",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Arizona requires businesses to register with the Arizona Corporation Commission (ACC) if forming an LLC or corporation. A Transaction Privilege Tax (TPT) license is required from the Arizona Department of Revenue for businesses engaged in taxable activities. Municipal business licenses may also be required.",
+    "url": "https://azdor.gov/transaction-privilege-tax",
+    "types": ["ACC Registration (LLC/Corp)", "TPT License", "Municipal business license (varies by city)"]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Arizona requires contractor licensing through the Registrar of Contractors (ROC). Licenses are required for any work over $1,000 (including labor and materials). License classifications include general residential (B), general commercial (B-1), and various specialty classifications.",
+    "licensingBoard": "Arizona Registrar of Contractors (ROC)",
+    "url": "https://roc.az.gov/"
+  },
+  "certifications": [
+    {
+      "name": "Small Business",
+      "abbreviation": "SB",
+      "description": "Arizona certifies small businesses for set-aside procurements through the State Procurement Office.",
+      "certifyingAgency": "Arizona State Procurement Office (SPO)",
+      "url": "https://spo.az.gov/",
+      "benefits": ["Eligibility for small business set-asides", "5% bid preference on certain contracts [VERIFY]"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "USDOT-mandated certification for federally-funded transportation projects, administered by ADOT.",
+      "certifyingAgency": "Arizona Department of Transportation (ADOT)",
+      "url": "https://azdot.gov/business/civil-rights-office/dbe-program",
+      "benefits": ["Eligibility for DBE goals on ADOT projects"]
+    },
+    {
+      "name": "Minority/Women Business Enterprise",
+      "abbreviation": "MBE/WBE",
+      "description": "Arizona does not have a state-level mandatory MBE/WBE program, but many local governments (Phoenix, Tucson) have their own programs. The state encourages voluntary inclusion.",
+      "certifyingAgency": "Various local governments (City of Phoenix, Maricopa County, etc.)",
+      "url": "https://www.phoenix.gov/eod/smbdp",
+      "benefits": ["Local government contract preferences", "Subcontracting goals on city/county projects"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000 (no competition required)",
+    "informalBidding": "$10,000 - $100,000 (written quotations required from at least 3 sources) [VERIFY thresholds]",
+    "formalBidding": "Above $100,000 (formal competitive sealed bidding per A.R.S. 41-2533 or competitive sealed proposals per A.R.S. 41-2534)",
+    "description": "Under the Arizona Procurement Code (A.R.S. Title 41, Chapter 23), purchases above the threshold require formal competitive bidding. Small purchases below $100,000 use simplified procedures. The State Procurement Office sets policy for executive agencies."
+  },
+  "setAsides": [
+    {
+      "program": "Arizona Small Business Set-Aside",
+      "targetPercentage": "Varies by agency — no statewide mandatory percentage",
+      "description": "Arizona encourages small business participation but does not mandate a specific percentage at the state level. Individual agencies may set their own goals."
+    },
+    {
+      "program": "Arizona Industries for the Blind / State Use Program",
+      "targetPercentage": "Mandatory first source for applicable products/services",
+      "description": "Under A.R.S. 41-2636, state agencies must procure certain goods/services from Arizona Industries for the Blind and correctional industries before going to open market."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Arizona State Procurement Office (SPO)",
+      "url": "https://spo.az.gov/",
+      "description": "Central procurement authority for state executive agencies. Sets policy and manages statewide contracts."
+    },
+    {
+      "name": "Arizona Department of Transportation (ADOT)",
+      "url": "https://azdot.gov/",
+      "description": "Transportation infrastructure procurement and DBE program administration."
+    },
+    {
+      "name": "Arizona Department of Administration (ADOA)",
+      "url": "https://doa.az.gov/",
+      "description": "Oversees general state operations including building construction procurement."
+    },
+    {
+      "name": "Arizona Department of Education",
+      "url": "https://www.azed.gov/",
+      "description": "Education-related procurement, including school construction."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Arizona Procurement Portal (APP) / ProcureAZ",
+    "url": "https://procure.az.gov/",
+    "description": "Arizona's electronic procurement system where state solicitations are posted and vendors register to receive notifications and submit bids."
+  },
+  "protestProcedures": {
+    "filingDeadline": "Protests of solicitation: before bid opening. Protests of award: 10 days after procurement officer's decision on a complaint (A.R.S. 41-2611 et seq.)",
+    "filingBody": "Director of the Department of Administration (appeal from procurement officer); then Superior Court",
+    "process": "Under A.R.S. 41-2611 et seq., a bidder first files a complaint with the procurement officer. If unsatisfied, the bidder may protest to the Director of the Department of Administration or their designee within 10 days. The Director issues a final administrative decision. Judicial review is available in Superior Court.",
+    "url": "https://spo.az.gov/"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "10% per annum under A.R.S. 35-342; construction contracts may have different rates under A.R.S. 34-221",
+    "description": "Under A.R.S. 35-342, state agencies must pay contractors within 30 days of receipt of a proper invoice. If payment is late, interest accrues at 10% per annum. For construction contracts specifically, A.R.S. 34-221 provides additional prompt payment protections with potentially different interest rates."
+  },
+  "bondingRequirements": {
+    "bidBond": "10% of bid amount or $10,000, whichever is greater [VERIFY]",
+    "performanceBond": "100% of contract price for public works",
+    "paymentBond": "100% of contract price for public works",
+    "threshold": "Public works contracts over $100,000 require performance and payment bonds (A.R.S. 34-222)",
+    "description": "Under A.R.S. 34-222, performance and payment bonds are required on public works contracts exceeding $100,000. Bid bonds are required on formally bid projects."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical requirement)",
+    "workersComp": "Required for all employers with 1+ employees (A.R.S. 23-901 et seq.). Arizona allows private insurance or self-insurance.",
+    "additionalRequirements": "Auto liability $1,000,000 CSL typical. Builder's risk may be required on construction contracts."
+  },
+  "uniqueRules": [
+    "Arizona has a state-level Procurement Code (A.R.S. Title 41, Chapter 23) that is comprehensive and modeled on the ABA Model Procurement Code.",
+    "Buy Arizona: State preference law (A.R.S. 34-241) provides a 5% preference for Arizona-based contractors on public works [VERIFY current status].",
+    "Prevailing wage: Arizona does NOT have a state prevailing wage law. Only federally-funded projects subject to federal Davis-Bacon apply.",
+    "Fingerprint clearance cards may be required for contractors working in sensitive environments (schools, prisons, etc.).",
+    "Alternative project delivery: Arizona allows Design-Build (A.R.S. 34-601), CM-at-Risk (A.R.S. 34-603), and Job-Order-Contracting (JOC) on public projects.",
+    "ProcureAZ registration is required for vendors doing business with the state.",
+    "Reciprocal preference: Arizona applies reciprocal preferences against out-of-state bidders whose states discriminate against Arizona bidders."
+  ],
+  "keyStatistics": [
+    "Arizona spends approximately $9 billion annually on state procurement [VERIFY current figure].",
+    "Arizona's Prompt Payment Act requires payment within 30 days with 1% monthly interest (A.R.S. 35-342).",
+    "Performance and payment bonds are required on Arizona public works over $100,000 (A.R.S. 34-222).",
+    "Arizona does not have a state-level prevailing wage law.",
+    "Arizona allows alternative project delivery methods including Design-Build and CM-at-Risk on public projects."
+  ]
+}

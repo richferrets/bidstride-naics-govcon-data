@@ -1,0 +1,152 @@
+{
+  "state": "Massachusetts",
+  "abbreviation": "MA",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Massachusetts requires businesses to register with the Secretary of the Commonwealth. A Certificate of Registration must be obtained from the Department of Revenue for tax purposes. Local licenses and permits vary by municipality.",
+    "url": "https://www.sec.state.ma.us/cor/coridx.htm",
+    "types": ["Secretary of the Commonwealth registration", "DOR Certificate of Registration", "Local business licenses/permits"]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Massachusetts requires a Construction Supervisor License (CSL) from the Board of Building Regulations and Standards for anyone supervising construction. Home Improvement Contractors must register with the Office of Consumer Affairs (HIC registration). Electrical, plumbing, and gas fitting contractors need separate state licenses.",
+    "licensingBoard": "Board of Building Regulations and Standards (CSL); Office of Consumer Affairs (HIC)",
+    "url": "https://www.mass.gov/construction-supervisor-licenses"
+  },
+  "certifications": [
+    {
+      "name": "Minority Business Enterprise",
+      "abbreviation": "MBE",
+      "description": "Massachusetts certifies minority-owned businesses through the Supplier Diversity Office (SDO) for procurement preferences.",
+      "certifyingAgency": "Supplier Diversity Office (SDO), Executive Office for Administration and Finance",
+      "url": "https://www.mass.gov/supplier-diversity-office-sdo",
+      "benefits": ["Procurement preferences", "Subcontracting goals on state contracts", "Listed in SDO directory"]
+    },
+    {
+      "name": "Women Business Enterprise",
+      "abbreviation": "WBE",
+      "description": "Massachusetts certifies women-owned businesses for procurement preferences through SDO.",
+      "certifyingAgency": "Supplier Diversity Office (SDO)",
+      "url": "https://www.mass.gov/supplier-diversity-office-sdo",
+      "benefits": ["Procurement preferences", "Subcontracting goals", "SDO directory listing"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "USDOT-mandated certification for federally-funded transportation projects, administered by MassDOT.",
+      "certifyingAgency": "Massachusetts Department of Transportation (MassDOT)",
+      "url": "https://www.mass.gov/disadvantaged-business-enterprise-dbe-program",
+      "benefits": ["Eligibility for DBE goals on MassDOT and MBTA projects"]
+    },
+    {
+      "name": "Veteran-Owned Business Enterprise",
+      "abbreviation": "VBE",
+      "description": "Massachusetts certifies veteran-owned businesses for procurement preferences.",
+      "certifyingAgency": "Supplier Diversity Office (SDO)",
+      "url": "https://www.mass.gov/supplier-diversity-office-sdo",
+      "benefits": ["Procurement preferences", "SDO directory listing"]
+    },
+    {
+      "name": "Service-Disabled Veteran-Owned Business Enterprise",
+      "abbreviation": "SDVOBE",
+      "description": "Massachusetts certifies service-disabled veteran-owned businesses for enhanced procurement preferences.",
+      "certifyingAgency": "Supplier Diversity Office (SDO)",
+      "url": "https://www.mass.gov/supplier-diversity-office-sdo",
+      "benefits": ["Enhanced procurement preferences", "SDO directory listing"]
+    },
+    {
+      "name": "Lesbian, Gay, Bisexual, Transgender Business Enterprise",
+      "abbreviation": "LGBTBE",
+      "description": "Massachusetts certifies LGBTBE businesses for procurement preferences through SDO.",
+      "certifyingAgency": "Supplier Diversity Office (SDO)",
+      "url": "https://www.mass.gov/supplier-diversity-office-sdo",
+      "benefits": ["Procurement preferences", "SDO directory listing"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000 (no competition required)",
+    "informalBidding": "$10,000 - $50,000 (sound business practices, documented quotes) [VERIFY thresholds]",
+    "formalBidding": "Above $50,000 (competitive sealed bidding per M.G.L. c.30B for local; M.G.L. c.7 for state)",
+    "description": "State procurement follows M.G.L. c.7 and 801 CMR 21.00. For construction, M.G.L. c.149 governs contracts over $150,000 (filed sub-bid) and M.G.L. c.30 applies to certain public works. The Division of Capital Asset Management and Maintenance (DCAMM) handles building projects."
+  },
+  "setAsides": [
+    {
+      "program": "Supplier Diversity Program (MBE/WBE)",
+      "targetPercentage": "Benchmark varies; historically ~10-15% [VERIFY current goals]",
+      "description": "Massachusetts sets supplier diversity benchmarks for MBE, WBE, and other certified firms on state contracts."
+    },
+    {
+      "program": "Small Business Purchasing Program (SBPP)",
+      "targetPercentage": "Varies",
+      "description": "Program that facilitates small business access to state procurement opportunities through COMMBUYS."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Operational Services Division (OSD)",
+      "url": "https://www.mass.gov/orgs/operational-services-division",
+      "description": "Central procurement authority for state agencies. Manages statewide contracts and COMMBUYS."
+    },
+    {
+      "name": "Division of Capital Asset Management and Maintenance (DCAMM)",
+      "url": "https://www.mass.gov/orgs/division-of-capital-asset-management-and-maintenance",
+      "description": "Manages state building construction projects. Contractors must be pre-qualified (DCAMM certification) to bid on building projects over $10 million [VERIFY threshold]."
+    },
+    {
+      "name": "Massachusetts Department of Transportation (MassDOT)",
+      "url": "https://www.mass.gov/orgs/massachusetts-department-of-transportation",
+      "description": "Transportation infrastructure procurement and DBE administration."
+    },
+    {
+      "name": "Supplier Diversity Office (SDO)",
+      "url": "https://www.mass.gov/supplier-diversity-office-sdo",
+      "description": "Certifies MBE, WBE, VBE, SDVOBE firms and promotes diversity in state procurement."
+    }
+  ],
+  "procurementPortal": {
+    "name": "COMMBUYS",
+    "url": "https://www.commbuys.com/",
+    "description": "Massachusetts' official electronic procurement system. All state solicitations are posted here. Vendors must register to bid and receive notifications."
+  },
+  "protestProcedures": {
+    "filingDeadline": "Varies; typically within 5-10 business days of award notification",
+    "filingBody": "The procuring agency; then appeal to the Operational Services Division or Superior Court",
+    "process": "Bid protests are filed with the contracting agency. For OSD-managed contracts, protests go to OSD. Construction bid protests under M.G.L. c.149 and c.30 may involve the Attorney General or Superior Court. Massachusetts does not have a centralized bid protest board like the federal GAO.",
+    "url": "https://www.mass.gov/orgs/operational-services-division"
+  },
+  "paymentTerms": {
+    "standardDays": 45,
+    "promptPaymentAct": true,
+    "interestRate": "Prime rate + 1.5%",
+    "description": "Under M.G.L. c.29, Section 29C (goods/services), the state must pay within 45 days of receipt of a proper invoice. For construction (M.G.L. c.30, Section 39K), progress payments within 30 days. Interest accrues at prime rate + 1.5% on late payments. Prime contractors must pay subcontractors within 30 days of receiving payment."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount (for construction over $25,000)",
+    "performanceBond": "50% of contract price (M.G.L. c.149, Sec.29 for building construction) [VERIFY — may be 100% for some projects]",
+    "paymentBond": "50% of contract price (M.G.L. c.149, Sec.29)",
+    "threshold": "Building construction over $25,000 requires bonds (M.G.L. c.149, Sec.29). Public works/highway over $25,000 (M.G.L. c.30, Sec.39M).",
+    "description": "Massachusetts has specific bonding requirements depending on the type of project. Filed sub-bid projects (M.G.L. c.149) and public works (M.G.L. c.30) have distinct bond requirements. Performance and payment bonds are typically 50% of contract value for building construction."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical requirement)",
+    "workersComp": "Required for all employers (M.G.L. c.152). Massachusetts is one of the stricter states — even sole proprietors and partners may need coverage.",
+    "additionalRequirements": "Auto liability $1,000,000 CSL. Professional liability for design services. Builder's risk for construction."
+  },
+  "uniqueRules": [
+    "Filed Sub-Bid Law (M.G.L. c.149, Sections 44A-44J): For building construction over $150,000, general contractors must accept the lowest responsible filed sub-bids in specified sub-trades. This is unique to Massachusetts and applies to most public building projects.",
+    "Prevailing Wage (M.G.L. c.149, Sections 26-27): Required on all public works construction contracts regardless of dollar amount.",
+    "DCAMM Contractor Certification: Contractors must be certified (pre-qualified) by DCAMM to bid on building construction projects over certain thresholds.",
+    "M.G.L. c.30B (Uniform Procurement Act) governs local procurement for cities and towns.",
+    "Designer Selection: Architectural and engineering services must be procured through a qualifications-based selection process (M.G.L. c.7, Section 38A½ et seq.).",
+    "Massachusetts has strong anti-fraud/anti-collusion provisions for public construction bidding.",
+    "Retainage on construction contracts is limited to 5% (M.G.L. c.149, Section 29F)."
+  ],
+  "keyStatistics": [
+    "Massachusetts spends approximately $8 billion annually on state procurement [VERIFY current figure].",
+    "The Filed Sub-Bid Law (M.G.L. c.149, Sections 44A-44J) makes Massachusetts unique — general contractors must accept lowest responsible sub-bids in specified trades on building projects over $150,000.",
+    "Prevailing wages are required on ALL Massachusetts public works regardless of project size (M.G.L. c.149, Sec. 26-27).",
+    "DCAMM contractor certification is required for bidding on state building construction projects.",
+    "Massachusetts' Prompt Payment Act requires state agencies to pay within 30 days."
+  ]
+}

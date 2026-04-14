@@ -1,0 +1,141 @@
+{
+  "state": "Washington",
+  "abbreviation": "WA",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Washington requires a Unified Business Identifier (UBI) number obtained through the Business Licensing Service (BLS) at the Department of Revenue. Most businesses also need a state business license and city-specific licenses depending on location.",
+    "url": "https://dor.wa.gov/open-business/apply-business-license",
+    "types": ["State Business License (UBI)", "City business license (varies by city)", "Specialty licenses (varies by trade)"]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Washington requires contractor registration through the Department of Labor & Industries (L&I). All contractors must register, obtain a contractor bond, and carry industrial insurance (workers' comp). The registration number is known as a 'contractor's registration number.'",
+    "licensingBoard": "Washington Department of Labor & Industries (L&I)",
+    "url": "https://www.lni.wa.gov/licensing-permits/contractors/"
+  },
+  "certifications": [
+    {
+      "name": "Minority and Women's Business Enterprise",
+      "abbreviation": "MWBE",
+      "description": "Washington certifies minority-owned (MBE) and women-owned (WBE) businesses through the Office of Minority and Women's Business Enterprises (OMWBE).",
+      "certifyingAgency": "Office of Minority and Women's Business Enterprises (OMWBE)",
+      "url": "https://omwbe.wa.gov/",
+      "benefits": ["Procurement preferences", "Set-aside eligibility", "Linked to state agency spending goals", "Technical assistance and training"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "USDOT-mandated certification for federally-funded transportation projects, administered by OMWBE.",
+      "certifyingAgency": "Office of Minority and Women's Business Enterprises (OMWBE)",
+      "url": "https://omwbe.wa.gov/certification/dbe-certification",
+      "benefits": ["Eligibility for DBE goals on WSDOT and transit projects"]
+    },
+    {
+      "name": "Small Business",
+      "abbreviation": "SB",
+      "description": "Washington self-certifies small businesses based on SBA size standards and the business being independently owned.",
+      "certifyingAgency": "Self-certification through WEBS",
+      "url": "https://des.wa.gov/services/contracting-purchasing/doing-business-state/small-business-programs",
+      "benefits": ["3% bid preference on some contracts [VERIFY]", "Small business set-asides", "Inclusion in small business directory"]
+    },
+    {
+      "name": "Veteran-Owned Business",
+      "abbreviation": "VOB",
+      "description": "Washington provides a 5% bid preference for certified veteran-owned businesses on state contracts per RCW 73.16.010.",
+      "certifyingAgency": "Washington Department of Veterans Affairs",
+      "url": "https://www.dva.wa.gov/",
+      "benefits": ["5% bid preference on state goods and services contracts", "Listed in veteran business directory"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000 (direct buy)",
+    "informalBidding": "$10,000 - $40,000 (limited competition / small works roster for public works)",
+    "formalBidding": "Above $40,000 for goods/services; above $350,000 for public works (competitive sealed bidding)",
+    "description": "Under RCW 39.04 (public works) and RCW 39.26 (goods/services), small works roster procedures apply for public works up to $350,000. For goods and services, formal competition is required above $40,000. Agencies can use limited competition for smaller purchases."
+  },
+  "setAsides": [
+    {
+      "program": "Minority and Women's Business Enterprise (MWBE)",
+      "targetPercentage": "10% MBE / 6% WBE [VERIFY current goals]",
+      "description": "State agencies have participation goals for MWBE firms. Goals are aspirational and vary by agency."
+    },
+    {
+      "program": "Veteran-Owned Business Preference",
+      "targetPercentage": "5% bid preference",
+      "description": "Veteran-owned businesses receive a 5% bid preference on applicable state contracts."
+    },
+    {
+      "program": "Washington Small Business",
+      "targetPercentage": "Varies by agency",
+      "description": "Agencies encouraged to maximize small business participation in procurement."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Washington Department of Enterprise Services (DES)",
+      "url": "https://des.wa.gov/",
+      "description": "Central procurement authority for state agencies. Manages master contracts and purchasing policies."
+    },
+    {
+      "name": "Washington State Department of Transportation (WSDOT)",
+      "url": "https://wsdot.wa.gov/",
+      "description": "Major infrastructure and transportation procurement."
+    },
+    {
+      "name": "Office of Minority and Women's Business Enterprises (OMWBE)",
+      "url": "https://omwbe.wa.gov/",
+      "description": "Certifies MWBE and DBE firms and promotes inclusion in state contracting."
+    },
+    {
+      "name": "Washington Technology Solutions (WaTech)",
+      "url": "https://watech.wa.gov/",
+      "description": "IT procurement and technology services for state agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Washington Electronic Business Solution (WEBS)",
+    "url": "https://pr-webs-vendor.des.wa.gov/",
+    "description": "Washington's online vendor registration and bid notification system. Vendors register to receive solicitation notifications based on commodity codes."
+  },
+  "protestProcedures": {
+    "filingDeadline": "Varies by agency; typically within 5-10 business days of award notification",
+    "filingBody": "The awarding agency; no centralized state protest board",
+    "process": "Washington does not have a centralized bid protest board. Protests are filed with the awarding agency per its specific protest procedures. For public works, RCW 39.04 governs. Unsuccessful protesters may seek judicial review in superior court. For DES-managed contracts, DES has its own protest process.",
+    "url": "https://des.wa.gov/services/contracting-purchasing"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "1% per month on late payments (RCW 39.76.011)",
+    "description": "Under RCW 39.76 (Prompt Payment Act), state agencies must pay within 30 days of receipt of a proper invoice or completion of the work, whichever is later. Interest accrues at 1% per month on overdue amounts. Prime contractors must pay subcontractors within 10 days of receiving payment."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount (standard for public works)",
+    "performanceBond": "100% of contract price for public works contracts",
+    "paymentBond": "100% of contract price for public works contracts",
+    "threshold": "Public works contracts over $35,000 require performance and payment bonds (RCW 39.08.010) [VERIFY current threshold]",
+    "description": "Under RCW 39.08, performance and payment bonds are required on public works contracts. Retainage of 5% is held in lieu of or in addition to bonds on smaller projects."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical state contract requirement)",
+    "workersComp": "Required — Washington is a monopolistic state fund state. All employers must obtain coverage through L&I or self-insure. No private workers' comp insurance.",
+    "additionalRequirements": "Auto liability $1,000,000 CSL. Washington's workers' comp system is unique — employers pay into the state fund through L&I, not private insurers."
+  },
+  "uniqueRules": [
+    "Washington is a monopolistic workers' comp state — coverage must be obtained through L&I, not private insurers.",
+    "Prevailing wage (RCW 39.12): Required on all public works projects regardless of dollar amount. Contractors must file intents and affidavits of wages paid.",
+    "Responsible Bidder Criteria (RCW 39.04.350): Bidders must meet criteria including valid contractor registration, workers' comp, and apprenticeship training requirements.",
+    "Apprenticeship requirements: Public works contracts over $1 million require 15% apprenticeship utilization [VERIFY threshold and percentage].",
+    "Retainage: 5% retainage held on public works contracts (RCW 60.28).",
+    "WEBS registration is required for vendors seeking state contracts and bid notifications.",
+    "Washington has a 'Buy Clean, Buy Fair' policy encouraging low-carbon materials in state-funded construction [VERIFY current status]."
+  ],
+  "keyStatistics": [
+    "Washington state spends approximately $10 billion annually on goods, services, and public works procurement [VERIFY current figure].",
+    "Washington's Prompt Payment Act requires payment within 30 days with 1% monthly interest on overdue amounts (RCW 39.76.011).",
+    "Prevailing wages are required on ALL Washington public works regardless of project size (RCW 39.12).",
+    "Veteran-owned businesses receive a 5% bid preference on state contracts.",
+    "Performance and payment bonds are required on public works contracts exceeding $35,000 (RCW 39.08)."
+  ]
+}

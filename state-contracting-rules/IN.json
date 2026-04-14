@@ -1,0 +1,161 @@
+{
+  "state": "Indiana",
+  "abbreviation": "IN",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Businesses must register with the Indiana Secretary of State. A Registered Retail Merchant Certificate is needed from the Indiana Department of Revenue for businesses collecting sales tax. Local business licenses may be required by cities and counties. State vendors must register through the Indiana Transparency Portal / INBiz system.",
+    "url": "https://www.in.gov/sos/business/",
+    "types": [
+      "LLC",
+      "Corporation",
+      "Sole Proprietorship (assumed business name filing with county recorder or Secretary of State)",
+      "Partnership"
+    ]
+  },
+  "contractorLicense": {
+    "required": false,
+    "description": "Indiana does not have a statewide general contractor license. However, plumbers, electricians, and HVAC contractors require licensing. Many municipalities (Indianapolis, Fort Wayne, etc.) require local contractor registration. Manufactured/modular home installers need state licensing.",
+    "licensingBoard": "Indiana Professional Licensing Agency (IPLA) for specialty trades",
+    "url": "https://www.in.gov/pla/",
+    "threshold": "N/A — no statewide general contractor license"
+  },
+  "certifications": [
+    {
+      "name": "Minority Business Enterprise",
+      "abbreviation": "MBE",
+      "description": "For businesses at least 51% owned and controlled by minority individuals. Certified through the Indiana Department of Administration (IDOA).",
+      "certifyingAgency": "Indiana Department of Administration (IDOA), Minority and Women's Business Enterprises Division",
+      "url": "https://www.in.gov/idoa/mwbe/",
+      "benefits": [
+        "Access to state MBE participation goals",
+        "Inclusion in certified vendor directory",
+        "Subcontracting opportunities"
+      ]
+    },
+    {
+      "name": "Women Business Enterprise",
+      "abbreviation": "WBE",
+      "description": "For businesses at least 51% owned and controlled by women.",
+      "certifyingAgency": "Indiana Department of Administration (IDOA)",
+      "url": "https://www.in.gov/idoa/mwbe/",
+      "benefits": [
+        "Access to state WBE participation goals",
+        "Inclusion in certified vendor directory"
+      ]
+    },
+    {
+      "name": "Indiana Veteran-Owned Small Business",
+      "abbreviation": "IVOSB",
+      "description": "For businesses at least 51% owned by Indiana veterans. Indiana has established a veteran-owned business certification program through IDOA.",
+      "certifyingAgency": "Indiana Department of Administration (IDOA)",
+      "url": "https://www.in.gov/idoa/",
+      "benefits": [
+        "Preference points in state solicitations",
+        "Inclusion in veteran-owned business directory"
+      ]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated program for USDOT-assisted contracts administered by INDOT.",
+      "certifyingAgency": "Indiana Department of Transportation (INDOT)",
+      "url": "https://www.in.gov/indot/doing-business-with-indot/disadvantaged-business-enterprise/",
+      "benefits": [
+        "Access to DBE subcontracting goals on federal-aid transportation projects",
+        "INDOT DBE goal typically 8-12% [VERIFY current goal]"
+      ]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $5,000 (purchase order, no formal competition required)",
+    "informalBidding": "$5,001 - $75,000 (solicitation of quotes from at least 3 vendors)",
+    "formalBidding": "Above $75,000 (formal Invitation for Bids or Request for Proposals required)",
+    "publicWorks": "Above $150,000 requires competitive sealed bidding for state public works (IC 5-16); local thresholds may be lower",
+    "description": "Indiana Code 5-22 governs state purchasing. The threshold for formal competition was raised to $75,000 [VERIFY if still current]. Public works procurement follows IC 5-16 and IC 36-1-12 (local). The Indiana Department of Administration manages centralized procurement."
+  },
+  "setAsides": [
+    {
+      "program": "Minority and Women's Business Enterprise",
+      "targetPercentage": "Goal varies by agency — typically 8-15% combined [VERIFY]",
+      "description": "Indiana requires state agencies to establish goals for MBE and WBE participation. IC 4-13-16.5 establishes the program. Specific percentage goals vary by agency and contract type."
+    },
+    {
+      "program": "Indiana Business Preference",
+      "targetPercentage": "N/A",
+      "description": "Indiana provides preference to Indiana businesses in tie-bid situations and may apply a preference factor for resident bidders. IC 5-22-15-20."
+    },
+    {
+      "program": "Buy Indiana",
+      "targetPercentage": "N/A",
+      "description": "State agencies are encouraged to purchase products manufactured or produced in Indiana when price and quality are comparable."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Indiana Department of Administration (IDOA)",
+      "url": "https://www.in.gov/idoa/",
+      "description": "Central procurement authority for Indiana state government. Manages statewide contracts, vendor registration, and the MWBE program."
+    },
+    {
+      "name": "Indiana Department of Transportation (INDOT)",
+      "url": "https://www.in.gov/indot/",
+      "description": "Major construction procurement agency for transportation infrastructure."
+    },
+    {
+      "name": "Indiana Finance Authority (IFA)",
+      "url": "https://www.in.gov/ifa/",
+      "description": "Manages infrastructure financing including wastewater, drinking water, and broadband projects."
+    },
+    {
+      "name": "Indiana Office of Technology (IOT)",
+      "url": "https://www.in.gov/iot/",
+      "description": "Manages IT procurement for state agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Indiana Transparency Portal / BuyIndiana",
+    "url": "https://www.in.gov/idoa/procurement/",
+    "description": "Indiana's centralized procurement portal. State solicitations are posted through the IDOA procurement division. Vendors register through the INBiz system to receive notifications and be eligible for state contracts."
+  },
+  "protestProcedures": {
+    "filingDeadline": "Within 15 days of the action being protested (award or specification issue)",
+    "filingBody": "Commissioner of the Department of Administration (IDOA)",
+    "process": "Protests must be filed in writing with the IDOA Commissioner, stating specific grounds, applicable law, and requested relief. The Commissioner issues a written decision. Protests do not automatically stay the procurement. Appeals may be taken to the courts. IC 4-13-16-6.",
+    "url": "https://www.in.gov/idoa/procurement/"
+  },
+  "paymentTerms": {
+    "standardDays": 35,
+    "promptPaymentAct": true,
+    "interestRate": "1% per month on payments past 35 days after proper invoice [VERIFY current rate]",
+    "description": "Indiana Prompt Payment Act (IC 5-17-5) requires the state to pay undisputed invoices within 35 days. For construction, retainage is typically limited to 10% and must be released within 60 days of substantial completion. Late payment interest accrues per the statute."
+  },
+  "bondingRequirements": {
+    "bidBond": "5-10% of bid amount for public works",
+    "performanceBond": "100% of contract value for public works over $200,000",
+    "paymentBond": "100% of contract value for public works over $200,000",
+    "threshold": "IC 5-16-5 and IC 36-1-12-13 require bonds on public works contracts over $200,000 [VERIFY current threshold]",
+    "description": "Indiana Code governs bonding requirements for public construction. Payment bonds are the primary remedy for subcontractors on public projects."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1 million per occurrence / $2 million aggregate is typical for state contracts",
+    "workersComp": "Required for all employers with one or more employees. IC 22-3-2. Indiana Workers' Compensation Board oversees compliance.",
+    "additionalRequirements": "Auto liability ($1 million). Professional liability varies by contract. State of Indiana named as additional insured."
+  },
+  "uniqueRules": [
+    "Common Wage: Indiana's Common Construction Wage law was repealed in 2015 (formerly IC 5-16-7). Indiana no longer has a state prevailing wage requirement. Only federal Davis-Bacon rates apply to federally-funded projects.",
+    "E-Verify: Indiana requires all public contractors to enroll in E-Verify and verify the work eligibility of new employees. IC 22-5-1.7.",
+    "Indiana Buy American: IC 5-16-8 requires iron and steel products used in public works to be manufactured in the United States, with certain exceptions.",
+    "Responsible Bidder: Indiana follows a lowest responsive and responsible bidder standard for public works, with responsibility criteria including capacity, experience, and financial stability.",
+    "Subcontractor Listing: Indiana may require bidders to list major subcontractors in their bids for certain public works projects.",
+    "Right-to-Work State: Indiana is a right-to-work state (IC 22-6-6), which affects labor relations on construction projects.",
+    "Public-Private Agreements: Indiana has been a leader in public-private partnerships (P3s) for infrastructure, including the Indiana Toll Road and other projects."
+  ],
+  "keyStatistics": [
+    "Indiana state government spends approximately $8-10 billion annually in procurement.",
+    "INDOT awards approximately $1.5-2 billion in construction contracts annually.",
+    "Indiana's repeal of the common construction wage in 2015 significantly changed the public works contracting landscape.",
+    "Indiana is one of the leading states for public-private partnerships in infrastructure.",
+    "Over 3,000 businesses are certified through the MWBE program."
+  ]
+}

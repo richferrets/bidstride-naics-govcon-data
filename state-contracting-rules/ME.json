@@ -1,0 +1,144 @@
+{
+  "state": "Maine",
+  "abbreviation": "ME",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Businesses must register with the Maine Secretary of State. Local business licenses or permits may be required by municipalities. Sales tax registration required through Maine Revenue Services. State vendors must register through the Maine Vendor/Bidder Registration system.",
+    "url": "https://www.maine.gov/sos/cec/corp/",
+    "types": [
+      "LLC",
+      "Corporation",
+      "Sole Proprietorship (trade name registration with Secretary of State)",
+      "Partnership"
+    ]
+  },
+  "contractorLicense": {
+    "required": false,
+    "description": "Maine does not have a statewide general contractor license. However, plumbers and electricians must be licensed by the state (Office of Professional and Occupational Regulation). Oil and solid fuel technicians, and some other specialty trades, also require state licensing. Some municipalities may require local permits.",
+    "licensingBoard": "Maine Office of Professional and Occupational Regulation (OPOR) for specialty trades",
+    "url": "https://www.maine.gov/pfr/professionallicensing/",
+    "threshold": "N/A — no statewide general contractor license"
+  },
+  "certifications": [
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated program for USDOT-assisted contracts administered by MaineDOT.",
+      "certifyingAgency": "Maine Department of Transportation (MaineDOT)",
+      "url": "https://www.maine.gov/mdot/civilrights/dbe/",
+      "benefits": [
+        "Access to DBE subcontracting goals on federal-aid transportation projects",
+        "MaineDOT DBE goal typically 3-6% [VERIFY current goal]"
+      ]
+    },
+    {
+      "name": "Woman-Owned Business",
+      "abbreviation": "WBE",
+      "description": "Maine does not have a formal state-level WBE certification program, but recognizes federal certifications and encourages women-owned business participation. Some local programs exist.",
+      "certifyingAgency": "No single state certifying agency; federal WOSB certification recognized",
+      "url": "https://www.sba.gov/federal-contracting/contracting-assistance-programs/women-owned-small-business-federal-contracting-program",
+      "benefits": [
+        "Federal WOSB set-aside eligibility",
+        "Recognition in state procurement tracking"
+      ]
+    },
+    {
+      "name": "Veteran-Owned Business",
+      "abbreviation": "VOB",
+      "description": "Maine encourages participation by veteran-owned businesses in state procurement but does not have a formal state-level certification. Federal VA VOSB/SDVOSB certifications are recognized.",
+      "certifyingAgency": "Federal VA for certification; Maine Bureau of General Services for state tracking",
+      "url": "https://www.maine.gov/dafs/bgs/purchasing/",
+      "benefits": [
+        "Recognition in state procurement",
+        "Encouraged participation"
+      ]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000 (direct purchase, purchase card)",
+    "informalBidding": "$10,001 - $25,000 (solicitation of at least 3 quotes)",
+    "formalBidding": "Above $25,000 (formal competitive sealed bidding or competitive proposals required)",
+    "publicWorks": "Above $25,000 requires competitive bidding; municipal thresholds may vary per local charter",
+    "description": "Title 5, Maine Revised Statutes (5 MRSA 1825-B) governs state purchasing. The Bureau of General Services (BGS) manages centralized procurement. Municipalities follow their own procurement ordinances within state framework."
+  },
+  "setAsides": [
+    {
+      "program": "Maine Business Preference",
+      "targetPercentage": "5% bid preference",
+      "description": "Maine gives a 5% bid preference to Maine resident businesses for state procurement. 5 MRSA 1825-B(7)."
+    },
+    {
+      "program": "Reciprocal Preference",
+      "targetPercentage": "N/A",
+      "description": "Maine applies reciprocal preference — if another state gives its residents a bidding preference, Maine will apply the same margin against bidders from that state."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Bureau of General Services (BGS)",
+      "url": "https://www.maine.gov/dafs/bgs/",
+      "description": "Central procurement authority for Maine state government under the Department of Administrative and Financial Services. Manages statewide contracts and the state purchasing process."
+    },
+    {
+      "name": "Maine Department of Transportation (MaineDOT)",
+      "url": "https://www.maine.gov/mdot/",
+      "description": "Major construction procurement agency for transportation infrastructure including highways, bridges, and airports."
+    },
+    {
+      "name": "Bureau of General Services, Division of Public Improvements",
+      "url": "https://www.maine.gov/dafs/bgs/public-improvements/",
+      "description": "Manages state building construction, renovation, and capital improvement projects."
+    },
+    {
+      "name": "Office of Information Technology (OIT)",
+      "url": "https://www.maine.gov/oit/",
+      "description": "Manages IT procurement for state agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Maine State Purchasing / BidExpress",
+    "url": "https://www.maine.gov/dafs/bgs/purchasing/",
+    "description": "Maine posts state solicitations through the Bureau of General Services website. MaineDOT uses BidExpress for transportation construction bids. Vendors should monitor both platforms for opportunities."
+  },
+  "protestProcedures": {
+    "filingDeadline": "Within 15 calendar days of the action being protested",
+    "filingBody": "Director of the Bureau of General Services (first level)",
+    "process": "Protests must be filed in writing with the BGS Director, identifying the solicitation, grounds for protest, and requested relief. The Director reviews and issues a written decision. If unresolved, protests may be appealed through administrative processes or to Superior Court. 5 MRSA 1825-E [VERIFY specific statute section].",
+    "url": "https://www.maine.gov/dafs/bgs/purchasing/"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "1% per month on payments past 30 days (12% per annum) [VERIFY current rate]",
+    "description": "Maine's prompt payment provisions (5 MRSA 1825-F [VERIFY]) require the state to pay undisputed invoices within 30 days. For construction, progress payments within 30 days. Retainage typically limited to 5%."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount for public construction projects",
+    "performanceBond": "100% of contract value for public construction over $25,000 [VERIFY threshold]",
+    "paymentBond": "100% of contract value for public construction over $25,000",
+    "threshold": "14 MRSA 871 requires bonds on public construction over certain thresholds [VERIFY]",
+    "description": "Maine requires performance and payment bonds on public construction projects. Payment bonds are the primary remedy for unpaid subcontractors on public projects. Bond claims must be filed within specific timeframes."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1 million per occurrence / $2 million aggregate is standard for state contracts",
+    "workersComp": "Required for all employers with one or more employees. 39-A MRSA. Maine Workers' Compensation Board oversees compliance.",
+    "additionalRequirements": "Auto liability ($1 million). Professional liability varies by contract. State of Maine named as additional insured."
+  },
+  "uniqueRules": [
+    "Prevailing Wage: Maine requires prevailing wages on state-funded construction projects over $50,000. 26 MRSA 1301-1315 (Maine's Prevailing Wage Law). Rates set by the Maine Department of Labor.",
+    "Small State Dynamics: Maine is a small state with a relatively small procurement market. Personal relationships and reputation carry significant weight. Many contracts are awarded to known vendors.",
+    "Pine Tree Development Zone: Businesses in Pine Tree Development Zones may receive tax incentives that improve competitiveness on state contracts.",
+    "Green Building: Maine has been a leader in sustainable/green building practices. State construction projects may include LEED or similar green building requirements.",
+    "Energy Efficiency Requirements: Maine Building Code includes above-average energy efficiency requirements for state buildings.",
+    "Subcontractor Payment: Maine requires prime contractors to pay subcontractors within 7 days of receipt of payment from the owner for retainage and within specified periods for progress payments [VERIFY exact timeframe].",
+    "Local Preference Limited: While Maine provides an in-state preference, it limits the ability of municipalities to impose additional local preferences on state-funded projects."
+  ],
+  "keyStatistics": [
+    "Maine state government annual budget is approximately $8-9 billion total, with procurement spending of $1.5-2 billion [VERIFY].",
+    "MaineDOT awards approximately $300-500 million in construction contracts annually.",
+    "Maine's small business community is the backbone of the construction industry — over 90% of contractors employ fewer than 20 people.",
+    "Maine's prevailing wage rates are moderate compared to other New England states, making it competitive for regional contractors.",
+    "The state has invested heavily in broadband infrastructure in recent years, creating new contracting opportunities in technology deployment."
+  ]
+}

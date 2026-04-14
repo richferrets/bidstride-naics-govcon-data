@@ -1,0 +1,151 @@
+{
+  "state": "District of Columbia",
+  "abbreviation": "DC",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "DC requires a Basic Business License (BBL) from the Department of Licensing and Consumer Protection (DLCP). All businesses operating in DC must have a BBL. Businesses must also register with the DC Office of Tax and Revenue.",
+    "url": "https://dlcp.dc.gov/service/basic-business-license",
+    "types": ["Basic Business License (BBL)", "DC Tax Registration", "Clean Hands Certificate"]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "DC requires contractor licensing through the Department of Licensing and Consumer Protection (DLCP). General contractors, electrical, plumbing, HVAC, and other specialty trades must be licensed. The BBL endorsement for construction is required.",
+    "licensingBoard": "DC Department of Licensing and Consumer Protection (DLCP)",
+    "url": "https://dlcp.dc.gov/"
+  },
+  "certifications": [
+    {
+      "name": "Certified Business Enterprise",
+      "abbreviation": "CBE",
+      "description": "DC's primary certification for local small businesses. CBE certification provides significant procurement advantages including bid preferences, set-asides, and bonding assistance. Subtypes include small, disadvantaged, resident-owned, longtime resident, and local business enterprise.",
+      "certifyingAgency": "DC Department of Small and Local Business Development (DSLBD)",
+      "url": "https://dslbd.dc.gov/page/cbe-certification",
+      "benefits": ["Up to 12% bid preference", "Set-aside eligibility", "Bonding assistance", "Subcontracting requirements", "Priority on DC government contracts"]
+    },
+    {
+      "name": "Small Business Enterprise",
+      "abbreviation": "SBE",
+      "description": "Subset of CBE for small businesses meeting size standards. Part of the CBE program.",
+      "certifyingAgency": "DC Department of Small and Local Business Development (DSLBD)",
+      "url": "https://dslbd.dc.gov/page/cbe-certification",
+      "benefits": ["12% bid reduction preference", "50% set-aside eligibility", "Subcontracting goals"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "USDOT-mandated certification for federally-funded transportation projects, administered by DDOT.",
+      "certifyingAgency": "DC Department of Transportation (DDOT)",
+      "url": "https://ddot.dc.gov/",
+      "benefits": ["Eligibility for DBE goals on DDOT and WMATA-related projects"]
+    },
+    {
+      "name": "Resident-Owned Business",
+      "abbreviation": "ROB",
+      "description": "Subset of CBE for businesses owned by DC residents. Provides additional preference points.",
+      "certifyingAgency": "DC Department of Small and Local Business Development (DSLBD)",
+      "url": "https://dslbd.dc.gov/page/cbe-certification",
+      "benefits": ["Additional preference points beyond base CBE", "Enhanced set-aside eligibility"]
+    },
+    {
+      "name": "Veteran-Owned Business Enterprise",
+      "abbreviation": "VOB",
+      "description": "Subset of CBE for veteran-owned businesses. Provides additional preference points.",
+      "certifyingAgency": "DC Department of Small and Local Business Development (DSLBD)",
+      "url": "https://dslbd.dc.gov/page/cbe-certification",
+      "benefits": ["Additional preference points", "Enhanced procurement advantages"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000 (micro-purchase — no competition required)",
+    "informalBidding": "$10,000 - $100,000 (small purchase procedures)",
+    "formalBidding": "Above $100,000 (competitive sealed bidding or proposals per DC Code 2-354.01 et seq.)",
+    "description": "Under the DC Procurement Practices Reform Act (DC Code Title 2, Chapter 3A), purchases above $100,000 require formal competitive procedures. The Office of Contracting and Procurement (OCP) manages procurement for most DC agencies."
+  },
+  "setAsides": [
+    {
+      "program": "Certified Business Enterprise (CBE) Set-Aside",
+      "targetPercentage": "50% of contracts set aside for CBE firms",
+      "description": "DC law requires that 50% of the dollar volume of government contracts be set aside for CBE-certified businesses. This is one of the most aggressive local preference programs in the country."
+    },
+    {
+      "program": "Subcontracting Requirements",
+      "targetPercentage": "35% CBE subcontracting on non-set-aside contracts",
+      "description": "On contracts not fully set aside for CBEs, prime contractors must subcontract at least 35% to CBE-certified firms."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "DC Office of Contracting and Procurement (OCP)",
+      "url": "https://ocp.dc.gov/",
+      "description": "Central procurement authority for DC government. Manages solicitations and contract awards for most agencies."
+    },
+    {
+      "name": "DC Department of Small and Local Business Development (DSLBD)",
+      "url": "https://dslbd.dc.gov/",
+      "description": "Administers CBE certification and monitors compliance with small business requirements."
+    },
+    {
+      "name": "DC Department of Transportation (DDOT)",
+      "url": "https://ddot.dc.gov/",
+      "description": "Transportation infrastructure procurement and DBE program."
+    },
+    {
+      "name": "DC Department of General Services (DGS)",
+      "url": "https://dgs.dc.gov/",
+      "description": "Manages DC government buildings, construction, and capital improvement projects."
+    },
+    {
+      "name": "Office of the Chief Technology Officer (OCTO)",
+      "url": "https://octo.dc.gov/",
+      "description": "IT procurement for DC government agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "DC Office of Contracting and Procurement Portal",
+    "url": "https://ocp.dc.gov/page/district-e-sourcing-application",
+    "description": "DC posts solicitations through its OCP website and e-sourcing platform. Vendors must register to receive notifications and submit bids."
+  },
+  "protestProcedures": {
+    "filingDeadline": "10 business days after knowledge of the basis for protest (DC Code 2-360.08)",
+    "filingBody": "DC Contract Appeals Board (CAB)",
+    "process": "Under DC Code 2-360.08, bid protests are filed with the DC Contract Appeals Board (CAB). The CAB is an independent tribunal that hears procurement protests and contract disputes. Decisions can be appealed to the DC Court of Appeals. DC's protest process is more formal and structured than many states.",
+    "url": "https://cab.dc.gov/"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "1.5% per month on late payments (DC Quick Payment Act)",
+    "description": "Under the DC Quick Payment Act (DC Code 2-221.01 et seq.), DC agencies must pay within 30 days of receipt of a proper invoice. Interest accrues at 1.5% per month on overdue amounts. This is one of the higher penalty rates nationally. Prime contractors must pay subcontractors within 7 days of receiving payment."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount (standard for construction)",
+    "performanceBond": "100% of contract price for construction contracts",
+    "paymentBond": "100% of contract price for construction contracts",
+    "threshold": "Construction contracts over $100,000 require performance and payment bonds (DC Code 2-357.02)",
+    "description": "DC requires performance and payment bonds on construction contracts exceeding $100,000. Bid bonds of 5% are standard. CBE-certified firms may qualify for bonding assistance through DSLBD programs."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical requirement)",
+    "workersComp": "Required for all employers with 1+ employees (DC Code 32-1501 et seq.). Statutory limits apply.",
+    "additionalRequirements": "Auto liability $1,000,000 CSL. Professional liability for A/E services. DC also requires employers to carry paid family leave insurance."
+  },
+  "uniqueRules": [
+    "CBE 50% Set-Aside: DC requires 50% of the dollar volume of government contracts to be awarded to CBE-certified firms — one of the strongest local preference programs in the nation (DC Code 2-218.46).",
+    "35% CBE Subcontracting: Non-set-aside contracts require 35% CBE subcontracting.",
+    "Clean Hands Requirement: Before any DC contract award, the contractor must obtain a 'Clean Hands' certificate from the Office of Tax and Revenue, confirming no outstanding tax obligations.",
+    "First Source Employment Agreement: DC government contractors must enter a First Source Agreement committing to hire DC residents for 51% of new jobs created by the contract (DC Code 2-219.03).",
+    "Prevailing Wage (Davis-Bacon equivalent): DC requires prevailing wages on all government-assisted construction projects (DC Code 32-1401 et seq.).",
+    "Living Wage: DC contractors on contracts over $100,000 must pay the DC living wage ($17.05/hour or higher — adjusts annually) [VERIFY current rate].",
+    "Apprenticeship requirements: 35% of apprenticeship hours on public construction must be performed by DC residents [VERIFY specific percentage].",
+    "Contract Appeals Board (CAB) provides a formal, quasi-judicial protest process — more structured than most states."
+  ],
+  "keyStatistics": [
+    "DC spends approximately $6 billion annually on procurement [VERIFY current figure].",
+    "50% of DC government contract dollars must go to CBE-certified businesses (DC Code 2-218.46).",
+    "CBE-certified firms receive up to a 12% bid reduction preference in competitive procurements.",
+    "DC's Quick Payment Act penalty is 1.5% per month — among the highest in the nation.",
+    "The First Source Agreement requires contractors to hire DC residents for 51% of new positions created.",
+    "35% CBE subcontracting is required on non-set-aside DC government contracts."
+  ]
+}

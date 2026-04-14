@@ -1,0 +1,128 @@
+{
+  "state": "Hawaii",
+  "abbreviation": "HI",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Hawaii requires a General Excise Tax (GET) license from the Department of Taxation for all businesses. Businesses must also register with the Department of Commerce and Consumer Affairs (DCCA) if forming an LLC or corporation. A Hawaii Tax ID number is required.",
+    "url": "https://tax.hawaii.gov/geninfo/get/",
+    "types": ["General Excise Tax (GET) License", "DCCA Registration (LLC/Corp)", "Hawaii Tax ID"]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Hawaii requires contractor licensing through the Department of Commerce and Consumer Affairs (DCCA) Contractors License Board. Licenses are classified as General Engineering (A), General Building (B), and Specialty (C). All contractors must be licensed regardless of project dollar amount.",
+    "licensingBoard": "Hawaii Contractors License Board (DCCA)",
+    "url": "https://cca.hawaii.gov/pvl/boards/contractor/"
+  },
+  "certifications": [
+    {
+      "name": "Small Business",
+      "abbreviation": "SB",
+      "description": "Hawaii's Small Business Program provides preferences for locally-based small businesses in state procurement.",
+      "certifyingAgency": "Hawaii State Procurement Office (SPO)",
+      "url": "https://spo.hawaii.gov/",
+      "benefits": ["Set-aside eligibility for contracts under specified thresholds", "Procurement preferences"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "USDOT-mandated certification for federally-funded transportation projects, administered by HDOT.",
+      "certifyingAgency": "Hawaii Department of Transportation (HDOT)",
+      "url": "https://hidot.hawaii.gov/",
+      "benefits": ["Eligibility for DBE goals on HDOT projects"]
+    },
+    {
+      "name": "Minority/Women Business Enterprise",
+      "abbreviation": "MBE/WBE",
+      "description": "Hawaii does not have a formal state-level MBE/WBE certification program, but federal certifications (SBA 8(a), WOSB) are recognized on applicable projects [VERIFY].",
+      "certifyingAgency": "N/A — no formal state program; federal certifications recognized",
+      "url": "https://spo.hawaii.gov/",
+      "benefits": ["Federal certifications recognized on applicable projects"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $5,000 (small purchase — no formal competition required) [VERIFY current threshold]",
+    "informalBidding": "$5,000 - $100,000 (small purchase procedures with quotes)",
+    "formalBidding": "Above $100,000 (competitive sealed bidding or proposals per HRS Chapter 103D)",
+    "description": "Under the Hawaii Public Procurement Code (HRS Chapter 103D), formal competitive procedures are required above $100,000. Small purchases below $100,000 use simplified procedures. The State Procurement Office (SPO) sets procurement policy."
+  },
+  "setAsides": [
+    {
+      "program": "Hawaii Products Preference",
+      "targetPercentage": "Mandatory preference — Hawaii products preferred when price is within specified differential",
+      "description": "Under HRS 103D-1002, Hawaii products receive a preference of up to 15% [VERIFY percentage] in state procurement when comparable to mainland products."
+    },
+    {
+      "program": "Small Business Set-Aside",
+      "targetPercentage": "Contracts under $25,000 set aside for small business [VERIFY threshold]",
+      "description": "Small contracts may be set aside exclusively for Hawaii small businesses."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Hawaii State Procurement Office (SPO)",
+      "url": "https://spo.hawaii.gov/",
+      "description": "Central procurement authority for all state agencies. Sets policy and manages statewide contracts."
+    },
+    {
+      "name": "Hawaii Department of Transportation (HDOT)",
+      "url": "https://hidot.hawaii.gov/",
+      "description": "Transportation infrastructure procurement (highways, harbors, airports) and DBE program."
+    },
+    {
+      "name": "Department of Accounting and General Services (DAGS)",
+      "url": "https://ags.hawaii.gov/",
+      "description": "Manages state building construction projects through its Public Works Division."
+    },
+    {
+      "name": "Enterprise Technology Services (ETS)",
+      "url": "https://ets.hawaii.gov/",
+      "description": "IT procurement for state agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Hawaii Electronic Procurement System (HIePRO)",
+    "url": "https://hiepro.ehawaii.gov/",
+    "description": "Hawaii's official electronic procurement system. All state solicitations are posted here, and vendors register to bid and receive notifications."
+  },
+  "protestProcedures": {
+    "filingDeadline": "5 working days after award posting or after the aggrieved party knows or should have known of the facts (HRS 103D-701)",
+    "filingBody": "Chief Procurement Officer, then Office of Administrative Hearings (OAH), then circuit court",
+    "process": "Under HRS 103D-701, protests are first filed with the Chief Procurement Officer of the procuring agency. If denied, appeal goes to the Office of Administrative Hearings (OAH) for a contested case hearing. Further appeal is to the circuit court.",
+    "url": "https://spo.hawaii.gov/"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "Prime rate + 2% per annum (variable, per HRS 103-10)",
+    "description": "Under HRS 103-10 (Prompt Payment Act), state agencies must pay within 30 calendar days of receipt of a proper invoice. Interest accrues at the prime rate plus 2% per annum on overdue amounts. This applies to all state and county contracts."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount (HRS 103D-324)",
+    "performanceBond": "100% of contract price for public works",
+    "paymentBond": "100% of contract price for public works",
+    "threshold": "All public works contracts require bonds (HRS 103D-324 et seq.) [VERIFY if there is a minimum threshold]",
+    "description": "Under HRS 103D-324, bid security, performance bonds, and payment bonds are required on public works construction contracts. The SPO may waive requirements for smaller projects."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical requirement)",
+    "workersComp": "Required for all employers (HRS Chapter 386). Hawaii has one of the more comprehensive workers' comp requirements. Employers must carry coverage from the first employee.",
+    "additionalRequirements": "Auto liability $1,000,000 CSL. Builders risk may be required. Hawaii also requires Temporary Disability Insurance (TDI) and Prepaid Health Care for employees."
+  },
+  "uniqueRules": [
+    "Hawaii Products Preference (HRS 103D-1002): State agencies must give preference to Hawaii-grown or Hawaii-manufactured products, with a price differential preference of up to 15% [VERIFY percentage].",
+    "General Excise Tax (GET): Hawaii imposes a GET on all business transactions. Contractors should factor the GET into bids as it effectively acts like a sales tax.",
+    "Prevailing Wage: Hawaii requires prevailing wages on public works projects (HRS 104). Davis-Bacon-like requirements apply to all state and county construction.",
+    "Geographic challenges: Hawaii's island geography means shipping costs, local labor availability, and Jones Act shipping requirements significantly impact construction costs.",
+    "Jones Act: Federal law requires goods shipped between US ports to use US-built, US-owned, US-crewed ships — significantly impacts material costs for Hawaii projects.",
+    "Temporary Disability Insurance (TDI) and Prepaid Health Care: Employers in Hawaii must provide these benefits, adding to contractor overhead.",
+    "HIePRO registration is required for all vendors seeking state contracts."
+  ],
+  "keyStatistics": [
+    "Hawaii spends approximately $4 billion annually on state procurement [VERIFY current figure].",
+    "Hawaii's Prompt Payment Act requires payment within 30 days with 1% monthly interest (HRS 103-10).",
+    "Hawaii Products Preference gives local products up to a 15% price advantage in state procurement [VERIFY].",
+    "Prevailing wages are required on all Hawaii public works (HRS 104).",
+    "Hawaii's General Excise Tax (GET) of 4% (4.5% in Honolulu) applies to contractor gross receipts and must be factored into bids."
+  ]
+}

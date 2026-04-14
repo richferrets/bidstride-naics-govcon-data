@@ -1,0 +1,145 @@
+{
+  "state": "Texas",
+  "abbreviation": "TX",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Texas does not have a general state business license, but businesses must register with the Texas Secretary of State and obtain a sales tax permit from the Comptroller of Public Accounts if selling taxable goods or services. Many cities and counties require local permits. All state vendors must register with the Centralized Master Bidders List (CMBL).",
+    "url": "https://www.sos.texas.gov/corp/",
+    "types": [
+      "LLC",
+      "Corporation",
+      "Sole Proprietorship (DBA filed with county clerk)",
+      "Partnership"
+    ]
+  },
+  "contractorLicense": {
+    "required": false,
+    "description": "Texas does not have a statewide general contractor license. However, specialty trades require state licenses — including electricians (TDLR), plumbers (TSBPE), and HVAC technicians (TDLR). Some municipalities (Houston, San Antonio, Austin) require local contractor registration.",
+    "licensingBoard": "Texas Department of Licensing and Regulation (TDLR) for specialty trades",
+    "url": "https://www.tdlr.texas.gov/",
+    "threshold": "N/A — no statewide general contractor license"
+  },
+  "certifications": [
+    {
+      "name": "Historically Underutilized Business",
+      "abbreviation": "HUB",
+      "description": "Texas's primary diversity certification. For businesses at least 51% owned by minorities, women, or service-disabled veterans who are economically disadvantaged. Must be domiciled in Texas or demonstrate a significant business presence.",
+      "certifyingAgency": "Texas Comptroller of Public Accounts, Statewide HUB Program",
+      "url": "https://comptroller.texas.gov/purchasing/vendor/hub/",
+      "benefits": [
+        "Access to state HUB subcontracting goals (varies by category: 11.2-32.9%)",
+        "Inclusion in HUB directory used by prime contractors",
+        "HUB subcontracting plan credit for prime contractors"
+      ]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated program for USDOT-assisted contracts administered by TxDOT.",
+      "certifyingAgency": "Texas Department of Transportation (TxDOT)",
+      "url": "https://www.txdot.gov/business/disadvantaged-business-enterprise.html",
+      "benefits": [
+        "Access to DBE subcontracting goals on federal-aid transportation projects",
+        "TxDOT DBE goal typically 10-12%"
+      ]
+    },
+    {
+      "name": "Small and Veteran-Owned Business",
+      "abbreviation": "N/A",
+      "description": "Texas gives bid preferences to small businesses and veteran-owned businesses through the HUB program and Texas Government Code Chapter 2155.",
+      "certifyingAgency": "Texas Comptroller of Public Accounts",
+      "url": "https://comptroller.texas.gov/purchasing/vendor/",
+      "benefits": [
+        "Goods produced in Texas or by Texas bidders receive preference under Texas Government Code 2155.444",
+        "Veteran-owned businesses may qualify for HUB certification"
+      ]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000 (delegated purchase authority)",
+    "informalBidding": "$10,001 - $25,000 (informal solicitation, minimum 3 bids for goods)",
+    "formalBidding": "Above $25,000 (formal competitive bidding or RFP required)",
+    "publicWorks": "Above $50,000 requires competitive bidding for state agencies; local government thresholds vary ($50,000 for counties, cities may vary)",
+    "description": "Texas Government Code Chapter 2155 and Local Government Code chapters 252 and 271 govern procurement thresholds. State purchases over $25,000 must be competitively bid through the Comptroller's office or delegated to agencies. Public works follow separate thresholds."
+  },
+  "setAsides": [
+    {
+      "program": "HUB Participation Goals",
+      "targetPercentage": "11.2% - 32.9% (varies by category)",
+      "description": "Texas sets HUB participation goals by procurement category: Heavy Construction 11.2%, Building Construction 21.1%, Special Trade Construction 32.9%, Professional Services 23.7%, Other Services 26.0%, Commodities 21.1%. Texas Government Code 2161."
+    },
+    {
+      "program": "Texas Bidder Preference",
+      "targetPercentage": "N/A",
+      "description": "Texas resident bidders receive preference over out-of-state bidders by the same margin the other state gives its residents. Texas Government Code 2155.444."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Texas Comptroller of Public Accounts",
+      "url": "https://comptroller.texas.gov/purchasing/",
+      "description": "Central procurement authority for Texas. Manages the CMBL, statewide contracts, and the Electronic State Business Daily (ESBD)."
+    },
+    {
+      "name": "Texas Department of Transportation (TxDOT)",
+      "url": "https://www.txdot.gov/",
+      "description": "Largest state construction procurement agency. Manages highway and transportation contracts."
+    },
+    {
+      "name": "Texas Facilities Commission (TFC)",
+      "url": "https://www.tfc.texas.gov/",
+      "description": "Manages state building construction and facilities maintenance contracts."
+    },
+    {
+      "name": "Department of Information Resources (DIR)",
+      "url": "https://dir.texas.gov/",
+      "description": "Manages IT procurement contracts for state agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Electronic State Business Daily (ESBD)",
+    "url": "https://www.txsmartbuy.gov/esbd",
+    "description": "Texas's centralized bid posting system. All state agency solicitations over $25,000 must be posted here. The Texas SmartBuy system manages online purchasing."
+  },
+  "protestProcedures": {
+    "filingDeadline": "Within 10 working days of the protester knowing or should have known of the action being protested",
+    "filingBody": "Contracting agency (first level); Comptroller of Public Accounts (for statewide contracts); State Office of Administrative Hearings (SOAH) for formal disputes",
+    "process": "Protests are filed in writing with the contracting agency, identifying the solicitation number, grounds for protest, and requested relief. The agency issues a written determination. Appeals may go to the Comptroller or SOAH. For local government, protest procedures vary by jurisdiction.",
+    "url": "https://comptroller.texas.gov/purchasing/"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "Automatic interest at rate established by Comptroller (typically 6% per annum) on payments over 30 days late",
+    "description": "Texas Prompt Payment Act (Government Code 2251) requires state agencies to pay within 30 days of receiving goods/services or a correct invoice, whichever is later. For construction contracts, progress payments within 30 days; retainage release within 30 days of final acceptance."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount is typical for public works",
+    "performanceBond": "100% of contract value for public works over $100,000",
+    "paymentBond": "100% of contract value for public works over $25,000",
+    "threshold": "Texas Government Code 2253 requires performance bonds for contracts over $100,000 and payment bonds for contracts over $25,000",
+    "description": "Texas Government Code Chapter 2253 governs bonding on public works. Payment bonds protect subcontractors and suppliers. Sureties must be authorized by the Texas Department of Insurance."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1 million per occurrence / $2 million aggregate is standard for state contracts",
+    "workersComp": "Texas is unique — workers' compensation is NOT mandatory for private employers. However, most state contracts require proof of workers' comp or equivalent coverage. Non-subscribers face significant liability exposure.",
+    "additionalRequirements": "Auto liability ($1 million). Professional liability as required by contract. Builder's risk insurance for construction projects. State of Texas must be named as additional insured."
+  },
+  "uniqueRules": [
+    "Workers' Comp Optional: Texas is the only state where workers' compensation insurance is not mandatory for most private employers, though state contracts typically require it.",
+    "Prevailing Wage: Texas has repealed its state prevailing wage law. Only federal Davis-Bacon rates apply to federally-funded projects. State-funded projects have no prevailing wage requirement.",
+    "Buy Texas: Texas Government Code 2155.444 provides preferences for goods and services produced in Texas or offered by Texas bidders, applied reciprocally against out-of-state bidders.",
+    "HUB Subcontracting Plan (HSP): Prime contractors on state contracts must submit a HUB Subcontracting Plan demonstrating good faith efforts to use HUB subcontractors. Failure to comply can result in contract termination.",
+    "No State Income Tax: Texas does not have a state income tax, which affects cost structures for contractors.",
+    "Reverse Auction: Texas allows and encourages the use of reverse auction procedures for commodity purchases (Government Code 2155.062).",
+    "Payment Bond Trap: Texas does not have a mechanics' lien right on public projects — the payment bond is the exclusive remedy for unpaid subcontractors (Government Code 2253)."
+  ],
+  "keyStatistics": [
+    "Texas state government spends approximately $60 billion in total annual expenditures, with over $15 billion in direct procurement.",
+    "TxDOT awards over $7 billion in construction contracts annually, making it one of the largest state DOTs by spending.",
+    "Over 16,000 businesses are certified as HUBs in Texas.",
+    "Texas has over 80 state agencies that conduct independent procurement.",
+    "The Comptroller manages over 200 statewide term contracts."
+  ]
+}

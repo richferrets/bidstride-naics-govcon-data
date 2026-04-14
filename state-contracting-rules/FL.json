@@ -1,0 +1,161 @@
+{
+  "state": "Florida",
+  "abbreviation": "FL",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Florida requires businesses to register with the Florida Department of State, Division of Corporations (sunbiz.org). Most businesses need a local business tax receipt (formerly occupational license) from the city and/or county. Sales tax registration with the Florida Department of Revenue is required if selling taxable goods or services.",
+    "url": "https://dos.myflorida.com/sunbiz/",
+    "types": [
+      "LLC",
+      "Corporation",
+      "Sole Proprietorship (fictitious name registration)",
+      "Partnership"
+    ]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Florida requires state-certified or county-registered contractor licenses for construction work. The Construction Industry Licensing Board (CILB) under DBPR issues certified licenses valid statewide. Registered licenses are valid only in the issuing county. License categories include General Contractor, Building Contractor, Residential Contractor, and specialty trades.",
+    "licensingBoard": "Florida Department of Business and Professional Regulation (DBPR), Construction Industry Licensing Board",
+    "url": "https://www.myfloridalicense.com/",
+    "threshold": "Any construction work requires licensure (no dollar minimum)"
+  },
+  "certifications": [
+    {
+      "name": "Minority Business Enterprise",
+      "abbreviation": "MBE",
+      "description": "For businesses at least 51% owned by minority group members. Certified by the Office of Supplier Diversity within DMS.",
+      "certifyingAgency": "Florida Department of Management Services (DMS), Office of Supplier Diversity",
+      "url": "https://www.dms.myflorida.com/agency_administration/office_of_supplier_diversity_osd",
+      "benefits": [
+        "Preference in state procurement evaluations",
+        "Inclusion in certified minority vendor directory",
+        "Subcontracting goal participation"
+      ]
+    },
+    {
+      "name": "Certified Minority Business Enterprise (State)",
+      "abbreviation": "CMBE",
+      "description": "State-level certification that provides specific benefits under Florida Statute 287.0943.",
+      "certifyingAgency": "Florida Department of Management Services, Office of Supplier Diversity",
+      "url": "https://www.dms.myflorida.com/agency_administration/office_of_supplier_diversity_osd",
+      "benefits": [
+        "Listed in state certified vendor directory",
+        "Eligible for set-aside contracts under $1 million [VERIFY current threshold]"
+      ]
+    },
+    {
+      "name": "Service-Disabled Veteran Business Enterprise",
+      "abbreviation": "SDVBE",
+      "description": "For businesses at least 51% owned by a service-disabled veteran. Florida Statute 295.187 establishes the program.",
+      "certifyingAgency": "Florida Department of Management Services",
+      "url": "https://www.dms.myflorida.com/agency_administration/office_of_supplier_diversity_osd",
+      "benefits": [
+        "Preference points in competitive solicitations",
+        "Florida has no fixed percentage goal but agencies are encouraged to maximize SDVBE participation"
+      ]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated program for USDOT-assisted contracts administered by FDOT.",
+      "certifyingAgency": "Florida Department of Transportation (FDOT)",
+      "url": "https://www.fdot.gov/equalopportunity/dbe.shtm",
+      "benefits": [
+        "Access to DBE subcontracting goals on federal-aid transportation projects",
+        "FDOT DBE goal typically 10.65% [VERIFY current goal]"
+      ]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $20,000 (Category One per F.S. 287.017 — single source acceptable)",
+    "informalBidding": "$20,000 - $35,000 (Category Two — minimum 3 written quotes required)",
+    "formalBidding": "Above $35,000 (formal competitive sealed bidding or competitive sealed proposals required)",
+    "publicWorks": "Same thresholds apply; construction projects above $35,000 require competitive bidding per F.S. 255",
+    "description": "Florida Statute 287.017 establishes procurement thresholds (Category One through Five). Category One ($20,000) allows single-source purchases. Category Two ($35,000) is the key threshold for formal competition. The Department of Management Services may adjust thresholds periodically. Local governments follow F.S. 255.20 for public works."
+  },
+  "setAsides": [
+    {
+      "program": "Minority Business Enterprise Preference",
+      "targetPercentage": "No fixed percentage goal at state level",
+      "description": "Florida agencies may provide preference points in evaluations for MBE participation. No mandatory set-aside percentage, but agencies are encouraged to use MBE vendors. F.S. 287.09451."
+    },
+    {
+      "program": "Service-Disabled Veteran Preference",
+      "targetPercentage": "No fixed percentage goal",
+      "description": "Florida provides preferences for service-disabled veteran business enterprises in state procurement. F.S. 295.187."
+    },
+    {
+      "program": "Florida-Based Preference",
+      "targetPercentage": "N/A",
+      "description": "Florida gives preference to Florida businesses when awarding contracts where price and quality are equal. F.S. 287.084."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Department of Management Services (DMS)",
+      "url": "https://www.dms.myflorida.com/",
+      "description": "Central procurement authority for Florida state government. Manages state term contracts and the MyFloridaMarketPlace (MFMP) system."
+    },
+    {
+      "name": "Florida Department of Transportation (FDOT)",
+      "url": "https://www.fdot.gov/",
+      "description": "Largest state construction procurement agency. Manages highway and transportation contracts across 7 districts."
+    },
+    {
+      "name": "Department of Environmental Protection (DEP)",
+      "url": "https://floridadep.gov/",
+      "description": "Significant procurement volume for environmental, water, and land management projects."
+    },
+    {
+      "name": "Florida Housing Finance Corporation",
+      "url": "https://www.floridahousing.org/",
+      "description": "Manages procurement for affordable housing programs and related construction."
+    }
+  ],
+  "procurementPortal": {
+    "name": "MyFloridaMarketPlace (MFMP) / Vendor Bid System (VBS)",
+    "url": "https://vendor.myfloridamarketplace.com/",
+    "description": "Florida's centralized procurement portal. All state solicitations are posted on the Vendor Bid System. Vendors must register in MFMP to do business with the state. Registration includes a 1% transaction fee on payments received [VERIFY current fee rate]."
+  },
+  "protestProcedures": {
+    "filingDeadline": "72 hours after posting of solicitation for specification protests; 10 days after posting of intent to award for award protests (F.S. 120.57(3))",
+    "filingBody": "Contracting agency (first level); Division of Administrative Hearings (DOAH) for formal hearing",
+    "process": "Notice of protest must be filed within 72 hours (specs) or 10 days (award). Formal written protest with bond must follow within 10 days of filing the notice. Bond amount is 1% of estimated contract value or $10,000, whichever is greater (capped at $50,000 [VERIFY cap]). Protests go to DOAH for formal hearing if not resolved by the agency. F.S. 120.57(3).",
+    "url": "https://www.doah.state.fl.us/"
+  },
+  "paymentTerms": {
+    "standardDays": 40,
+    "promptPaymentAct": true,
+    "interestRate": "State agencies: rate per F.S. 55.03(1) (judicial interest rate). Local governments: 1% per month (12% per annum) per F.S. 218.735.",
+    "description": "State agency payments under F.S. 215.422 must be within 40 days; late payments accrue interest at the rate established under F.S. 55.03(1). The Local Government Prompt Payment Act (F.S. 218.70-218.80) requires local governments to pay within 25 days for goods/services and 20 days after approval for construction; late payments accrue at 1% per month. Note: the 1% per month rate applies to local government, not state agencies."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount is typical for public construction",
+    "performanceBond": "100% of contract value for public works over $200,000",
+    "paymentBond": "100% of contract value for public works over $200,000",
+    "threshold": "F.S. 255.05 requires performance and payment bonds on public works projects over $200,000",
+    "description": "Florida Statute 255.05 governs bonding on public construction. The payment bond is the exclusive remedy for subcontractors and suppliers on public projects (no mechanics' lien on public property). Sureties must be authorized to do business in Florida."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1 million per occurrence / $2 million aggregate is standard for state contracts",
+    "workersComp": "Required for construction employers with 1 or more employees, non-construction with 4 or more employees. F.S. 440.",
+    "additionalRequirements": "Auto liability ($1 million). Employers' liability ($500,000). Professional liability varies by contract. State of Florida must be named as additional insured."
+  },
+  "uniqueRules": [
+    "No State Income Tax: Florida has no personal or corporate income tax, affecting contractor cost structures.",
+    "Trench Safety Act: F.S. 553.60-553.64 requires contractors to include a separate line item for trench safety on all public works projects involving trenching.",
+    "Consultants' Competitive Negotiation Act (CCNA): F.S. 287.055 requires qualifications-based selection (not price) for professional services including architecture, engineering, and surveying. Firms are ranked by qualifications, then price is negotiated with the top-ranked firm.",
+    "1% MFMP Transaction Fee: Vendors registered in MyFloridaMarketPlace pay a 1% transaction fee on all payments received through the system [VERIFY current rate].",
+    "Scrutinized Companies List: F.S. 287.135 prohibits state contracts with companies on the Scrutinized Companies with Activities in Sudan List, Iran Petroleum Energy Sector List, or Boycott of Israel List.",
+    "No Prevailing Wage: Florida does not have a state prevailing wage law. Only federal Davis-Bacon rates apply to federally-funded projects.",
+    "Hurricane-Resistant Construction: State contracts for construction in Florida must comply with the Florida Building Code, which has among the strictest wind resistance requirements in the nation."
+  ],
+  "keyStatistics": [
+    "Florida state government spends approximately $35 billion annually in total expenditures, with an estimated $10-12 billion in direct procurement.",
+    "FDOT awards approximately $5-7 billion in construction contracts annually.",
+    "Over 8,000 vendors are registered in MyFloridaMarketPlace.",
+    "Florida has no state income tax, making it attractive for contractors relocating from high-tax states.",
+    "The Florida Building Code is updated every 3 years and is among the most stringent in the nation for wind and flood resistance."
+  ]
+}

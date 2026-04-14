@@ -1,0 +1,135 @@
+{
+  "state": "Colorado",
+  "abbreviation": "CO",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Colorado does not have a single statewide general business license. Businesses must register with the Colorado Secretary of State and obtain a sales tax license from the Department of Revenue if selling taxable goods/services. Local licenses vary by municipality (Denver, for example, requires a Denver business license).",
+    "url": "https://www.sos.state.co.us/pubs/business/main.html",
+    "types": ["Secretary of State registration", "Sales tax license (if applicable)", "Local business licenses (varies by municipality)"]
+  },
+  "contractorLicense": {
+    "required": false,
+    "description": "Colorado does not have a statewide general contractor license. However, electrical and plumbing contractors must be licensed by the state. Many municipalities (Denver, Colorado Springs, etc.) require their own contractor licenses and permits. Check local requirements.",
+    "licensingBoard": "Colorado State Electrical Board and State Plumbing Board (for those trades); local jurisdictions for general contracting",
+    "url": "https://dora.colorado.gov/"
+  },
+  "certifications": [
+    {
+      "name": "Emerging Small Business",
+      "abbreviation": "ESB",
+      "description": "Colorado certifies emerging small businesses for set-aside and preference programs through the Office of Small Business Programs.",
+      "certifyingAgency": "Colorado Department of Personnel & Administration, Office of Small Business Programs",
+      "url": "https://oedit.colorado.gov/minority-business-office",
+      "benefits": ["Set-aside eligibility", "Bid preferences", "Technical assistance"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "USDOT-mandated certification for federally-funded transportation projects, administered by CDOT.",
+      "certifyingAgency": "Colorado Department of Transportation (CDOT)",
+      "url": "https://www.codot.gov/business/civilrights/dbe",
+      "benefits": ["Eligibility for DBE goals on CDOT projects"]
+    },
+    {
+      "name": "Minority/Women Business Enterprise",
+      "abbreviation": "MBE/WBE",
+      "description": "Colorado's Minority Business Office supports minority-owned and women-owned businesses, though formal certification programs are more limited than some states. The state encourages voluntary inclusion goals.",
+      "certifyingAgency": "Colorado Minority Business Office (OEDIT)",
+      "url": "https://oedit.colorado.gov/minority-business-office",
+      "benefits": ["Business development support", "Networking", "Voluntary inclusion in agency goals"]
+    },
+    {
+      "name": "Veteran-Owned Small Business",
+      "abbreviation": "VOSB",
+      "description": "Colorado provides procurement preferences for veteran-owned businesses under certain programs [VERIFY specific programs].",
+      "certifyingAgency": "Colorado Division of Veterans Affairs / self-certification",
+      "url": "https://dmva.colorado.gov/",
+      "benefits": ["Procurement preferences where applicable"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000 (no competition required) [VERIFY current threshold]",
+    "informalBidding": "$10,000 - $150,000 (documented quotations from at least 3 sources)",
+    "formalBidding": "Above $150,000 (formal competitive sealed bidding or proposals required)",
+    "description": "Under the Colorado Procurement Code (C.R.S. 24-101-101 et seq.) and implementing rules (1 CCR 101-9), purchases above $150,000 require formal competitive processes. Small purchases between $10,000 and $150,000 use documented quotation procedures."
+  },
+  "setAsides": [
+    {
+      "program": "Small Business Preference",
+      "targetPercentage": "Varies — agencies encouraged to use small business set-asides",
+      "description": "Colorado encourages but does not mandate a specific percentage for small business set-asides. Individual agencies set their own goals."
+    },
+    {
+      "program": "Emerging Small Business",
+      "targetPercentage": "Varies by agency",
+      "description": "Emerging small business program provides set-asides and preferences on selected procurements."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Colorado Department of Personnel & Administration, State Purchasing Office",
+      "url": "https://www.colorado.gov/dpa/dfp/sco",
+      "description": "Central procurement authority for state agencies. Sets policies and manages statewide contracts."
+    },
+    {
+      "name": "Colorado Department of Transportation (CDOT)",
+      "url": "https://www.codot.gov/",
+      "description": "Transportation infrastructure procurement and DBE program."
+    },
+    {
+      "name": "Office of Information Technology (OIT)",
+      "url": "https://oit.colorado.gov/",
+      "description": "Centralized IT procurement for state agencies."
+    },
+    {
+      "name": "Office of the State Architect",
+      "url": "https://www.colorado.gov/dpa/dfp/sa",
+      "description": "Manages state building construction and capital projects."
+    }
+  ],
+  "procurementPortal": {
+    "name": "Colorado Vendor Self Service (VSS) / BidNet / Rocky Mountain E-Purchasing System (RMEPS)",
+    "url": "https://www.bidnetdirect.com/colorado",
+    "description": "Colorado uses BidNet Direct (formerly RMEPS) for posting solicitations. Vendors register through the Vendor Self Service portal to receive notifications and submit bids."
+  },
+  "protestProcedures": {
+    "filingDeadline": "7 days after receipt of notice of intent to award or decision (C.R.S. 24-109-101 et seq.)",
+    "filingBody": "Executive Director of the Department of Personnel & Administration, then appeal to district court",
+    "process": "Under C.R.S. 24-109-101 et seq., protests are filed with the head of the purchasing agency. Appeal goes to the Executive Director of DPA. Further appeal is to the district court. CDOT has its own protest procedures for transportation projects.",
+    "url": "https://www.colorado.gov/dpa"
+  },
+  "paymentTerms": {
+    "standardDays": 45,
+    "promptPaymentAct": true,
+    "interestRate": "Rate established by the State Treasurer — currently around 1% per month [VERIFY current rate]",
+    "description": "Under Colorado's Prompt Payment Act (C.R.S. 24-30-202(24)), state agencies must pay within 45 days of receipt of a proper invoice. Interest accrues on late payments. Prime contractors must pay subcontractors within 7 days of receiving payment."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount (standard for public projects)",
+    "performanceBond": "50% of contract price (or 100% if required by the contract) [VERIFY standard percentage]",
+    "paymentBond": "100% of contract price for public works contracts",
+    "threshold": "Public projects over $50,000 require payment bonds (C.R.S. 38-26-105); performance bonds may be required at agency discretion",
+    "description": "Under C.R.S. 38-26-105, contractors on public projects exceeding $50,000 must furnish a payment bond. Performance bonds are typically required on larger projects at the contracting agency's discretion."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical requirement)",
+    "workersComp": "Required for all employers with 1+ employees (C.R.S. 8-40-101 et seq.). Statutory limits.",
+    "additionalRequirements": "Auto liability $1,000,000 CSL typical. Colorado may require additional insured endorsements naming the state."
+  },
+  "uniqueRules": [
+    "Colorado FAMLI Act: Employers must participate in the Family and Medical Leave Insurance program — relevant for contractors with employees in Colorado.",
+    "Colorado has a prevailing wage law for state-funded construction projects over $500,000 (enacted via SB 22-161 and subsequent legislation). Wage rates are determined by the Colorado Department of Labor and Employment (CDLE).",
+    "Apprenticeship utilization may be encouraged but is not mandated on most state projects [VERIFY].",
+    "Colorado has reciprocal preference laws — if a bidder's home state has a preference, Colorado applies the same preference against them (C.R.S. 8-19-101).",
+    "Sole-source contracts over $100,000 must be approved by the State Controller.",
+    "Colorado's Vendor Self Service registration is required for all state vendors."
+  ],
+  "keyStatistics": [
+    "Colorado spends approximately $8 billion annually on state procurement [VERIFY current figure].",
+    "Colorado's Prompt Payment Act allows 45 days for payment — longer than many states (C.R.S. 24-30-202).",
+    "Public works contracts over $50,000 require payment bonds (C.R.S. 38-26-105).",
+    "Colorado enacted prevailing wage requirements for state-funded construction projects over $500,000 (SB 22-161).",
+    "Colorado uses reciprocal preference laws against out-of-state bidders whose home states have bid preferences."
+  ]
+}

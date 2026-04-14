@@ -1,0 +1,135 @@
+{
+  "state": "Virginia",
+  "abbreviation": "VA",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Virginia requires a Business, Professional and Occupational License (BPOL) from the locality where you operate. There is no single statewide business license; each city or county issues its own. You must also register with the Virginia State Corporation Commission (SCC) if forming an LLC or corporation.",
+    "url": "https://www.scc.virginia.gov/",
+    "types": ["BPOL (local)", "SCC Registration (LLC/Corp)", "Trade Name Certificate (if DBA)"]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Virginia requires contractor licenses through the Department of Professional and Occupational Regulation (DPOR) Board for Contractors. Class A license for projects $120,000+, Class B for $10,000-$120,000, Class C for $1,000-$10,000. Electrical, plumbing, and HVAC work requires specialty trade licenses.",
+    "licensingBoard": "Virginia Board for Contractors (DPOR)",
+    "url": "https://www.dpor.virginia.gov/Boards/Contractors"
+  },
+  "certifications": [
+    {
+      "name": "Small, Women-owned, and Minority-owned Business (SWaM)",
+      "abbreviation": "SWaM",
+      "description": "Virginia's primary small business certification program encompassing small, women-owned, and minority-owned businesses. Certified businesses receive procurement preferences on state contracts.",
+      "certifyingAgency": "Virginia Department of Small Business and Supplier Diversity (SBSD)",
+      "url": "https://www.sbsd.virginia.gov/certification-division/swam/",
+      "benefits": ["Procurement preferences on state contracts", "Set-aside eligibility", "Listed in SWaM vendor directory", "Networking and matchmaking events"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated program for firms bidding on USDOT-assisted contracts (highways, transit, airports). Virginia administers this through SBSD.",
+      "certifyingAgency": "Virginia Department of Small Business and Supplier Diversity (SBSD)",
+      "url": "https://www.sbsd.virginia.gov/certification-division/dbe/",
+      "benefits": ["Eligibility for DBE set-aside goals on federally-funded transportation projects", "Listed in UCP directory"]
+    },
+    {
+      "name": "Service Disabled Veteran-Owned Small Business",
+      "abbreviation": "SDV",
+      "description": "Virginia certifies service-disabled veteran-owned small businesses for procurement preferences.",
+      "certifyingAgency": "Virginia Department of Small Business and Supplier Diversity (SBSD)",
+      "url": "https://www.sbsd.virginia.gov/certification-division/swam/",
+      "benefits": ["Procurement preferences", "Set-aside eligibility", "Part of SWaM program"]
+    },
+    {
+      "name": "Micro Business",
+      "abbreviation": "Micro",
+      "description": "Subset of SWaM for very small firms with no more than 25 employees and average annual revenue under $3 million.",
+      "certifyingAgency": "Virginia Department of Small Business and Supplier Diversity (SBSD)",
+      "url": "https://www.sbsd.virginia.gov/certification-division/swam/",
+      "benefits": ["Enhanced procurement preferences", "Micro-purchase set-asides"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $10,000",
+    "informalBidding": "$10,000 - $200,000 (small purchase procedures)",
+    "formalBidding": "Above $200,000 for goods/services; above $300,000 for non-transportation construction (competitive sealed bidding or competitive negotiation required)",
+    "description": "Under the Virginia Public Procurement Act (VPPA, Va. Code 2.2-4300 et seq.), purchases up to $10,000 may be made without competition. Between $10,000 and $200,000, agencies use small purchase procedures with a reasonable number of quotes. Above $200,000 for goods and services (or $300,000 for non-transportation construction), formal competitive sealed bidding or competitive negotiation is required. These thresholds were increased effective July 2020."
+  },
+  "setAsides": [
+    {
+      "program": "SWaM Set-Aside",
+      "targetPercentage": "42%",
+      "description": "Virginia's aspirational goal is 42% of discretionary spending to SWaM-certified businesses. Agencies are directed to set aside contracts for SWaM vendors where feasible."
+    },
+    {
+      "program": "Service Disabled Veteran-Owned Small Business",
+      "targetPercentage": "Part of 42% SWaM goal",
+      "description": "Included within the SWaM program; agencies encouraged to maximize awards to SDV-certified firms."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Virginia Department of General Services (DGS)",
+      "url": "https://dgs.virginia.gov/",
+      "description": "Oversees statewide procurement policy, contracts, and cooperative purchasing."
+    },
+    {
+      "name": "Virginia Department of Small Business and Supplier Diversity (SBSD)",
+      "url": "https://www.sbsd.virginia.gov/",
+      "description": "Administers SWaM and DBE certifications and promotes small business participation."
+    },
+    {
+      "name": "Virginia Department of Transportation (VDOT)",
+      "url": "https://www.virginiadot.org/",
+      "description": "Major infrastructure procurement for roads, bridges, and transit projects."
+    },
+    {
+      "name": "Virginia Information Technologies Agency (VITA)",
+      "url": "https://www.vita.virginia.gov/",
+      "description": "Centralized IT procurement for all state agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "eVA (Electronic Virginia)",
+    "url": "https://eva.virginia.gov/",
+    "description": "Virginia's official electronic procurement portal. All state agencies post solicitations and awards here. Vendors must register in eVA to do business with the Commonwealth."
+  },
+  "protestProcedures": {
+    "filingDeadline": "10 days after award or decision, or 10 days after the basis for protest was known or should have been known",
+    "filingBody": "The issuing agency head (initial protest); then appeal to circuit court",
+    "process": "Under Va. Code 2.2-4360, a bidder may protest to the agency head within 10 days. The agency must issue a written decision. If unsatisfied, the protester may appeal to the appropriate circuit court within 10 days of the agency decision. There is no state-level protest board equivalent to the federal GAO.",
+    "url": "https://law.lis.virginia.gov/vacode/title2.2/chapter43/section2.2-4360/"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "Prime rate (WSJ corporate loan rate) for state agency payments; 1% per month default rate for subcontractor payments when contract is silent",
+    "description": "Under Virginia's Prompt Payment Act (Va. Code 2.2-4347 et seq.), state agencies must pay contractors within 30 days of receipt of a proper invoice. If payment is late, the state owes interest at the prime rate (Wall Street Journal corporate loan rate). For subcontractor payments, if the contract is silent on the interest rate, the default is 1% per month. Prime contractors must pay subcontractors within 7 days of receipt of payment from the state."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount (typical for construction over $100,000)",
+    "performanceBond": "100% of contract price for construction contracts over $500,000",
+    "paymentBond": "100% of contract price for construction contracts over $500,000",
+    "threshold": "Construction contracts exceeding $500,000 require performance and payment bonds under Va. Code 2.2-4337",
+    "description": "Virginia law requires performance and payment bonds for construction contracts exceeding $500,000. For contracts between $100,000 and $500,000, agencies may require bonds at their discretion. Bid bonds of 5% are standard on formally bid construction projects."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical state contract requirement)",
+    "workersComp": "Required by law for employers with 3+ employees (Va. Code 65.2-101). Statutory limits apply.",
+    "additionalRequirements": "Auto liability typically $1,000,000 combined single limit. Professional liability may be required for design and consulting contracts. Umbrella/excess liability may be required for larger contracts."
+  },
+  "uniqueRules": [
+    "Virginia Buy Virginia Act: Executive policy encourages purchasing goods and services from Virginia-based businesses when price and quality are comparable.",
+    "Apprenticeship requirements on certain publicly funded construction projects over $250,000 [VERIFY specific threshold].",
+    "VPPA requires agencies to procure architectural and engineering services through a qualifications-based selection process (Va. Code 2.2-4302.2), not lowest price.",
+    "Construction contracts must include a retainage clause, limited to 5% under Va. Code 2.2-4333.",
+    "Virginia allows cooperative procurement — localities and state agencies can piggyback on each other's contracts under Va. Code 2.2-4304.",
+    "eVA registration is mandatory for all vendors seeking state contracts."
+  ],
+  "keyStatistics": [
+    "Virginia spends approximately $18 billion annually on procurement across all state agencies [VERIFY current figure].",
+    "The SWaM program targets 42% of discretionary spending to certified small, women-owned, and minority-owned businesses.",
+    "Over 20,000 vendors are registered in the eVA procurement system.",
+    "Virginia's Prompt Payment Act requires state agencies to pay within 30 days or owe 1% monthly interest (Va. Code 2.2-4347).",
+    "Performance and payment bonds are required on Virginia construction contracts exceeding $500,000 (Va. Code 2.2-4337)."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "state": "Louisiana",
+  "abbreviation": "LA",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Businesses must register with the Louisiana Secretary of State. An occupational license tax is required in most parishes and municipalities. State sales tax registration through the Louisiana Department of Revenue. Vendors seeking state contracts must register through the LaGov Supplier Portal.",
+    "url": "https://www.sos.la.gov/BusinessServices/Pages/default.aspx",
+    "types": [
+      "LLC",
+      "Corporation",
+      "Sole Proprietorship (trade name registration with parish clerk)",
+      "Partnership"
+    ]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "Louisiana requires state licensing for all contractors performing work valued at $50,000 or more (commercial) or $75,000 or more (residential). The $7,500 threshold applies only to home improvement registration and certain residential subcontractor specialties, not the full residential contractor license. The Louisiana State Licensing Board for Contractors (LSLBC) issues licenses in major, specialty, and residential classifications.",
+    "licensingBoard": "Louisiana State Licensing Board for Contractors (LSLBC)",
+    "url": "https://www.lslbc.louisiana.gov/",
+    "threshold": "$50,000 for commercial; $75,000 for residential contractor license; $7,500 for home improvement registration"
+  },
+  "certifications": [
+    {
+      "name": "Hudson Initiative (Small Entrepreneurship)",
+      "abbreviation": "SE / HUDZone equivalent",
+      "description": "Louisiana's primary small business program. The Hudson Initiative (Executive Order BJ 2020-19 and R.S. 39:2004) provides preferences for small entrepreneurships (SEs) — Louisiana-domiciled businesses with 50 or fewer employees or less than $3 million annual gross receipts [VERIFY thresholds].",
+      "certifyingAgency": "Louisiana Department of Economic Development (LED) / Office of State Procurement",
+      "url": "https://www.opportunitylouisiana.gov/hudson-initiative",
+      "benefits": [
+        "Up to 10% bid preference on state contracts",
+        "Set-aside opportunities under the Hudson Initiative",
+        "Subcontracting credit for prime contractors using SEs"
+      ]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated program for USDOT-assisted contracts administered by DOTD.",
+      "certifyingAgency": "Louisiana Department of Transportation and Development (DOTD), Unified Certification Program",
+      "url": "https://wwwsp.dotd.la.gov/Inside_LaDOTD/Divisions/Administration/DBE/Pages/default.aspx",
+      "benefits": [
+        "Access to DBE subcontracting goals on federal-aid transportation projects",
+        "DOTD DBE goal typically 10-14% [VERIFY current goal]"
+      ]
+    },
+    {
+      "name": "Veteran-Owned and Service-Connected Disabled Veteran-Owned",
+      "abbreviation": "VOB/SDVOB",
+      "description": "Louisiana provides preferences for veteran-owned and service-connected disabled veteran-owned businesses in state procurement. R.S. 39:2171.",
+      "certifyingAgency": "Louisiana Department of Veterans Affairs / Office of State Procurement",
+      "url": "https://www.vetaffairs.la.gov/",
+      "benefits": [
+        "Preference points in competitive solicitations",
+        "Set-aside eligibility for certain contracts"
+      ]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $5,000 (single bid, purchase card)",
+    "informalBidding": "$5,001 - $30,000 (solicitation of at least 3 bids, telephone or written quotes)",
+    "formalBidding": "Above $30,000 (formal competitive sealed bidding required)",
+    "publicWorks": "Above $250,000 requires formal advertising and competitive sealed bidding (raised by Act 111 of 2020; CPI adjustments resumed Feb 2025)",
+    "description": "Louisiana Procurement Code (R.S. 39:1551 et seq.) governs state purchasing. The public works competitive bidding threshold was raised to $250,000 by Act 111 of 2020, with CPI adjustments resuming February 2025. R.S. 38:2212 governs public works bidding. For local governments, the threshold may differ."
+  },
+  "setAsides": [
+    {
+      "program": "Hudson Initiative (Small Entrepreneurship)",
+      "targetPercentage": "Varies — up to 10% bid preference",
+      "description": "Small entrepreneurships receive up to 10% preference in evaluation. State agencies are encouraged to maximize SE participation. R.S. 39:2004."
+    },
+    {
+      "program": "Veteran Preference",
+      "targetPercentage": "10% preference",
+      "description": "Louisiana provides a 10% preference for service-connected disabled veteran-owned businesses and a 7% preference for veteran-owned businesses. R.S. 39:2171 [VERIFY current percentages]."
+    },
+    {
+      "program": "Louisiana Products Preference",
+      "targetPercentage": "N/A",
+      "description": "Louisiana gives preference to Louisiana-grown or Louisiana-produced products for food purchases and other commodities. R.S. 39:2002."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Office of State Procurement (OSP)",
+      "url": "https://www.doa.la.gov/pages/osp/index.aspx",
+      "description": "Central procurement authority for Louisiana state government under the Division of Administration. Manages statewide contracts and the LaGov procurement system."
+    },
+    {
+      "name": "Louisiana Department of Transportation and Development (DOTD)",
+      "url": "https://wwwsp.dotd.la.gov/",
+      "description": "Major construction procurement agency for transportation infrastructure. Manages highway, bridge, and flood control contracts."
+    },
+    {
+      "name": "Division of Administration, Office of Facility Planning and Control (FP&C)",
+      "url": "https://www.doa.la.gov/Pages/ofpc/Index.aspx",
+      "description": "Manages state building construction, renovation, and capital improvement projects."
+    },
+    {
+      "name": "Office of Technology Services (OTS)",
+      "url": "https://www.doa.la.gov/Pages/ots/Index.aspx",
+      "description": "Manages IT procurement for state agencies."
+    }
+  ],
+  "procurementPortal": {
+    "name": "LaGov Supplier Portal / LaPAC (Louisiana Procurement and Contract Network)",
+    "url": "https://wwwcfprd.doa.louisiana.gov/OSP/LaPAC/pubMain.cfm",
+    "description": "Louisiana's centralized procurement notification system. All state solicitations over $30,000 are posted on LaPAC. The LaGov Supplier Portal is used for vendor registration and electronic bidding."
+  },
+  "protestProcedures": {
+    "filingDeadline": "Within 14 calendar days of knowledge of the action being protested; specification protests must be filed before bid opening",
+    "filingBody": "Commissioner of Administration (through the Office of State Procurement)",
+    "process": "Protests must be filed in writing with the Commissioner of Administration, stating grounds, applicable law, and requested relief. A hearing may be held. The Commissioner issues a written decision. Appeals go to district court. R.S. 39:1671.",
+    "url": "https://www.doa.la.gov/pages/osp/index.aspx"
+  },
+  "paymentTerms": {
+    "standardDays": 45,
+    "promptPaymentAct": true,
+    "interestRate": "Statutory interest on late payments per R.S. 39:1695 [VERIFY current rate — typically judicial interest rate]",
+    "description": "Louisiana requires the state to pay undisputed invoices within 45 days (R.S. 39:1695). For public works, the owner must pay the contractor within 45 days of approval of the payment request. Retainage is limited to 5% and must be released within 45 days of substantial completion."
+  },
+  "bondingRequirements": {
+    "bidBond": "5% of bid amount for public works",
+    "performanceBond": "100% of contract value for public works contracts over $25,000 [VERIFY threshold]",
+    "paymentBond": "100% of contract value for public works contracts",
+    "threshold": "Louisiana Public Works Act (R.S. 38:2241) requires bonds on public works contracts over $25,000 [VERIFY current threshold]",
+    "description": "The Louisiana Public Works Act (R.S. 38:2241 et seq.) governs bonding and creates the payment bond as the exclusive remedy for subcontractors and suppliers on public projects (no mechanics' lien on public property). Claims must be filed within 45 days of final acceptance."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1 million per occurrence / $2 million aggregate is standard for state contracts",
+    "workersComp": "Required for all employers with one or more employees. LA R.S. 23:1021 et seq. Louisiana Workers' Compensation Corporation (LWCC) is a major insurer.",
+    "additionalRequirements": "Auto liability ($1 million). Professional liability varies by contract. Builders risk for construction. State of Louisiana named as additional insured."
+  },
+  "uniqueRules": [
+    "No Prevailing Wage: Louisiana does not have a state prevailing wage law. Only federal Davis-Bacon rates apply to federally-funded projects.",
+    "Public Works Act: Louisiana's Public Works Act (R.S. 38:2211 et seq.) is a comprehensive statute governing public works bidding, bonding, and claims. It creates a self-contained scheme — no mechanics' liens on public property.",
+    "Hudson Initiative: Louisiana's unique small entrepreneurship preference program provides up to 10% bid preference for qualifying small businesses.",
+    "Bid Bond Trap: Under the Public Works Act, failure to provide a proper bid bond is an automatic disqualification — there is no cure.",
+    "Coastal Protection: State contracts for work in coastal areas may require compliance with Louisiana's Coastal Zone Management Program and special environmental permits.",
+    "Public Bid Law Strict Compliance: Louisiana courts strictly enforce the public bid law — any deviation from bid specifications or requirements can result in rejection. R.S. 38:2212.",
+    "48-Hour Subcontractor Disclosure: Public works contractors must disclose all subcontractors within 48 hours of bid opening [VERIFY if still 48 hours or different].",
+    "Annual CPI Adjustment: The public works competitive bidding threshold is adjusted annually based on the Consumer Price Index."
+  ],
+  "keyStatistics": [
+    "Louisiana state government spends approximately $8-10 billion annually in procurement.",
+    "DOTD awards approximately $1.5-2.5 billion in construction contracts annually.",
+    "Louisiana's $14+ billion coastal restoration program (Coastal Protection and Restoration Authority) is one of the largest public works programs in the country.",
+    "Over 2,000 businesses participate in the Hudson Initiative small entrepreneurship program.",
+    "Louisiana's unique public works act makes it critical to understand claim filing deadlines — missing the 45-day window after final acceptance bars payment bond claims."
+  ]
+}

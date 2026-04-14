@@ -1,0 +1,163 @@
+{
+  "state": "New York",
+  "abbreviation": "NY",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "Businesses must register with the New York Department of State, Division of Corporations. NYC businesses also need a general business license from the NYC Department of Consumer and Worker Protection. Sales tax vendors need a Certificate of Authority from the Department of Taxation and Finance.",
+    "url": "https://www.dos.ny.gov/corps/",
+    "types": [
+      "LLC",
+      "Corporation",
+      "Sole Proprietorship with DBA (county clerk filing)",
+      "Partnership"
+    ]
+  },
+  "contractorLicense": {
+    "required": false,
+    "description": "New York State does not have a statewide general contractor license. However, New York City requires a general contractor license from the NYC Department of Buildings, and many other municipalities require local licenses. Specialty trades (plumbing, electrical, fire suppression) require state or local licenses.",
+    "licensingBoard": "NYC Department of Buildings (for NYC); local municipalities elsewhere",
+    "url": "https://www.nyc.gov/site/buildings/industry/licensing.page",
+    "threshold": "Varies by locality"
+  },
+  "certifications": [
+    {
+      "name": "Minority Business Enterprise",
+      "abbreviation": "MBE",
+      "description": "For businesses at least 51% owned, operated, and controlled by minority group members. Certified by Empire State Development (ESD).",
+      "certifyingAgency": "Empire State Development (ESD), Division of Minority and Women's Business Development",
+      "url": "https://esd.ny.gov/doing-business-ny/mwbe",
+      "benefits": [
+        "Access to 30% MWBE state contracting goal",
+        "Inclusion in MWBE directory used by prime contractors",
+        "Subcontracting opportunities on large state projects"
+      ]
+    },
+    {
+      "name": "Women Business Enterprise",
+      "abbreviation": "WBE",
+      "description": "For businesses at least 51% owned, operated, and controlled by women. Certified through the same ESD process as MBE.",
+      "certifyingAgency": "Empire State Development (ESD)",
+      "url": "https://esd.ny.gov/doing-business-ny/mwbe",
+      "benefits": [
+        "Access to 30% MWBE state contracting goal",
+        "Inclusion in MWBE directory",
+        "Subcontracting opportunities"
+      ]
+    },
+    {
+      "name": "Service-Disabled Veteran-Owned Business",
+      "abbreviation": "SDVOB",
+      "description": "For businesses at least 51% owned by service-disabled veterans. New York's SDVOB program was established by Executive Law Article 17-B.",
+      "certifyingAgency": "New York State Office of General Services (OGS), Division of Service-Disabled Veterans' Business Development",
+      "url": "https://ogs.ny.gov/veterans",
+      "benefits": [
+        "6% state contracting goal",
+        "SDVOB set-aside contracts",
+        "Bid preferences on eligible contracts"
+      ]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "Federally-mandated program for USDOT-assisted contracts. Administered by NYSDOT for transportation projects.",
+      "certifyingAgency": "New York State Department of Transportation (NYSDOT), Unified Certification Program",
+      "url": "https://www.dot.ny.gov/main/business-center/dbe",
+      "benefits": [
+        "Access to DBE subcontracting goals on federal-aid projects",
+        "Statewide DBE goal typically 10-12%"
+      ]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $500 (discretionary purchase)",
+    "informalBidding": "$500 - $50,000 (informal competitive process, minimum 3 quotes)",
+    "formalBidding": "Above $50,000 (formal competitive bidding or RFP required)",
+    "publicWorks": "Varies by locality; NYC threshold is $35,000 for competitive sealed bids under Wicks Law",
+    "description": "New York State Finance Law and General Municipal Law govern procurement thresholds. The Wicks Law requires separate specifications for plumbing, HVAC, and electrical work on public projects over $3 million statewide ($5 million in NYC) [VERIFY current Wicks Law thresholds]. State agencies follow OGS procurement guidelines."
+  },
+  "setAsides": [
+    {
+      "program": "MWBE Participation Goal",
+      "targetPercentage": "30%",
+      "description": "New York mandates 30% MWBE participation on state contracts, split between MBE and WBE subgoals. Executive Law Article 15-A."
+    },
+    {
+      "program": "Service-Disabled Veteran-Owned Business (SDVOB)",
+      "targetPercentage": "6%",
+      "description": "State agencies must achieve 6% SDVOB participation. Executive Law Article 17-B."
+    },
+    {
+      "program": "Small Business Set-Aside",
+      "targetPercentage": "N/A",
+      "description": "OGS may set aside certain procurements for small businesses. No fixed percentage goal but agencies are encouraged to maximize small business participation."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "Office of General Services (OGS)",
+      "url": "https://ogs.ny.gov/",
+      "description": "Central procurement authority for New York State. Manages statewide contracts, surplus property, and the NY State Contract Reporter."
+    },
+    {
+      "name": "Empire State Development (ESD)",
+      "url": "https://esd.ny.gov/",
+      "description": "Economic development agency that administers MWBE certification and compliance programs."
+    },
+    {
+      "name": "New York State Department of Transportation (NYSDOT)",
+      "url": "https://www.dot.ny.gov/",
+      "description": "Major construction procurement agency for transportation infrastructure."
+    },
+    {
+      "name": "Dormitory Authority of the State of New York (DASNY)",
+      "url": "https://www.dasny.org/",
+      "description": "Finances and constructs public facilities including hospitals, universities, and courts. Large construction procurement volume."
+    }
+  ],
+  "procurementPortal": {
+    "name": "New York State Contract Reporter",
+    "url": "https://www.nyscr.ny.gov/",
+    "description": "New York's official procurement opportunity publication. All state agencies must post solicitations over $50,000 here. Free to search; subscription available for alerts."
+  },
+  "protestProcedures": {
+    "filingDeadline": "Varies — typically 10-15 business days after contract award or notice of intent to award. For OGS procurements, protests must be filed within 10 business days.",
+    "filingBody": "Contracting agency (first level); Office of the State Comptroller (for contracts requiring OSC approval); courts (Article 78 proceeding)",
+    "process": "Bid protests are filed with the contracting agency in writing. The agency reviews and issues a determination. If the contract requires OSC approval, the Comptroller may review protests. Unsuccessful protesters may bring an Article 78 proceeding in state court challenging the award as arbitrary and capricious.",
+    "url": "https://www.osc.state.ny.us/"
+  },
+  "paymentTerms": {
+    "standardDays": 30,
+    "promptPaymentAct": true,
+    "interestRate": "Current rate set by the State Comptroller, based on overpayment rate by IRS (typically around 3-5%)",
+    "description": "New York's Prompt Payment Act (State Finance Law 179-f) requires state agencies to pay undisputed invoices within 30 days of receipt of a proper invoice. Interest accrues on late payments. For construction, retained percentage is limited to 5% and must be released within 30 days of substantial completion."
+  },
+  "bondingRequirements": {
+    "bidBond": "5-10% of bid amount (varies by agency)",
+    "performanceBond": "100% of contract value for public works projects over $100,000",
+    "paymentBond": "100% of contract value for public works projects over $100,000",
+    "threshold": "State Finance Law 137 requires performance and payment bonds on public improvement contracts over $100,000",
+    "description": "New York State Finance Law 137 and General Municipal Law 137 govern bonding requirements. The threshold and bond percentage may vary for local government contracts."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1 million per occurrence / $2 million aggregate is standard for state contracts",
+    "workersComp": "Required for all employers with one or more employees. Must provide proof of coverage (C-105.2 or U-26.3 form) to obtain public contracts.",
+    "additionalRequirements": "Disability benefits insurance required (DB-120.1 form). Auto liability ($1 million). New York State must be named as additional insured. Professional liability varies by contract."
+  },
+  "uniqueRules": [
+    "Wicks Law: Public construction projects over certain thresholds ($3 million statewide, $5 million in NYC) [VERIFY current thresholds] must be bid with separate specifications for plumbing, HVAC, electrical, and general construction. This significantly affects project structure and bidding.",
+    "Prevailing Wage: New York Labor Law Article 8 requires prevailing wages on public works projects. Rates are among the highest in the nation, particularly in NYC metro area.",
+    "Iran Divestment Act: Bidders on state contracts must certify they are not on the list of entities engaged in investment activities in Iran.",
+    "Vendor Responsibility: All state contractors must complete a Vendor Responsibility Questionnaire demonstrating financial stability, legal compliance, and organizational integrity.",
+    "Procurement Lobbying Law: Restricts contacts between offerors and government during the procurement process. Violations can result in disqualification.",
+    "NY State Executive Order 177: Contractors must certify they do not engage in unlawful discriminatory practices.",
+    "Apprenticeship Requirements: Public works projects valued at $250,000 or more require employment of apprentices in applicable trades [VERIFY current threshold]."
+  ],
+  "keyStatistics": [
+    "New York State spends approximately $15 billion annually on procurement across all state agencies.",
+    "The MWBE program has certified over 10,000 minority- and women-owned businesses.",
+    "NYSDOT awards approximately $3-4 billion in construction contracts annually.",
+    "New York's prevailing wage rates in NYC are among the highest in the country, with some trades exceeding $100/hour including benefits.",
+    "The Office of General Services manages over 1,200 centralized statewide contracts."
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "state": "New Jersey",
+  "abbreviation": "NJ",
+  "lastUpdated": "2026-04",
+  "businessLicense": {
+    "required": true,
+    "description": "New Jersey requires business registration with the Division of Revenue and Enterprise Services. Businesses must obtain a Business Registration Certificate (BRC) before conducting business or entering into contracts with the state. Local business licenses/permits may also be required.",
+    "url": "https://www.njportal.com/DOR/BusinessRegistration",
+    "types": ["Business Registration Certificate (BRC)", "Local business permits", "NJ Tax ID"]
+  },
+  "contractorLicense": {
+    "required": true,
+    "description": "New Jersey requires home improvement contractors to register with the Division of Consumer Affairs (NJ HIC registration). There is no statewide general contractor license for commercial work, but electrical, plumbing, and HVAC contractors need state licenses. Public works contractors must be classified and registered under DPMC rules.",
+    "licensingBoard": "NJ Division of Consumer Affairs (residential); Department of Community Affairs (building trades)",
+    "url": "https://www.njconsumeraffairs.gov/hic/"
+  },
+  "certifications": [
+    {
+      "name": "Small Business Enterprise",
+      "abbreviation": "SBE",
+      "description": "New Jersey certifies small businesses for set-aside contracts through the Division of Revenue.",
+      "certifyingAgency": "NJ Division of Revenue and Enterprise Services",
+      "url": "https://www.nj.gov/treasury/contract_compliance/smallbusiness.shtml",
+      "benefits": ["Eligibility for small business set-asides", "Priority on certain state contracts"]
+    },
+    {
+      "name": "Minority/Women Business Enterprise",
+      "abbreviation": "MBE/WBE",
+      "description": "New Jersey certifies minority-owned and women-owned businesses for procurement goals.",
+      "certifyingAgency": "NJ Division of Revenue and Enterprise Services / NJ Unified Certification Program",
+      "url": "https://www.nj.gov/treasury/contract_compliance/",
+      "benefits": ["Subcontracting goals on state contracts", "Listed in NJ MBE/WBE directory"]
+    },
+    {
+      "name": "Disadvantaged Business Enterprise",
+      "abbreviation": "DBE",
+      "description": "USDOT-mandated certification for federally-funded transportation projects, administered by NJ DOT.",
+      "certifyingAgency": "NJ Department of Transportation / NJ Transit (Unified Certification Program)",
+      "url": "https://www.state.nj.us/transportation/business/civilrights/dbe.shtm",
+      "benefits": ["Eligibility for DBE goals on NJ DOT and NJ Transit projects"]
+    },
+    {
+      "name": "Service-Disabled Veteran-Owned Small Business",
+      "abbreviation": "SDVOB",
+      "description": "New Jersey provides preferences for service-disabled veteran-owned small businesses in state contracting.",
+      "certifyingAgency": "NJ Division of Revenue and Enterprise Services",
+      "url": "https://www.nj.gov/treasury/contract_compliance/",
+      "benefits": ["Set-aside eligibility", "Procurement preferences", "3% subcontracting goal on certain contracts [VERIFY]"]
+    }
+  ],
+  "procurementThresholds": {
+    "microPurchase": "Up to $6,000 (no competition required)",
+    "informalBidding": "$6,000 - $53,000 (informal quotation process)",
+    "formalBidding": "Above $53,000 (formal public advertising and competitive bidding required, as of July 2025)",
+    "description": "Under N.J.S.A. 52:34-7 et seq. and the NJ Division of Purchase and Property rules, procurements above the bid threshold (indexed for inflation; $53,000 as of July 2025) require public advertising and competitive bidding. Below that threshold, agencies use quotation procedures."
+  },
+  "setAsides": [
+    {
+      "program": "Small Business Set-Aside",
+      "targetPercentage": "25%",
+      "description": "New Jersey Executive Order 71 (2018) established a goal of 25% of state contracting dollars to small businesses [VERIFY current status]."
+    },
+    {
+      "program": "Minority/Women Business Enterprise",
+      "targetPercentage": "25% overall (combined MBE/WBE goal) [VERIFY]",
+      "description": "New Jersey sets subcontracting goals for MBE and WBE participation on state contracts."
+    },
+    {
+      "program": "Service-Disabled Veteran-Owned Small Business",
+      "targetPercentage": "3% [VERIFY]",
+      "description": "Goal for SDVOB participation in state contracting."
+    }
+  ],
+  "keyAgencies": [
+    {
+      "name": "NJ Division of Purchase and Property (DPP)",
+      "url": "https://www.nj.gov/treasury/purchase/",
+      "description": "Central purchasing authority for state agencies. Issues statewide contracts and manages procurement policy."
+    },
+    {
+      "name": "NJ Department of Transportation (NJ DOT)",
+      "url": "https://www.state.nj.us/transportation/",
+      "description": "Transportation infrastructure procurement, DBE program administration."
+    },
+    {
+      "name": "NJ Division of Property Management and Construction (DPMC)",
+      "url": "https://www.nj.gov/treasury/dpmc/",
+      "description": "Manages state building construction contracts. Contractors must be pre-qualified to bid on DPMC projects."
+    },
+    {
+      "name": "NJ Transit",
+      "url": "https://www.njtransit.com/",
+      "description": "Transit agency procurement for buses, rail, and related infrastructure."
+    }
+  ],
+  "procurementPortal": {
+    "name": "NJSTART",
+    "url": "https://www.njstart.gov/",
+    "description": "New Jersey's official electronic procurement system. All state solicitations, bid submissions, and vendor registration are handled through NJSTART."
+  },
+  "protestProcedures": {
+    "filingDeadline": "5 business days after notice of intent to award or rejection [VERIFY]",
+    "filingBody": "Division of Purchase and Property, then appeal to the Appellate Division of Superior Court",
+    "process": "Under N.J.A.C. 17:12-3.3 et seq., bid protests are filed with the Director of the Division of Purchase and Property. The Director issues a final administrative determination. Appeals go to the Appellate Division of the Superior Court of New Jersey.",
+    "url": "https://www.nj.gov/treasury/purchase/"
+  },
+  "paymentTerms": {
+    "standardDays": 60,
+    "promptPaymentAct": true,
+    "interestRate": "Prime rate + 1% on late payments [VERIFY]",
+    "description": "New Jersey's Prompt Payment Act (N.J.S.A. 52:32-32 et seq.) requires state agencies to pay within 60 days of receipt of a proper invoice. Interest accrues on overdue amounts. Prime contractors must pay subcontractors within 10 days of receiving payment from the state."
+  },
+  "bondingRequirements": {
+    "bidBond": "10% of bid amount (not to exceed $20,000 for public works) [VERIFY caps]",
+    "performanceBond": "100% of contract price",
+    "paymentBond": "100% of contract price",
+    "threshold": "Public works contracts generally require bonds. N.J.S.A. 2A:44-143 et seq. governs contractor bonds.",
+    "description": "New Jersey requires performance and payment bonds on public works contracts. A consent of surety is typically required with bids. The bid guarantee is usually 10% of the bid amount."
+  },
+  "insuranceRequirements": {
+    "generalLiability": "$1,000,000 per occurrence / $2,000,000 aggregate (typical requirement)",
+    "workersComp": "Required for all employers (N.J.S.A. 34:15-71 et seq.). Statutory limits apply.",
+    "additionalRequirements": "Auto liability $1,000,000 CSL. Professional liability for A/E services. Pollution liability on environmental contracts."
+  },
+  "uniqueRules": [
+    "Business Registration Certificate (BRC) required before contract award — contractors and all subcontractors must provide BRCs (N.J.S.A. 52:32-44).",
+    "Pay-to-Play restrictions: Strict limits on political contributions by contractors doing business with the state (N.J.S.A. 19:44A-20.13 et seq.). Contractors with contracts over $17,500 are subject to contribution limits.",
+    "Prevailing Wage Act (N.J.S.A. 34:11-56.25 et seq.): Required on all public works regardless of dollar amount.",
+    "DPMC pre-qualification: Contractors must be pre-qualified with the Division of Property Management and Construction to bid on state building projects.",
+    "Public Works Contractor Registration Act: All contractors and subcontractors on public works must register with the NJ Department of Labor (N.J.S.A. 34:11-56.48 et seq.).",
+    "NJ has strong prevailing wage enforcement with penalties including debarment for violations.",
+    "MacBride Principles certification may be required for Northern Ireland-related business practices [VERIFY current applicability]."
+  ],
+  "keyStatistics": [
+    "New Jersey spends approximately $12 billion annually on state procurement [VERIFY current figure].",
+    "The small business set-aside goal is 25% of state contracting dollars.",
+    "New Jersey's Prompt Payment Act allows 60 days for payment — one of the longer windows among states.",
+    "Prevailing wages are required on ALL New Jersey public works regardless of project size (N.J.S.A. 34:11-56.25).",
+    "Pay-to-Play laws limit contractor political contributions to $300 per election for contracts over $17,500."
+  ]
+}
